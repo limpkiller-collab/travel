@@ -1,0 +1,635 @@
+[
+  {
+    "id": "jeju2021",
+    "title": "제주도",
+    "en": "Jeju, Korea",
+    "emoji": "🍊",
+    "region": "한국",
+    "domestic": true,
+    "countries": [
+      { "name": "한국", "isoNumeric": "410" }
+    ],
+    "start": "2021-10-03",
+    "end": "2021-10-09",
+    "cities": [
+      { "n": "제주", "city": "제주", "c": [33.50, 126.53] }
+    ],
+    "partySize": 2,
+    "companions": ["배우자"],
+    "satisfaction": null,
+    "revisitIntent": null,
+    "oneLineReview": "",
+    "dataCompleteness": "partial",
+    "dataNote": "기타 경비 미기록",
+    "costBasisNote": "2025년 이전 교통비(항공+현지 장거리 교통) 기준",
+    "expense": {
+      "total": 1137580,
+      "flight": 650900,
+      "hotel": 430000,
+      "etc": null,
+      "partial": true,
+      "note": "기타 경비 미기록"
+    },
+    "url": "https://docs.google.com/spreadsheets/d/117YMBvl0dv0htleTRipXuQ3Ave4yD-k4UTGe98wbveY/edit?gid=969336753#gid=969336753",
+    "linkLabel": "기록 ↗"
+  },
+  {
+    "id": "danang2022",
+    "title": "다낭 · 호이안",
+    "en": "Da Nang · Hoi An, Vietnam",
+    "emoji": "🏖️",
+    "region": "동남아",
+    "domestic": false,
+    "countries": [
+      { "name": "베트남", "isoNumeric": "704" }
+    ],
+    "start": "2022-07-02",
+    "end": "2022-07-10",
+    "cities": [
+      { "n": "다낭", "city": "다낭", "c": [16.05, 108.20] },
+      { "n": "호이안", "city": "호이안", "c": [15.88, 108.34] }
+    ],
+    "partySize": 2,
+    "companions": ["배우자"],
+    "satisfaction": null,
+    "revisitIntent": null,
+    "oneLineReview": "",
+    "dataCompleteness": "complete",
+    "dataNote": "",
+    "costBasisNote": "2025년 이전 교통비(항공+현지 장거리 교통) 기준",
+    "expense": {
+      "total": 1580900,
+      "flight": 552400,
+      "hotel": 323439,
+      "etc": 1033500
+    },
+    "url": "https://docs.google.com/spreadsheets/d/117YMBvl0dv0htleTRipXuQ3Ave4yD-k4UTGe98wbveY/edit?gid=753396020#gid=753396020",
+    "linkLabel": "기록 ↗"
+  },
+  {
+    "id": "klphuket2022",
+    "title": "쿠알라룸푸르 · 푸켓",
+    "en": "Kuala Lumpur · Phuket",
+    "emoji": "🏝️",
+    "region": "동남아",
+    "domestic": false,
+    "countries": [
+      { "name": "말레이시아", "isoNumeric": "458" },
+      { "name": "태국", "isoNumeric": "764" }
+    ],
+    "start": "2022-11-05",
+    "end": "2022-11-12",
+    "cities": [
+      { "n": "쿠알라룸푸르", "city": "쿠알라룸푸르", "c": [3.14, 101.69] },
+      { "n": "푸켓", "city": "푸켓", "c": [7.88, 98.39] }
+    ],
+    "partySize": 2,
+    "companions": ["배우자"],
+    "satisfaction": null,
+    "revisitIntent": null,
+    "oneLineReview": "",
+    "dataCompleteness": "complete",
+    "dataNote": "",
+    "costBasisNote": "2025년 이전 교통비(항공+현지 장거리 교통) 기준",
+    "expense": {
+      "total": 2525793,
+      "flight": 934446,
+      "hotel": 474759,
+      "etc": 1116589
+    },
+    "url": "https://docs.google.com/spreadsheets/d/117YMBvl0dv0htleTRipXuQ3Ave4yD-k4UTGe98wbveY/edit?gid=1461014603#gid=1461014603",
+    "linkLabel": "기록 ↗"
+  },
+  {
+    "id": "chiangmai2023",
+    "title": "치앙마이",
+    "en": "Chiang Mai, Thailand",
+    "emoji": "🐘",
+    "region": "동남아",
+    "domestic": false,
+    "countries": [
+      { "name": "태국", "isoNumeric": "764" }
+    ],
+    "start": "2023-03-04",
+    "end": "2023-03-12",
+    "cities": [
+      { "n": "치앙마이", "city": "치앙마이", "c": [18.79, 98.98] }
+    ],
+    "partySize": 2,
+    "companions": ["배우자"],
+    "satisfaction": null,
+    "revisitIntent": null,
+    "oneLineReview": "",
+    "dataCompleteness": "complete",
+    "dataNote": "",
+    "costBasisNote": "2025년 이전 교통비(항공+현지 장거리 교통) 기준",
+    "expense": {
+      "total": 1613371,
+      "flight": 793200,
+      "hotel": 284142,
+      "etc": 561112
+    },
+    "url": "https://docs.google.com/spreadsheets/d/117YMBvl0dv0htleTRipXuQ3Ave4yD-k4UTGe98wbveY/edit?gid=1916165493#gid=1916165493",
+    "linkLabel": "기록 ↗"
+  },
+  {
+    "id": "bangkok2023",
+    "title": "방콕",
+    "en": "Bangkok, Thailand",
+    "emoji": "🛺",
+    "region": "동남아",
+    "domestic": false,
+    "countries": [
+      { "name": "태국", "isoNumeric": "764" }
+    ],
+    "start": "2023-06-17",
+    "end": "2023-06-25",
+    "cities": [
+      { "n": "방콕", "city": "방콕", "c": [13.76, 100.50] }
+    ],
+    "partySize": 2,
+    "companions": ["배우자"],
+    "satisfaction": null,
+    "revisitIntent": null,
+    "oneLineReview": "",
+    "dataCompleteness": "complete",
+    "dataNote": "",
+    "costBasisNote": "2025년 이전 교통비(항공+현지 장거리 교통) 기준",
+    "expense": {
+      "total": 1582678,
+      "flight": 489020,
+      "hotel": 350723,
+      "etc": 751335
+    },
+    "url": "https://docs.google.com/spreadsheets/d/117YMBvl0dv0htleTRipXuQ3Ave4yD-k4UTGe98wbveY/edit?gid=1123521021#gid=1123521021",
+    "linkLabel": "기록 ↗"
+  },
+  {
+    "id": "italy2023",
+    "title": "이탈리아 남부",
+    "en": "Southern Italy",
+    "emoji": "🍋",
+    "region": "유럽",
+    "domestic": false,
+    "countries": [
+      { "name": "이탈리아", "isoNumeric": "380" }
+    ],
+    "start": "2023-10-14",
+    "end": "2023-10-22",
+    "cities": [
+      { "n": "나폴리", "city": "나폴리", "c": [40.85, 14.27] }
+    ],
+    "partySize": 2,
+    "companions": ["배우자"],
+    "satisfaction": null,
+    "revisitIntent": null,
+    "oneLineReview": "",
+    "dataCompleteness": "complete",
+    "dataNote": "",
+    "costBasisNote": "2025년 이전 교통비(항공+현지 장거리 교통) 기준",
+    "expense": {
+      "total": 2517578,
+      "flight": 1028643,
+      "hotel": 889032,
+      "etc": 1622509
+    },
+    "url": "https://docs.google.com/spreadsheets/d/117YMBvl0dv0htleTRipXuQ3Ave4yD-k4UTGe98wbveY/edit?gid=91280577#gid=91280577",
+    "linkLabel": "기록 ↗"
+  },
+  {
+    "id": "dalat2024",
+    "title": "달랏",
+    "en": "Da Lat, Vietnam",
+    "emoji": "🌲",
+    "region": "동남아",
+    "domestic": false,
+    "countries": [
+      { "name": "베트남", "isoNumeric": "704" }
+    ],
+    "start": "2024-01-06",
+    "end": "2024-01-10",
+    "cities": [
+      { "n": "달랏", "city": "달랏", "c": [11.94, 108.44] }
+    ],
+    "partySize": 2,
+    "companions": ["배우자"],
+    "satisfaction": null,
+    "revisitIntent": null,
+    "oneLineReview": "",
+    "dataCompleteness": "partial",
+    "dataNote": "숙소비 0원 표시(미기록 추정)",
+    "costBasisNote": "2025년 이전 교통비(항공+현지 장거리 교통) 기준",
+    "expense": {
+      "total": 3893109,
+      "flight": 2270600,
+      "hotel": 0,
+      "etc": 1587869,
+      "partial": true,
+      "note": "숙소비 0원 표시(미기록 추정)"
+    },
+    "url": "https://docs.google.com/spreadsheets/d/117YMBvl0dv0htleTRipXuQ3Ave4yD-k4UTGe98wbveY/edit?gid=1383980815#gid=1383980815",
+    "linkLabel": "기록 ↗"
+  },
+  {
+    "id": "sggili2024",
+    "title": "싱가포르 · 길리",
+    "en": "Singapore · Gili",
+    "emoji": "🦁",
+    "region": "동남아",
+    "domestic": false,
+    "countries": [
+      { "name": "싱가포르", "isoNumeric": "702" },
+      { "name": "인도네시아", "isoNumeric": "360" }
+    ],
+    "start": "2024-06-28",
+    "end": "2024-07-07",
+    "cities": [
+      { "n": "싱가포르", "city": "싱가포르", "c": [1.35, 103.82] },
+      { "n": "길리", "city": "길리", "c": [-8.35, 116.04] }
+    ],
+    "partySize": 2,
+    "companions": ["배우자"],
+    "satisfaction": null,
+    "revisitIntent": null,
+    "oneLineReview": "",
+    "dataCompleteness": "complete",
+    "dataNote": "",
+    "costBasisNote": "2025년 이전 교통비(항공+현지 장거리 교통) 기준",
+    "expense": {
+      "total": 2879588,
+      "flight": 1708123,
+      "hotel": 423871,
+      "etc": 747595
+    },
+    "url": "https://docs.google.com/spreadsheets/d/117YMBvl0dv0htleTRipXuQ3Ave4yD-k4UTGe98wbveY/edit?gid=1751057594#gid=1751057594",
+    "linkLabel": "기록 ↗"
+  },
+  {
+    "id": "hongkong2024",
+    "title": "홍콩",
+    "en": "Hong Kong",
+    "emoji": "🥟",
+    "region": "동북아",
+    "domestic": false,
+    "countries": [
+      { "name": "홍콩", "isoNumeric": "344" }
+    ],
+    "start": "2024-10-12",
+    "end": "2024-10-15",
+    "cities": [
+      { "n": "홍콩", "city": "홍콩", "c": [22.32, 114.17] }
+    ],
+    "partySize": 2,
+    "companions": ["배우자"],
+    "satisfaction": null,
+    "revisitIntent": null,
+    "oneLineReview": "",
+    "dataCompleteness": "complete",
+    "dataNote": "",
+    "costBasisNote": "2025년 이전 교통비(항공+현지 장거리 교통) 기준",
+    "expense": {
+      "total": 1166412,
+      "flight": 470256,
+      "hotel": 233104,
+      "etc": 435852
+    },
+    "url": "https://docs.google.com/spreadsheets/d/117YMBvl0dv0htleTRipXuQ3Ave4yD-k4UTGe98wbveY/edit?gid=827536284#gid=827536284",
+    "linkLabel": "기록 ↗"
+  },
+  {
+    "id": "bali2024",
+    "title": "발리",
+    "en": "Bali, Indonesia",
+    "emoji": "🌴",
+    "region": "동남아",
+    "domestic": false,
+    "countries": [
+      { "name": "인도네시아", "isoNumeric": "360" }
+    ],
+    "start": "2024-11-30",
+    "end": "2024-12-08",
+    "cities": [
+      { "n": "발리", "city": "발리", "c": [-8.65, 115.22] }
+    ],
+    "partySize": 2,
+    "companions": ["배우자"],
+    "satisfaction": null,
+    "revisitIntent": null,
+    "oneLineReview": "",
+    "dataCompleteness": "complete",
+    "dataNote": "",
+    "costBasisNote": "2025년 이전 교통비(항공+현지 장거리 교통) 기준",
+    "expense": {
+      "total": 1885247,
+      "flight": 768000,
+      "hotel": 360738,
+      "etc": 738509
+    },
+    "url": "https://docs.google.com/spreadsheets/d/117YMBvl0dv0htleTRipXuQ3Ave4yD-k4UTGe98wbveY/edit?gid=828988347#gid=828988347",
+    "linkLabel": "기록 ↗"
+  },
+  {
+    "id": "nhatrang2025",
+    "title": "나트랑",
+    "en": "Nha Trang, Vietnam",
+    "emoji": "🐚",
+    "region": "동남아",
+    "domestic": false,
+    "countries": [
+      { "name": "베트남", "isoNumeric": "704" }
+    ],
+    "start": "2025-04-19",
+    "end": "2025-04-22",
+    "cities": [
+      { "n": "나트랑", "city": "나트랑", "c": [12.24, 109.19] }
+    ],
+    "partySize": 2,
+    "companions": ["배우자"],
+    "satisfaction": null,
+    "revisitIntent": null,
+    "oneLineReview": "",
+    "dataCompleteness": "complete",
+    "dataNote": "",
+    "costBasisNote": "2025년 이전 교통비(항공+현지 장거리 교통) 기준",
+    "expense": {
+      "total": 1268292,
+      "flight": 427800,
+      "hotel": 111691,
+      "etc": 728800
+    },
+    "url": "https://docs.google.com/spreadsheets/d/117YMBvl0dv0htleTRipXuQ3Ave4yD-k4UTGe98wbveY/edit?gid=1338724770#gid=1338724770",
+    "linkLabel": "기록 ↗"
+  },
+  {
+    "id": "turkiye2025",
+    "title": "튀르키예",
+    "en": "Türkiye",
+    "emoji": "🎈",
+    "region": "유럽",
+    "domestic": false,
+    "countries": [
+      { "name": "튀르키예", "isoNumeric": "792" }
+    ],
+    "start": "2025-06-20",
+    "end": "2025-07-02",
+    "cities": [
+      { "n": "이스탄불", "city": "이스탄불", "c": [41.01, 28.98] },
+      { "n": "카파도키아", "city": "카파도키아", "c": [38.66, 34.85] }
+    ],
+    "partySize": 2,
+    "companions": ["배우자"],
+    "satisfaction": null,
+    "revisitIntent": null,
+    "oneLineReview": "",
+    "dataCompleteness": "complete",
+    "dataNote": "",
+    "costBasisNote": "2025년 이전 교통비(항공+현지 장거리 교통) 기준",
+    "expense": {
+      "total": 1853683,
+      "flight": 738504,
+      "hotel": 378128,
+      "etc": 737051
+    },
+    "url": "https://docs.google.com/spreadsheets/d/117YMBvl0dv0htleTRipXuQ3Ave4yD-k4UTGe98wbveY/edit?gid=475009608#gid=475009608",
+    "linkLabel": "기록 ↗"
+  },
+  {
+    "id": "gili2025",
+    "title": "길리",
+    "en": "Gili Islands, Indonesia",
+    "emoji": "🤿",
+    "region": "동남아",
+    "domestic": false,
+    "countries": [
+      { "name": "인도네시아", "isoNumeric": "360" }
+    ],
+    "start": "2025-07-04",
+    "end": "2025-07-13",
+    "cities": [
+      { "n": "길리", "city": "길리", "c": [-8.35, 116.04] }
+    ],
+    "partySize": 2,
+    "companions": ["배우자"],
+    "satisfaction": null,
+    "revisitIntent": null,
+    "oneLineReview": "",
+    "dataCompleteness": "complete",
+    "dataNote": "",
+    "costBasisNote": "2025년 이전 교통비(항공+현지 장거리 교통) 기준",
+    "expense": {
+      "total": 2216834,
+      "flight": 1163765,
+      "hotel": 328013,
+      "etc": 725056
+    },
+    "url": "https://docs.google.com/spreadsheets/d/117YMBvl0dv0htleTRipXuQ3Ave4yD-k4UTGe98wbveY/edit?gid=869026515#gid=869026515",
+    "linkLabel": "기록 ↗"
+  },
+  {
+    "id": "chiangmai2025",
+    "title": "치앙마이",
+    "en": "Chiang Mai, Thailand",
+    "emoji": "🐘",
+    "region": "동남아",
+    "domestic": false,
+    "countries": [
+      { "name": "태국", "isoNumeric": "764" }
+    ],
+    "start": "2025-12-13",
+    "end": "2025-12-21",
+    "cities": [
+      { "n": "치앙마이", "city": "치앙마이", "c": [18.79, 98.98] }
+    ],
+    "partySize": 2,
+    "companions": ["배우자"],
+    "satisfaction": null,
+    "revisitIntent": null,
+    "oneLineReview": "",
+    "dataCompleteness": "complete",
+    "dataNote": "",
+    "costBasisNote": "2025년 이전 교통비(항공+현지 장거리 교통) 기준",
+    "expense": {
+      "total": 1929770,
+      "flight": 934600,
+      "hotel": 301433,
+      "etc": 693737
+    },
+    "url": "https://docs.google.com/spreadsheets/d/117YMBvl0dv0htleTRipXuQ3Ave4yD-k4UTGe98wbveY/edit?gid=898775099#gid=898775099",
+    "linkLabel": "기록 ↗"
+  },
+  {
+    "id": "taichung2026",
+    "title": "타이중",
+    "en": "Taichung, Taiwan",
+    "emoji": "🏮",
+    "region": "동북아",
+    "domestic": false,
+    "countries": [
+      { "name": "대만", "isoNumeric": "158" }
+    ],
+    "start": "2026-04-17",
+    "end": "2026-04-20",
+    "desc": "휴식과 미식의 여정. 르웨탄 호수 데이트립과 야시장, 그리고 감성 카페 투어.",
+    "places": { "맛집": 25, "카페": 19, "숙소": 2 },
+    "cities": [
+      { "n": "타이중", "city": "타이중", "c": [24.15, 120.67] }
+    ],
+    "partySize": 2,
+    "companions": ["배우자"],
+    "satisfaction": null,
+    "revisitIntent": null,
+    "oneLineReview": "",
+    "dataCompleteness": "partial",
+    "dataNote": "1~2일차 지출만 기록됨 · 숙소 미기록",
+    "costBasisNote": "",
+    "expense": {
+      "total": 265944,
+      "flight": 233769,
+      "hotel": null,
+      "etc": 32175,
+      "partial": true,
+      "note": "1~2일차 지출만 기록됨 · 숙소 미기록"
+    },
+    "fb": { "path": "dashboards/taichung2026/expense", "schema": 1 },
+    "url": "https://limpkiller-collab.github.io/taichung-travel-2026/"
+  },
+  {
+    "id": "france2026",
+    "title": "프랑스",
+    "en": "South of France · Paris",
+    "emoji": "🗼",
+    "region": "유럽",
+    "domestic": false,
+    "countries": [
+      { "name": "프랑스", "isoNumeric": "250" }
+    ],
+    "start": "2026-06-02",
+    "end": "2026-06-13",
+    "desc": "남프랑스에서 파리까지 이어지는 열이틀. 가장 길고 촘촘한 일정.",
+    "places": { "맛집": 26, "카페": 18, "관광": 33, "숙소": 5 },
+    "cities": [
+      { "n": "니스", "city": "니스", "c": [43.70, 7.27] },
+      { "n": "파리", "city": "파리", "c": [48.86, 2.35] }
+    ],
+    "partySize": 2,
+    "companions": ["배우자"],
+    "satisfaction": null,
+    "revisitIntent": null,
+    "oneLineReview": "",
+    "dataCompleteness": "complete",
+    "dataNote": "",
+    "costBasisNote": "",
+    "expense": {
+      "total": 5888955,
+      "flight": 2280400,
+      "hotel": 1614542,
+      "etc": 1994013
+    },
+    "fb": { "path": "dashboards/france2026/expenses", "schema": 2 },
+    "url": "https://limpkiller-collab.github.io/france-travel-2026/"
+  },
+  {
+    "id": "hiroshima2026",
+    "title": "히로시마",
+    "en": "Hiroshima, Japan",
+    "emoji": "⛩️",
+    "region": "동북아",
+    "domestic": false,
+    "countries": [
+      { "name": "일본", "isoNumeric": "392" }
+    ],
+    "start": "2026-07-24",
+    "end": "2026-07-26",
+    "desc": "미야지마와 평화기념공원을 묶은 짧은 주말 여정. 제주항공 왕복.",
+    "places": { "맛집": 15, "카페": 13, "관광": 13, "숙소": 1 },
+    "cities": [
+      { "n": "히로시마", "city": "히로시마", "c": [34.39, 132.46] }
+    ],
+    "partySize": 2,
+    "companions": ["배우자"],
+    "satisfaction": null,
+    "revisitIntent": null,
+    "oneLineReview": "",
+    "dataCompleteness": "complete",
+    "dataNote": "",
+    "costBasisNote": "",
+    "expense": {
+      "total": 1036320,
+      "flight": 452230,
+      "hotel": 211152,
+      "etc": 372938
+    },
+    "fb": { "path": "dashboards/hiroshima2026/expenses", "schema": 2 },
+    "url": "https://limpkiller-collab.github.io/hiroshima-travel-2026/"
+  },
+  {
+    "id": "jeju2026",
+    "title": "제주",
+    "en": "Jeju, Korea",
+    "emoji": "🐕",
+    "region": "한국",
+    "domestic": true,
+    "countries": [
+      { "name": "한국", "isoNumeric": "410" }
+    ],
+    "start": "2026-10-07",
+    "end": "2026-10-10",
+    "desc": "반려견 두 마리와 함께 서쪽 협재에서 동쪽 월정리까지. 진에어 왕복.",
+    "places": { "맛집": 6, "카페": 7, "관광": 14, "숙소": 2 },
+    "cities": [
+      { "n": "협재", "city": "제주", "c": [33.39, 126.24] },
+      { "n": "월정리", "city": "제주", "c": [33.56, 126.80] }
+    ],
+    "partySize": 2,
+    "companions": ["배우자", "반려견"],
+    "satisfaction": null,
+    "revisitIntent": null,
+    "oneLineReview": "",
+    "dataCompleteness": "complete",
+    "dataNote": "",
+    "costBasisNote": "",
+    "expense": {
+      "total": 1373570,
+      "flight": 367800,
+      "hotel": 272000,
+      "etc": 733770
+    },
+    "fb": { "path": "dashboards/jeju2026/expenses", "schema": 2 },
+    "url": "https://limpkiller-collab.github.io/jeju-travel-2026/"
+  },
+  {
+    "id": "vietnam2026",
+    "title": "닌빈 · 하노이",
+    "en": "Ninh Binh · Hanoi, Vietnam",
+    "emoji": "🛶",
+    "region": "동남아",
+    "domestic": false,
+    "countries": [
+      { "name": "베트남", "isoNumeric": "704" }
+    ],
+    "start": "2026-12-02",
+    "end": "2026-12-05",
+    "desc": "땀꼭에서 짱안 보트와 항무아 노을, 하노이 구시가지 1박. 비엣젯 왕복.",
+    "places": { "맛집": 27, "카페": 16, "관광": 9, "숙소": 2 },
+    "cities": [
+      { "n": "땀꼭", "city": "닌빈", "c": [20.22, 105.94] },
+      { "n": "하노이", "city": "하노이", "c": [21.03, 105.85] }
+    ],
+    "partySize": 2,
+    "companions": ["배우자"],
+    "satisfaction": null,
+    "revisitIntent": null,
+    "oneLineReview": "",
+    "dataCompleteness": "complete",
+    "dataNote": "",
+    "costBasisNote": "",
+    "budget": {
+      "total": 1328400,
+      "flight": 734400,
+      "hotel": 141000,
+      "etc": 453000
+    },
+    "fb": { "path": "dashboards/vietnam2026/expenses", "schema": 2 },
+    "url": "https://limpkiller-collab.github.io/vietnam-travel-2026/"
+  }
+]

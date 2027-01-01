@@ -1,0 +1,50 @@
+[
+  {
+    "id": "wish-lisbon",
+    "city": "리스본",
+    "country": "포르투갈",
+    "countryIso": "620",
+    "region": "유럽",
+    "domestic": false,
+    "coords": [38.7223, -9.1393],
+    "type": "신규 희망",
+    "reason": "트램과 대서양 노을, 여유로운 언덕 골목 산책 (예시 항목)",
+    "bestSeason": "5~6월, 9~10월",
+    "expectedDays": 8,
+    "priority": "높음",
+    "cityTag": "LIS",
+    "status": "위시"
+  },
+  {
+    "id": "wish-newyork",
+    "city": "뉴욕",
+    "country": "미국",
+    "countryIso": "840",
+    "region": "미주",
+    "domestic": false,
+    "coords": [40.7128, -74.0060],
+    "type": "신규 희망",
+    "reason": "아직 비어 있는 미주 첫 여행, 미술관과 브로드웨이 (예시 항목)",
+    "bestSeason": "5월, 9~10월",
+    "expectedDays": 9,
+    "priority": "보통",
+    "cityTag": "JFK",
+    "status": "위시"
+  },
+  {
+    "id": "wish-chiangmai-re",
+    "city": "치앙마이",
+    "country": "태국",
+    "countryIso": "764",
+    "region": "동남아",
+    "domestic": false,
+    "coords": [18.79, 98.98],
+    "type": "재방문 희망",
+    "reason": "겨울 피한 장기 체류와 카페·마사지 루틴 (예시 항목)",
+    "bestSeason": "11~2월",
+    "expectedDays": 9,
+    "priority": "높음",
+    "cityTag": "CNX",
+    "status": "위시"
+  }
+]
