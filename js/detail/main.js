@@ -220,7 +220,7 @@ function renderSchedule() {
 function openPlaceSheet(item) {
   const body = document.getElementById('sheetBody');
   body.innerHTML = `
-    ${item.photo ? `<img class="sheet-img" src="${item.photo}" alt="${item.name}" referrerpolicy="no-referrer" onerror="this.style.display='none'">` : ''}
+    ${item.photo ? `<img class="sheet-img" src="${item.photo}" alt="${item.name}" referrerpolicy="no-referrer">` : ''}
     <h2 style="font-size:20px;font-weight:800">${item.name}${item.starred ? ' ⭐' : ''}</h2>
     ${item.subtitle ? `<p style="margin-top:4px;font-size:13px;color:var(--text-sub)">${item.subtitle}</p>` : ''}
     <div style="margin-top:10px;display:flex;gap:6px;flex-wrap:wrap">
@@ -234,6 +234,10 @@ function openPlaceSheet(item) {
         : ''
     }
   `;
+  const sheetImg = body.querySelector('.sheet-img');
+  if (sheetImg) {
+    sheetImg.addEventListener('error', () => { sheetImg.style.display = 'none'; });
+  }
   openModal('sheetModal');
 }
 
@@ -293,7 +297,7 @@ function renderPlacePanel(kind) {
                   <div class="tile-img">
                     ${
                       it.photo
-                        ? `<img src="${it.photo}" alt="${it.name}" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML='<div class=\\'tile-noimg\\'>${isFood ? '🍜' : '☕'}</div>'">`
+                        ? `<img src="${it.photo}" alt="${it.name}" loading="lazy" referrerpolicy="no-referrer">`
                         : `<div class="tile-noimg">${isFood ? '🍜' : '☕'}</div>`
                     }
                     ${it.starred ? '<span class="tile-star">⭐ 별표</span>' : ''}
@@ -314,6 +318,16 @@ function renderPlacePanel(kind) {
     </div>
   `;
 
+  panel.querySelectorAll('.tile-img img').forEach((img) => {
+    const swap = () => {
+      const box = document.createElement('div');
+      box.className = 'tile-noimg';
+      box.textContent = isFood ? '🍜' : '☕';
+      img.replaceWith(box);
+    };
+    img.addEventListener('error', swap, { once: true });
+    if (img.complete && img.naturalWidth === 0) swap();
+  });
   panel.querySelectorAll('[data-area]').forEach((b) => {
     b.onclick = () => {
       if (isFood) foodArea = b.dataset.area;
