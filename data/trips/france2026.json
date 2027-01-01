@@ -1,0 +1,2261 @@
+{
+  "schemaVersion": 2,
+  "id": "france2026",
+  "meta": {
+    "title": "프랑스",
+    "en": "South of France · Paris",
+    "emoji": "🗼",
+    "subtitle": "남프랑스에서 파리까지 · 11박 12일",
+    "start": "2026-06-02",
+    "end": "2026-06-13",
+    "accentColor": "#6366F1",
+    "tripCode": "france2026",
+    "firebasePath": "dashboards/france2026",
+    "firebaseSchema": 2,
+    "currency": {
+      "code": "EUR",
+      "symbol": "€",
+      "fallbackRate": 1580
+    }
+  },
+  "budget": {
+    "flightKrw": 0,
+    "hotelLocal": 0,
+    "prepaid": []
+  },
+  "days": [
+    {
+      "day": 1,
+      "date": "2026-06-02",
+      "dateLabel": "6/2 화",
+      "title": "출발",
+      "subtitle": "인천국제공항 → 헬싱키 경유",
+      "weather": "",
+      "mapCaption": "",
+      "budgetLocal": 0,
+      "route": [],
+      "items": [
+        {
+          "id": "d1-1",
+          "time": "18:00",
+          "title": "인천국제공항 출발",
+          "desc": "인천공항 제1터미널 출발. 국제선 2시간 전 도착 권장. 체크인 & 출국심사.",
+          "tags": [
+            "항공"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://www.google.com/maps/search/Incheon+International+Airport+Terminal+1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "date": "2026-06-03",
+      "dateLabel": "6/3 수",
+      "title": "도착 & 이동",
+      "subtitle": "헬싱키 → 파리 CDG → 마르세유",
+      "weather": "",
+      "mapCaption": "",
+      "budgetLocal": 0,
+      "route": [],
+      "items": [
+        {
+          "id": "d2-1",
+          "time": "10:25 (현지시각)",
+          "title": "파리 CDG 도착 (AY1571)",
+          "desc": "헬싱키 환승 후 파리 샤를 드 골 공항(CDG) 도착. 입국심사 & 수하물 수령.",
+          "tags": [
+            "항공"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://www.google.com/maps/search/Paris+Charles+de+Gaulle+Airport"
+            }
+          ]
+        },
+        {
+          "id": "d2-2",
+          "time": "12:34 → 15:27",
+          "title": "CDG → Avignon TGV (OUIGO 7841)",
+          "desc": "OUIGO 고속열차 n°7841 · Paris Roissy-CDG 2 공항역 출발 → Avignon TGV역 도착. 소요 2h53. 좌석등급 OUIGO Essential, 수하물 1인당 기내가방 1 + 캐빈가방 1. ⚠️ 마르세유행과 동일 열차편이라 아비뇽에서 환승 없이 그대로 탑승(정차만). 성인 2명 €39×2.",
+          "tags": [
+            "이동"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://www.google.com/maps/dir/Paris+CDG+Airport/Avignon+TGV+Station"
+            }
+          ]
+        },
+        {
+          "id": "d2-3",
+          "time": "15:30 → 16:08",
+          "title": "Avignon TGV → Marseille St-Charles (OUIGO 7841)",
+          "desc": "OUIGO 고속열차 n°7841 (CDG발과 동일 편) · Avignon TGV역 → Marseille Saint-Charles역. 소요 0h38. OUIGO Essential, 수하물 기내1+캐빈1. 성인 2명 €10×2.",
+          "tags": [
+            "이동"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://www.google.com/maps/dir/Avignon+TGV+Station/Gare+Marseille+Saint+Charles"
+            }
+          ]
+        },
+        {
+          "id": "d2-4",
+          "time": "18:00",
+          "title": "구항에 위치한 아늑한 스튜디오 체크인",
+          "desc": "마르세유 구항(Vieux-Port) 부근 Airbnb 스튜디오. 총 2박(6/3~6/5). 짐 정리 후 항구 주변 산책. 아래 \"숙소 상세\"에서 등록 정보 확인.",
+          "tags": [
+            "숙소"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://www.google.com/maps/search/Vieux-Port+Marseille"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "date": "2026-06-04",
+      "dateLabel": "6/4 목",
+      "title": "마르세유",
+      "subtitle": "구항구, 성당, 관광열차",
+      "weather": "",
+      "mapCaption": "",
+      "budgetLocal": 0,
+      "route": [],
+      "items": [
+        {
+          "id": "d3-1",
+          "time": "10:00",
+          "title": "\"Marseille\" Landmark 포토스팟",
+          "desc": "마르세유 시내 인생샷 명소. 도보 이동.",
+          "tags": [
+            "관광"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://maps.app.goo.gl/EbrXFiHjm5hw8wSt8"
+            }
+          ]
+        },
+        {
+          "id": "d3-2",
+          "time": "11:30",
+          "title": "Vieux-Port de Marseille",
+          "desc": "마르세유 구항구 산책. 어시장 & 보트 구경.",
+          "tags": [
+            "관광"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://maps.app.goo.gl/VUi5DAWGWgnm3bUb8"
+            }
+          ]
+        },
+        {
+          "id": "d3-3",
+          "time": "13:00",
+          "title": "점심식사",
+          "desc": "구항구 근처 로컬 카페에서 점심.",
+          "tags": [
+            "meal"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://www.google.com/maps/search/restaurant+near+Vieux+Port+Marseille"
+            }
+          ]
+        },
+        {
+          "id": "d3-4",
+          "time": "14:30",
+          "title": "Les Petits Trains de Marseille",
+          "desc": "구항구 출발 꼬마관광열차. 시내 주요 포인트 순회.",
+          "tags": [
+            "관광"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://maps.app.goo.gl/DP6tXPF2eUWoLiDu5"
+            }
+          ]
+        },
+        {
+          "id": "d3-5",
+          "time": "17:00",
+          "title": "Notre-Dame de la Garde",
+          "desc": "마르세유 최고 전망대. 도시 & 지중해 파노라마 뷰.",
+          "tags": [
+            "관광"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://maps.app.goo.gl/T79dNKbn1gbrVk4D7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "date": "2026-06-05",
+      "dateLabel": "6/5 금",
+      "title": "프로방스 드라이브",
+      "subtitle": "고르드, 루시용, 발랑솔, 무스티에",
+      "weather": "",
+      "mapCaption": "",
+      "budgetLocal": 0,
+      "route": [],
+      "items": [
+        {
+          "id": "d4-1",
+          "time": "10:30",
+          "title": "렌터카 픽업",
+          "desc": "Marseille St Charles 역 앞 렌터카 사무소. 3일 렌탈 (6/5~6/7).",
+          "tags": [
+            "이동"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://www.google.com/maps/search/car+rental+Marseille+Saint+Charles"
+            }
+          ]
+        },
+        {
+          "id": "d4-2",
+          "time": "12:00",
+          "title": "고르드 (Gordes)",
+          "desc": "프로방스 대표 절벽 마을. \"프랑스에서 가장 아름다운 마을\" 선정. 돌담길 & 성 주변 산책. 인근 Abbaye de Sénanque(라벤더 수도원)까지 드라이브 강력 추천.",
+          "tags": [
+            "관광"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://www.google.com/maps/search/Gordes+France"
+            }
+          ]
+        },
+        {
+          "id": "d4-3",
+          "time": "14:30",
+          "title": "루시용 (Roussillon)",
+          "desc": "오렌지빛 절벽 마을. Sentier des Ocres(오커 트레일) 45분 하이킹 필수. 신발이 오커 가루에 물드니 어두운 색 착용 권장.",
+          "tags": [
+            "관광"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://www.google.com/maps/search/Roussillon+France"
+            }
+          ]
+        },
+        {
+          "id": "d4-4",
+          "time": "16:00",
+          "title": "발랑솔 (Valensole)",
+          "desc": "라벤더 밭 (6월 초~중순 개화). 광활한 보라색 들판 포토. 이른 아침 6~8시 방문 시 안개와 라벤더 조합 황금빛 사진 가능.",
+          "tags": [
+            "관광"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://www.google.com/maps/search/Valensole+lavender+field"
+            }
+          ]
+        },
+        {
+          "id": "d4-5",
+          "time": "17:30",
+          "title": "무스티에생트마리",
+          "desc": "프로방스 도예 마을. 절벽 사이 별 전설. 숙박.",
+          "tags": [
+            "관광"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://www.google.com/maps/search/Moustiers-Sainte-Marie+France"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "date": "2026-06-06",
+      "dateLabel": "6/6 토",
+      "title": "베르동 & 코트다쥐르",
+      "subtitle": "베르동 협곡, 생폴드방스",
+      "weather": "",
+      "mapCaption": "",
+      "budgetLocal": 0,
+      "route": [],
+      "items": [
+        {
+          "id": "d5-1",
+          "time": "10:00",
+          "title": "무스티에생트마리 마을 산책",
+          "desc": "중세 마을 골목 & 도자기 공방 구경.",
+          "tags": [
+            "관광"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://www.google.com/maps/search/Moustiers-Sainte-Marie+village"
+            }
+          ]
+        },
+        {
+          "id": "d5-2",
+          "time": "12:00",
+          "title": "점심식사 — La Cantine",
+          "desc": "프로방스 가정식. 제철 채소 & 올리브 오일 요리.",
+          "tags": [
+            "meal"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://www.google.com/maps/search/La+Cantine+Moustiers+Sainte+Marie"
+            }
+          ]
+        },
+        {
+          "id": "d5-3",
+          "time": "13:30",
+          "title": "베르동 협곡 (Gorges du Verdon)",
+          "desc": "유럽의 그랜드 캐니언. 에메랄드빛 협곡 드라이브. Corniche Sublime 루트 추천. Point Sublime 전망대 & Lac de Sainte-Croix 카약 체험.",
+          "tags": [
+            "관광"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://www.google.com/maps/search/Gorges+du+Verdon"
+            }
+          ]
+        },
+        {
+          "id": "d5-4",
+          "time": "16:00",
+          "title": "생폴드방스 (Saint-Paul-de-Vence)",
+          "desc": "중세 예술 마을. 갤러리 & 아틀리에 산책. Fondation Maeght(현대미술관) 방문 추천. 마을 광장에서 페탕크 경기 구경.",
+          "tags": [
+            "관광"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://www.google.com/maps/search/Saint-Paul-de-Vence+France"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "date": "2026-06-07",
+      "dateLabel": "6/7 일",
+      "title": "코트다쥐르 해안",
+      "subtitle": "빌프랑슈, 에즈, 망통",
+      "weather": "",
+      "mapCaption": "",
+      "budgetLocal": 0,
+      "route": [],
+      "items": [
+        {
+          "id": "d6-1",
+          "time": "09:00",
+          "title": "빌프랑슈쉬르메르",
+          "desc": "파스텔 해안 마을. 코트다쥐르 대표 포토 스팟.",
+          "tags": [
+            "관광"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://www.google.com/maps/search/Villefranche-sur-Mer+France"
+            }
+          ]
+        },
+        {
+          "id": "d6-2",
+          "time": "11:30",
+          "title": "에즈 (Èze)",
+          "desc": "해발 427m 절벽 위 중세 마을. Jardin Exotique(선인장 정원, €6) 필수. Parfumerie Fragonard 무료 향수 공장 투어. 니체도 걸었던 Le Sentier Friedrich Nietzsche 하이킹로.",
+          "tags": [
+            "관광"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://www.google.com/maps/search/Eze+Village+France"
+            }
+          ]
+        },
+        {
+          "id": "d6-3",
+          "time": "14:00",
+          "title": "점심식사 — Le Caruso",
+          "desc": "생폴드방스 구시가지. 지중해 프렌치 요리 & 와인.",
+          "tags": [
+            "meal"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://www.google.com/maps/search/Le+Caruso+Saint+Paul+de+Vence"
+            }
+          ]
+        },
+        {
+          "id": "d6-4",
+          "time": "15:30",
+          "title": "망통 (Menton)",
+          "desc": "이탈리아 국경 레몬의 도시. 파스텔 건물이 층층이 쌓인 구시가지. Basilique Saint-Michel 광장 & Promenade du Soleil 해안 산책. 레몬 타르트 꼭 맛볼 것.",
+          "tags": [
+            "관광"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://www.google.com/maps/search/Menton+France+old+town"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "date": "2026-06-08",
+      "dateLabel": "6/8 월",
+      "title": "니스",
+      "subtitle": "구시가지, 프롬나드",
+      "weather": "",
+      "mapCaption": "",
+      "budgetLocal": 0,
+      "route": [],
+      "items": [
+        {
+          "id": "d7-1",
+          "time": "10:30",
+          "title": "렌터카 반납",
+          "desc": "Nice Gare 사무소 반납. 연료 만충 후 키 반환.",
+          "tags": [
+            "이동"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://www.google.com/maps/search/car+rental+Nice+Gare"
+            }
+          ]
+        },
+        {
+          "id": "d7-2",
+          "time": "11:30",
+          "title": "니스 구시가지 (Vieille Ville)",
+          "desc": "좁은 골목 & 파스텔 건물. 로컬 상점 구경.",
+          "tags": [
+            "관광"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://www.google.com/maps/search/Vieille+Ville+Nice"
+            }
+          ]
+        },
+        {
+          "id": "d7-3",
+          "time": "13:00",
+          "title": "점심식사 — Chez Thérésa",
+          "desc": "쿠르살레야 시장 내 소카 전문점. 1925년부터 영업.",
+          "tags": [
+            "meal"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://www.google.com/maps/search/Chez+Theresa+Nice"
+            }
+          ]
+        },
+        {
+          "id": "d7-4",
+          "time": "14:30",
+          "title": "프롬나드 데 장글레",
+          "desc": "니스 대표 해변 산책로. 파란 의자에서 지중해 감상.",
+          "tags": [
+            "관광"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://www.google.com/maps/search/Promenade+des+Anglais+Nice"
+            }
+          ]
+        },
+        {
+          "id": "d7-5",
+          "time": "17:00",
+          "title": "마세나 광장 (Place Masséna)",
+          "desc": "니스 중심 광장. 분수 & 조형물. 트램 정류장.",
+          "tags": [
+            "관광"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://www.google.com/maps/search/Place+Massena+Nice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 8,
+      "date": "2026-06-09",
+      "dateLabel": "6/9 화",
+      "title": "니스",
+      "subtitle": "살레야 광장, 성곽 공원",
+      "weather": "",
+      "mapCaption": "",
+      "budgetLocal": 0,
+      "route": [],
+      "items": [
+        {
+          "id": "d8-1",
+          "time": "09:00",
+          "title": "살레야 꽃시장 (Cours Saleya)",
+          "desc": "니스 전통 꽃·먹거리 시장. 꽃, 과일, 올리브, 라벤더 비누. 시장 내 Chez Thérésa에서 소카 즉석 구이 필수. 오전 7~12시 운영(월 제외).",
+          "tags": [
+            "관광"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://www.google.com/maps/search/Cours+Saleya+Nice"
+            }
+          ]
+        },
+        {
+          "id": "d8-2",
+          "time": "11:00",
+          "title": "카페 — Oui Jelato",
+          "desc": "니스 구시가지 수제 젤라토. 라벤더 맛 추천.",
+          "tags": [
+            "카페"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://www.google.com/maps/search/Oui+Jelato+Nice"
+            }
+          ]
+        },
+        {
+          "id": "d8-3",
+          "time": "14:00",
+          "title": "니스 성곽 공원 (Colline du Château)",
+          "desc": "해발 92m 언덕 공원. 니스 항구 & 해안 파노라마 뷰. 엘리베이터 무료(해변 끝 탑승). 대형 인공 폭포도 볼 만함.",
+          "tags": [
+            "관광"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://www.google.com/maps/search/Colline+du+Chateau+Nice"
+            }
+          ]
+        },
+        {
+          "id": "d8-4",
+          "time": "16:00",
+          "title": "마티스 미술관 or 샤갈 미술관",
+          "desc": "니스의 대표 미술관. 인상파 거장의 작품 감상.",
+          "tags": [
+            "관광"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://www.google.com/maps/search/Musee+Matisse+Nice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 9,
+      "date": "2026-06-10",
+      "dateLabel": "6/10 수",
+      "title": "니스 → 파리",
+      "subtitle": "고속열차 이동, 파리 도착",
+      "weather": "",
+      "mapCaption": "",
+      "budgetLocal": 0,
+      "route": [],
+      "items": [
+        {
+          "id": "d9-1",
+          "time": "05:58",
+          "title": "Nice → Paris Gare de Lyon",
+          "desc": "TGV 약 5시간 40분. 니스역 출발 → 파리 리옹역 도착.",
+          "tags": [
+            "이동"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://www.google.com/maps/dir/Gare+Nice+Ville/Gare+de+Lyon+Paris"
+            }
+          ]
+        },
+        {
+          "id": "d9-2",
+          "time": "15:00",
+          "title": "파리 숙소 체크인",
+          "desc": "마레 지구(Marais District). 파리 중심부, 메트로 접근 용이.",
+          "tags": [
+            "숙소"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://www.google.com/maps/search/Le+Marais+Paris"
+            }
+          ]
+        },
+        {
+          "id": "d9-3",
+          "time": "17:30",
+          "title": "에펠탑 (Tour Eiffel)",
+          "desc": "야경 감상. 트로카데로 광장에서 베스트 포토 스팟.",
+          "tags": [
+            "관광"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://www.google.com/maps/search/Tour+Eiffel+Paris"
+            }
+          ]
+        },
+        {
+          "id": "d9-4",
+          "time": "19:00",
+          "title": "저녁 식사",
+          "desc": "에펠탑 근처 레스토랑. 야경 디너.",
+          "tags": [
+            "meal"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://www.google.com/maps/search/restaurant+near+Tour+Eiffel+Paris"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 10,
+      "date": "2026-06-11",
+      "dateLabel": "6/11 목",
+      "title": "파리",
+      "subtitle": "루브르, 튈르리 정원, 콩코르드",
+      "weather": "",
+      "mapCaption": "",
+      "budgetLocal": 0,
+      "route": [],
+      "items": [
+        {
+          "id": "d10-1",
+          "time": "09:00",
+          "title": "루브르 박물관 (Musée du Louvre)",
+          "desc": "세계 최대 미술관. 모나리자, 밀로의 비너스, 사모트라케의 니케. 화요일 휴관 주의. 줄 피하려면 오전 9시 개관 전 도착 or 온라인 사전 예약 필수.",
+          "tags": [
+            "관광"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://www.google.com/maps/search/Musee+du+Louvre+Paris"
+            }
+          ]
+        },
+        {
+          "id": "d10-2",
+          "time": "12:30",
+          "title": "점심식사 — Petit Vendôme",
+          "desc": "루브르 근처 로컬 비스트로. 크루아상 & 잠봉뵈르 샌드위치.",
+          "tags": [
+            "meal"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://www.google.com/maps/search/Petit+Vendome+Paris"
+            }
+          ]
+        },
+        {
+          "id": "d10-3",
+          "time": "14:00",
+          "title": "튈르리 정원 (Jardin des Tuileries)",
+          "desc": "루브르~콩코르드 광장 잇는 프랑스식 정원. 산책.",
+          "tags": [
+            "관광"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://www.google.com/maps/search/Jardin+des+Tuileries+Paris"
+            }
+          ]
+        },
+        {
+          "id": "d10-4",
+          "time": "16:00",
+          "title": "콩코르드 광장 → 샹젤리제",
+          "desc": "파리 대표 거리. 쇼핑 & 개선문까지 산책.",
+          "tags": [
+            "관광"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://www.google.com/maps/search/Champs+Elysees+Paris"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 11,
+      "date": "2026-06-12",
+      "dateLabel": "6/12 금",
+      "title": "파리",
+      "subtitle": "몽마르트르, 오르세, 생제르맹",
+      "weather": "",
+      "mapCaption": "",
+      "budgetLocal": 0,
+      "route": [],
+      "items": [
+        {
+          "id": "d11-1",
+          "time": "09:00",
+          "title": "몽마르트르 (Montmartre)",
+          "desc": "사크레쾨르 성당 & Place du Tertre 화가의 거리. 테르트르 광장에서 초상화 즉석 제작. 좁은 계단길 & 포도밭(Vigne du Clos Montmartre) 산책 코스.",
+          "tags": [
+            "관광"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://www.google.com/maps/search/Sacre+Coeur+Montmartre+Paris"
+            }
+          ]
+        },
+        {
+          "id": "d11-2",
+          "time": "12:00",
+          "title": "점심식사 — Mamiche",
+          "desc": "몽마르트르 인기 베이커리. 수제빵 & 페이스트리.",
+          "tags": [
+            "meal"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://www.google.com/maps/search/Mamiche+Paris"
+            }
+          ]
+        },
+        {
+          "id": "d11-3",
+          "time": "14:00",
+          "title": "오르세 미술관 or 마레 지구",
+          "desc": "인상파 미술관 또는 마레 지구 빈티지 숍 투어.",
+          "tags": [
+            "관광"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://www.google.com/maps/search/Musee+Orsay+Paris"
+            }
+          ]
+        },
+        {
+          "id": "d11-4",
+          "time": "16:00",
+          "title": "생제르맹 데 프레",
+          "desc": "파리 카페 문화의 성지. Café de Flore, Les Deux Magots.",
+          "tags": [
+            "카페"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://www.google.com/maps/search/Cafe+de+Flore+Paris"
+            }
+          ]
+        },
+        {
+          "id": "d11-5",
+          "time": "18:00",
+          "title": "센 강 유람선 (Bateaux Mouches)",
+          "desc": "석양 크루즈. 에펠탑 & 노트르담 야경. 약 1시간.",
+          "tags": [
+            "관광"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://www.google.com/maps/search/Bateaux+Mouches+Paris"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 12,
+      "date": "2026-06-13",
+      "dateLabel": "6/13 토",
+      "title": "귀국",
+      "subtitle": "파리 CDG → 헬싱키 → 인천",
+      "weather": "",
+      "mapCaption": "",
+      "budgetLocal": 0,
+      "route": [],
+      "items": [
+        {
+          "id": "d12-1",
+          "time": "16:00",
+          "title": "파리 CDG → 헬싱키",
+          "desc": "Finnair AY1572. 오전 자유시간 후 공항 이동.",
+          "tags": [
+            "항공"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://www.google.com/maps/search/Paris+CDG+Airport"
+            }
+          ]
+        },
+        {
+          "id": "d12-2",
+          "time": "21:30",
+          "title": "헬싱키 → 인천",
+          "desc": "Finnair AY0041. 환승 후 인천행. 다음날 오전 도착.",
+          "tags": [
+            "항공"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://www.google.com/maps/search/Helsinki+Vantaa+Airport"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "places": {
+    "areas": [
+      {
+        "id": "marseille",
+        "label": "⚓ 마르세유"
+      },
+      {
+        "id": "provence",
+        "label": "💜 프로방스"
+      },
+      {
+        "id": "cotedazur",
+        "label": "🎨 코트다쥐르"
+      },
+      {
+        "id": "nice",
+        "label": "🌊 니스"
+      },
+      {
+        "id": "paris",
+        "label": "🗼 파리"
+      }
+    ],
+    "restaurants": [
+      {
+        "id": "food-1",
+        "name": "Chez Étienne",
+        "subtitle": "シェ・エティエンヌ",
+        "area": "marseille",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 2",
+          "로컬"
+        ],
+        "rating": "€15",
+        "photo": "",
+        "desc": "마르세유 구시가지(르 파니에) 골목 안 전설적 피자집. 장작 화덕 피자와 진한 부야베스가 유명. 현지인 줄 서는 곳. · 추천: 장작 화덕 피자, 부야베스(Bouillabaisse) · 영업: 월~토 12:00-14:00, 19:00-23:30 / 일 휴무",
+        "mapUrl": "https://www.google.com/maps/search/Chez+Étienne+Marseille+Le+Panier"
+      },
+      {
+        "id": "food-2",
+        "name": "La Boîte à Sardine",
+        "subtitle": "라 부아뜨 아 사르딘",
+        "area": "marseille",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "local-rec"
+        ],
+        "rating": "€20",
+        "photo": "",
+        "desc": "마르세유 항구 근처 해산물 비스트로. 신선한 정어리 요리와 해산물 플래터가 시그니처. 숨겨진 보석 같은 곳. · 추천: 정어리 구이, 해산물 플래터, 부야베스 · 영업: 화~토 12:00-14:00, 목금 19:00-23:30 / 일월 휴무",
+        "mapUrl": "https://www.google.com/maps/search/La+Boîte+à+Sardine+Marseille"
+      },
+      {
+        "id": "food-3",
+        "name": "Restaurant Gérard",
+        "subtitle": "레스토랑 제라르",
+        "area": "marseille",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "로컬"
+        ],
+        "rating": "€18",
+        "photo": "",
+        "desc": "쿠르줄리앙(Cours Julien) 지역 유기농 프로방스 레스토랑. 지중해 제철 채소와 허브를 활용한 건강한 요리. · 추천: 제철 채소 요리, 프로방스 허브 샐러드 · 영업: 화~토 11:00-15:00, 18:00-00:00 / 일월 휴무",
+        "mapUrl": "https://www.google.com/maps/search/Restaurant+Gérard+Cours+Julien+Marseille"
+      },
+      {
+        "id": "food-4",
+        "name": "La Cantinetta",
+        "subtitle": "라 캉티네따",
+        "area": "marseille",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "로컬"
+        ],
+        "rating": "€15",
+        "photo": "",
+        "desc": "마르세유 쿠르줄리앙의 인기 이탈리안 레스토랑. 수제 파스타와 안티파스토가 훌륭. 테라스 좌석 추천. · 추천: 수제 파스타, 안티파스토, 티라미수 · 영업: 월~토 12:00-14:00, 19:00-23:30 / 일 휴무",
+        "mapUrl": "https://www.google.com/maps/search/La+Cantinetta+Marseille+Cours+Julien"
+      },
+      {
+        "id": "food-5",
+        "name": "La Cantine",
+        "subtitle": "라 캉틴",
+        "area": "provence",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 4",
+          "로컬"
+        ],
+        "rating": "€20",
+        "photo": "",
+        "desc": "무스티에생트마리 마을의 프로방스 가정식 레스토랑. 라벤더향 가득한 마을에서 즐기는 소박한 향토 요리. · 추천: 프로방스 제철 요리, 라따뚜이 · 영업: 매일 12:00-14:30, 19:00-23:00",
+        "mapUrl": "https://www.google.com/maps/search/La+Cantine+Moustiers-Sainte-Marie"
+      },
+      {
+        "id": "food-6",
+        "name": "Le Couvert",
+        "subtitle": "르 쿠베르",
+        "area": "provence",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "local-rec"
+        ],
+        "rating": "€22",
+        "photo": "",
+        "desc": "무스티에생트마리의 현지 특산물 전문점. 프로방스산 올리브, 타프나드, 치즈 등을 맛볼 수 있는 델리. · 추천: 올리브 타프나드, 염소치즈, 로컬 와인 · 영업: 정보 없음",
+        "mapUrl": "https://www.google.com/maps/search/Le+Couvert+Moustiers-Sainte-Marie"
+      },
+      {
+        "id": "food-7",
+        "name": "Le Caruso",
+        "subtitle": "르 카루소",
+        "area": "cotedazur",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 6",
+          "로컬"
+        ],
+        "rating": "€25",
+        "photo": "",
+        "desc": "중세마을 생폴드방스(Saint-Paul-de-Vence) 구시가지 내 프렌치 전통 레스토랑. 지중해 뷰와 함께하는 식사. · 추천: 지중해 요리, 프로방스 와인 · 영업: 정보 없음",
+        "mapUrl": "https://www.google.com/maps/search/Le+Caruso+Saint-Paul-de-Vence"
+      },
+      {
+        "id": "food-8",
+        "name": "Chez Thérésa",
+        "subtitle": "シェ・テレサ (1925년~)",
+        "area": "nice",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 8",
+          "일정 포함"
+        ],
+        "rating": "€8",
+        "photo": "",
+        "desc": "1925년부터 쿠르살레야(Cours Saleya) 꽃시장에서 소카(Socca)를 구워온 니스 소카 원조. 병아리콩 반죽 크레페. · 추천: 소카(Socca), 파리나타(Farinata) · 영업: 화~토 09:30-15:00 / 일월 휴무",
+        "mapUrl": "https://www.google.com/maps/search/Chez+Thérésa+Cours+Saleya+Nice"
+      },
+      {
+        "id": "food-9",
+        "name": "Chez Pipo",
+        "subtitle": "シェ・ピポ (1923년~)",
+        "area": "nice",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 9",
+          "로컬"
+        ],
+        "rating": "€10",
+        "photo": "",
+        "desc": "1923년 개업한 니스 항구 근처 소카 전문점. 100년 역사의 장작 화덕에서 구워내는 바삭한 소카가 대표 메뉴. · 추천: 소카(Socca), 피사라디에르(Pissaladière) · 영업: 수~일 11:30-15:00, 17:30-22:00 / 월화 휴무",
+        "mapUrl": "https://www.google.com/maps/search/Chez+Pipo+Nice+Port"
+      },
+      {
+        "id": "food-10",
+        "name": "Chez Acchiardo",
+        "subtitle": "シェ・アッキアルド (1927년~, 5대째)",
+        "area": "nice",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "local-rec"
+        ],
+        "rating": "€18",
+        "photo": "",
+        "desc": "1927년부터 5대째 이어온 구시가지 니스 가정식 레스토랑. 진정한 니수아즈 퀴진을 맛볼 수 있는 현지인 성지. · 추천: 라타투이(Ratatouille), 니수아즈 샐러드 · 영업: 월~금 12:00-14:00, 19:00-22:00 / 토일 휴무",
+        "mapUrl": "https://www.google.com/maps/search/Chez+Acchiardo+Nice+Vieux"
+      },
+      {
+        "id": "food-11",
+        "name": "La Maison de Marie",
+        "subtitle": "라 메종 드 마리",
+        "area": "nice",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "로컬"
+        ],
+        "rating": "€22",
+        "photo": "",
+        "desc": "니스 구시가지 숨겨진 안뜰(Courtyard)의 프렌치 비스트로. 고즈넉한 테라스에서 즐기는 프로방스 런치 세트. · 추천: 프렌치 비스트로 런치 세트, 디저트 · 영업: 매일 12:00-14:30, 19:00-23:00",
+        "mapUrl": "https://www.google.com/maps/search/La+Maison+de+Marie+Nice"
+      },
+      {
+        "id": "food-12",
+        "name": "Petit Vendôme",
+        "subtitle": "쁘띠 방돔",
+        "area": "paris",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 10",
+          "일정 포함"
+        ],
+        "rating": "€8",
+        "photo": "",
+        "desc": "파리 2구의 전설적 잠봉뵈르(Jambon-Beurre) 샌드위치 가게. 파리 최고의 바게트 샌드위치로 현지인·관광객 모두 줄 서는 곳. · 추천: 잠봉뵈르(Jambon-Beurre) 샌드위치 · 영업: 정보 없음",
+        "mapUrl": "https://www.google.com/maps/search/Petit+Vendôme+Paris+Rue+des+Capucines"
+      },
+      {
+        "id": "food-13",
+        "name": "Le Moulin de la Croix Nivert",
+        "subtitle": "르 물랭 드 라 크루아 니베르",
+        "area": "paris",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "local-rec"
+        ],
+        "rating": "€5",
+        "photo": "",
+        "desc": "에펠탑 근처 15구의 수상 경력 불랑제리. 바삭하고 버터향 가득한 크루아상과 비에누아즈리가 아침을 깨운다. · 추천: 크루아상(Croissant), 팡오쇼콜라(Pain au chocolat) · 영업: 화~금 07:00-20:30, 토 07:00-20:00, 일 07:00-14:00 / 월 휴무",
+        "mapUrl": "https://www.google.com/maps/search/Le+Moulin+de+la+Croix+Nivert+Paris"
+      },
+      {
+        "id": "food-14",
+        "name": "Lou Pistou",
+        "subtitle": "루 피스투",
+        "area": "marseille",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "로컬"
+        ],
+        "rating": "€12",
+        "photo": "",
+        "desc": "르 파니에(Le Panier) 골목의 소박한 프로방스 가정식 식당. 신선 채소 수프 \"피스투\"와 아욜리(마늘 마요네즈) 소스 요리가 메인. 현지 아주머니 솜씨 그대로. · 추천: 수프 오 피스투(Soupe au Pistou), 아욜리 플래터 · 영업: 화~금 12:00-14:00, 19:00-23:30 / 토일월 휴무",
+        "mapUrl": "https://www.google.com/maps/search/Lou+Pistou+Marseille+Le+Panier"
+      },
+      {
+        "id": "food-15",
+        "name": "Noailles 파니스",
+        "subtitle": "파니스·소시쏭 길거리",
+        "area": "marseille",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "로컬"
+        ],
+        "rating": "€3",
+        "photo": "",
+        "desc": "노아이 시장(Marché des Noailles) 주변 길거리음식. 파니스(Panisse: 병아리콩 튀김)는 마르세유 소울푸드. 한 접시 €3~. 시장 골목 탐험과 함께 즐기기. · 추천: 파니스(Panisse), 피타 케밥, 향신료 시장 · 영업: 정보 없음",
+        "mapUrl": "https://www.google.com/maps/search/Marché+Noailles+Marseille+street+food"
+      },
+      {
+        "id": "food-16",
+        "name": "Lou Pilha Leva",
+        "subtitle": "루 필라 레바",
+        "area": "nice",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "일정 포함"
+        ],
+        "rating": "€5",
+        "photo": "",
+        "desc": "니스 구시가지 Place Centrale 중심 광장의 소카·니수아즈 전문 패스트푸드. 긴 테이블에 서서 먹는 현지 스타일. 소카(병아리콩 크레페), 피살라디에르(양파 타르트) 추천. · 추천: 소카(Socca), 피살라디에르(Pissaladière), 토르토니(Tourton) · 영업: 월화 11:00-22:00, 수 11:00-20:00, 목~일 11:00-22:00",
+        "mapUrl": "https://www.google.com/maps/search/Lou+Pilha+Leva+Nice"
+      },
+      {
+        "id": "food-17",
+        "name": "René Socca",
+        "subtitle": "르네 소카 (1943년~)",
+        "area": "nice",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "로컬"
+        ],
+        "rating": "€6",
+        "photo": "",
+        "desc": "1943년 개업. 니스 구시가지 뒷골목 소카 전문점. 화덕에서 막 구운 바삭한 소카를 신문지에 싸서 주는 투박한 스타일. 현지인들이 말하는 \"진짜 소카\". · 추천: 소카(Socca), 니수아즈 피자 · 영업: 매일 08:00-21:00",
+        "mapUrl": "https://www.google.com/maps/search/René+Socca+Nice+Vieux"
+      },
+      {
+        "id": "food-18",
+        "name": "Bouillon Pigalle",
+        "subtitle": "부이용 피갈 (몽마르트르)",
+        "area": "paris",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "local-rec"
+        ],
+        "rating": "€15",
+        "photo": "",
+        "desc": "몽마르트르 피갈 역 근처 가성비 최고 전통 부이용. 소 골수 카나페, 달팽이 버터구이, 스테이크 프리트 등 정통 파리지앵 요리를 €15 내외에. 웨이팅 있지만 가치 있음. · 추천: 소 골수 카나페, 달팽이 버터구이, 크렘 브륄레 · 영업: 매일 12:00-00:00",
+        "mapUrl": "https://www.google.com/maps/search/Bouillon+Pigalle+Paris+Montmartre"
+      },
+      {
+        "id": "food-19",
+        "name": "Chez Janou",
+        "subtitle": "쉐 자누 (마레)",
+        "area": "paris",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "로컬"
+        ],
+        "rating": "€20",
+        "photo": "",
+        "desc": "마레 지구 코너 테라스의 프로방스 비스트로. 압생트를 넣은 무스 오 쇼콜라와 올리브 타프나드가 시그니처. 현지인·여행자 모두 즐겨 찾는 아지트 분위기. · 추천: 무스 오 쇼콜라, 올리브 타프나드, 프로방스 양고기 · 영업: 월~금 12:00-15:00, 19:00-00:00 / 토일 08:00-02:00",
+        "mapUrl": "https://www.google.com/maps/search/Chez+Janou+Paris+Marais+Rue+Roger+Verlomme"
+      },
+      {
+        "id": "food-20",
+        "name": "Bouillon Chartier",
+        "subtitle": "부이용 샤르티에 (1896년~)",
+        "area": "paris",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "일정 포함"
+        ],
+        "rating": "€14",
+        "photo": "",
+        "desc": "1896년 개업. 파리 2구의 전설적 전통 부이용. 웅장한 벨에포크 홀에서 먹는 파리지앵 노동자 요리. 메뉴판이 무려 €12~15. 오전 11시 오픈 전 줄 서는 것 추천. · 추천: 소 골수·빵(Os à Moelle), 그라탱 도피누아, 타르트 타탱 · 영업: 매일 11:30-24:00",
+        "mapUrl": "https://www.google.com/maps/search/Bouillon+Chartier+Paris+Montmartre"
+      },
+      {
+        "id": "food-21",
+        "name": "Les Garçons",
+        "subtitle": "레 가르송 (빌프랑슈)",
+        "area": "cotedazur",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "로컬"
+        ],
+        "rating": "€15",
+        "photo": "",
+        "desc": "빌프랑슈쉬르메르 해안의 가성비 좋은 캐주얼 레스토랑. 신선한 해산물과 니수아즈 샐러드. 테라스에서 에메랄드빛 만(灣) 뷰와 함께하는 점심이 일품. · 추천: 니수아즈 샐러드, 신선 생선 구이, 로제 와인 · 영업: 정보 없음",
+        "mapUrl": "https://www.google.com/maps/search/Les+Garcons+Villefranche+sur+Mer"
+      },
+      {
+        "id": "food-22",
+        "name": "Coquille Bistrot Marin",
+        "subtitle": "코킬 비스트로 마랭",
+        "area": "marseille",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 3 근처",
+          "로컬"
+        ],
+        "rating": "€15",
+        "photo": "",
+        "desc": "마르세유 구항구 바로 앞 현지인 단골 비스트로. 정어리·앤초비 피자와 해산물 스프가 시그니처. 점심 시간 줄 서는 진짜 로컬 맛집. · 추천: 정어리 피자, 앤초비 피자, 해산물 수프 · 영업: 화~일 12:00-16:00, 19:30-23:00 / 월 휴무",
+        "mapUrl": "https://www.google.com/maps/search/Coquille+Bistrot+Marin+Marseille+Vieux+Port"
+      },
+      {
+        "id": "food-23",
+        "name": "Le Castrum",
+        "subtitle": "르 카스트룸 (루시용)",
+        "area": "provence",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 4 근처",
+          "로컬"
+        ],
+        "rating": "€15",
+        "photo": "",
+        "desc": "루시용 오커 절벽 마을의 전망 테라스 레스토랑. 불꽃빛 절벽을 바라보며 즐기는 프로방스 런치. 지역 제철 식재료 활용 일일 특선 메뉴(Plat du Jour). · 추천: 프로방스 샐러드, 일일 특선 메뉴(Plat du Jour) · 영업: 정보 없음",
+        "mapUrl": "https://www.google.com/maps/search/Le+Castrum+Roussillon+Provence"
+      },
+      {
+        "id": "food-24",
+        "name": "Auberge des Cavaliers",
+        "subtitle": "오베르주 데 카발리에",
+        "area": "provence",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 5 근처",
+          "local-rec"
+        ],
+        "rating": "€22",
+        "photo": "",
+        "desc": "베르동 협곡 입구 오베르주(시골 여관) 레스토랑. 프로방스산 어린 양고기 구이와 라벤더 꿀 소스가 시그니처. 협곡 드라이브 전후 들르기 좋은 소박한 향토식. · 추천: 프로방스 양고기 구이, 라벤더 꿀 소스, 로컬 로제 와인 · 영업: 정보 없음",
+        "mapUrl": "https://www.google.com/maps/search/Auberge+Gorges+du+Verdon+restaurant"
+      },
+      {
+        "id": "food-25",
+        "name": "Le Café du Commerce",
+        "subtitle": "르 카페 뒤 코메르스 (15구)",
+        "area": "paris",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 9 근처",
+          "로컬"
+        ],
+        "rating": "€16",
+        "photo": "",
+        "desc": "파리 15구 에펠탑 근처 현지인 전통 브라스리. 넓고 화려하지 않은 공간에서 스테이크 프리트(Steak Frites)를 €16에 즐기는 파리지앵 일상식. 대형 목조 인테리어가 따뜻한 분위기. · 추천: 스테이크 프리트(Steak Frites), 달팽이 버터구이(Escargot) · 영업: 매일 12:00-14:30, 19:00-22:30",
+        "mapUrl": "https://www.google.com/maps/search/Le+Café+du+Commerce+Paris+15+arrondissement"
+      },
+      {
+        "id": "food-26",
+        "name": "Les Philosophes",
+        "subtitle": "레 필로조프 (마레)",
+        "area": "paris",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 11 근처",
+          "로컬"
+        ],
+        "rating": "€15",
+        "photo": "",
+        "desc": "파리 마레 지구 코너 테라스의 클래식 비스트로. 치즈보드와 로컬 와인 조합이 압권. 점심 세트 €15~로 합리적이며 생제르맹 주변 산책 후 방문하기 좋음. 테라스 분위기 최고. · 추천: 치즈보드, 로컬 와인, 프랑스 전통 스튜(Pot-au-Feu) · 영업: 매일 09:00-02:00",
+        "mapUrl": "https://www.google.com/maps/search/Les+Philosophes+Paris+Marais"
+      }
+    ],
+    "cafes": [
+      {
+        "id": "cafe-1",
+        "name": "Oui Jelato",
+        "subtitle": "우이 젤라또",
+        "area": "nice",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 8",
+          "디저트"
+        ],
+        "rating": "€5",
+        "photo": "",
+        "desc": "니스 구시가지 인기 젤라또 가게. 신선한 재료로 매일 만드는 수제 젤라또. 시즌별 한정 플레이버가 특별. · 추천: 시즌 플레이버, 피스타치오, 망고 · 영업: 매일 11:00-23:00",
+        "mapUrl": "https://www.google.com/maps/search/Oui+Jelato+Nice+Vieux"
+      },
+      {
+        "id": "cafe-2",
+        "name": "La maison de celine pâtisserie",
+        "subtitle": "라 메종 드 셀린 파티스리",
+        "area": "nice",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "디저트"
+        ],
+        "rating": "€6",
+        "photo": "",
+        "desc": "니스 구시가지의 프렌치 파티스리. 피스타치오 크루아상과 수제 마카롱이 시그니처. 아침 일찍 방문 추천. · 추천: 피스타치오 크루아상, 초콜릿 마카롱 · 영업: 화~토 08:30-18:00 / 일월 휴무",
+        "mapUrl": "https://www.google.com/maps/search/La+maison+de+celine+patisserie+Nice"
+      },
+      {
+        "id": "cafe-3",
+        "name": "Café Verlet",
+        "subtitle": "카페 베를레 (1880년~)",
+        "area": "paris",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 11",
+          "cafe-type"
+        ],
+        "rating": "€5",
+        "photo": "",
+        "desc": "1880년부터 파리 1구에서 커피를 볶아온 역사적 로스터리. 팔레루아얄 근처에서 싱글오리진 원두를 직접 로스팅. · 추천: 싱글오리진 에스프레소, 카페크렘 · 영업: 월~토 09:30-19:00 / 일 휴무",
+        "mapUrl": "https://www.google.com/maps/search/Café+Verlet+Paris+Rue+Saint-Honoré"
+      },
+      {
+        "id": "cafe-4",
+        "name": "I/O Café",
+        "subtitle": "아이오 카페",
+        "area": "paris",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "cafe-type"
+        ],
+        "rating": "€5",
+        "photo": "",
+        "desc": "파리 마레지구의 3세대 스페셜티 커피숍. 미니멀한 인테리어와 정성스런 라떼아트. 현지 커피 러버들의 아지트. · 추천: 라떼, 플랫화이트, 브이60 드립 · 영업: 월~금 08:30-18:00, 토 10:00-18:00 / 일 휴무",
+        "mapUrl": "https://www.google.com/maps/search/IO+Café+Marais+Paris"
+      },
+      {
+        "id": "cafe-5",
+        "name": "Café de Flore",
+        "subtitle": "카페 드 플로르 (1887년~)",
+        "area": "paris",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 12",
+          "뷰 맛집"
+        ],
+        "rating": "€8",
+        "photo": "",
+        "desc": "1887년 개업 생제르맹 데 프레의 전설적 카페. 사르트르, 보부아르, 피카소가 앉았던 자리에서 커피를 마시는 경험. · 추천: 카페오레(Café au Lait), 크루아상 · 영업: 매일 07:30-01:30",
+        "mapUrl": "https://www.google.com/maps/search/Café+de+Flore+Paris+Boulevard+Saint-Germain"
+      },
+      {
+        "id": "cafe-6",
+        "name": "Maison Charlie",
+        "subtitle": "메종 샤를리 (마르세유)",
+        "area": "marseille",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "cafe-type"
+        ],
+        "rating": "€4",
+        "photo": "",
+        "desc": "마르세유 항구 근처 로컬 베이커리 카페. 포카치나 뒤 주르(오늘의 포카치나)와 진한 핫초코가 시그니처. 별점 4.7, 1000개 이상 리뷰. 현지인 아침 단골. · 추천: 포카치나 뒤 주르(Focaccina du Jour), 핫초코(Chocolat Chaud) · 영업: 화~일 12:00-22:30 / 월 휴무",
+        "mapUrl": "https://www.google.com/maps/search/Maison+Charlie+Marseille+bakery"
+      },
+      {
+        "id": "cafe-7",
+        "name": "Les Navettes des Accoules",
+        "subtitle": "레 나베뜨 데 자쿨",
+        "area": "marseille",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "디저트"
+        ],
+        "rating": "€3",
+        "photo": "",
+        "desc": "마르세유 전통 과자 나베트(Navette) 원조 빵집. 오렌지꽃 향이 나는 배 모양 비스킷. 이스트 없이 만드는 마르세유 소울 과자. 기념품으로도 제격. · 추천: 나베뜨(Navette), 피코(Ficot) · 영업: 매일 09:30-19:00",
+        "mapUrl": "https://www.google.com/maps/search/Les+Navettes+des+Accoules+Marseille"
+      },
+      {
+        "id": "cafe-8",
+        "name": "Boot Café",
+        "subtitle": "부트 카페 (마레)",
+        "area": "paris",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "cafe-type"
+        ],
+        "rating": "€5",
+        "photo": "",
+        "desc": "마레 지구 Pont aux Choux 거리의 전 구두방(cobbler's shop) 개조 미니 카페. 벨빌(Belleville) 원두를 사용하는 스페셜티 커피. 마레에서 가장 힙하고 맛있는 커피로 현지인 추천 1순위. · 추천: 플랫화이트, 에스프레소, 시즌 페이스트리 · 영업: 월~금 08:30-17:00, 토일 10:00-17:30",
+        "mapUrl": "https://www.google.com/maps/search/Boot+Café+Paris+Marais+Pont+aux+Choux"
+      },
+      {
+        "id": "cafe-9",
+        "name": "Café Lomi",
+        "subtitle": "카페 로미 (몽마르트르)",
+        "area": "paris",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "cafe-type"
+        ],
+        "rating": "€5",
+        "photo": "",
+        "desc": "몽마르트르 피갈 근처 현장 로스팅 스페셜티 카페. 원두를 직접 roasting하며 현지 커피 애호가들의 아지트. 빈티지 창고 인테리어에서 즐기는 핸드드립 & 에스프레소. · 추천: 싱글오리진 드립, 카푸치노, 수제 케이크 · 영업: 월~금 08:00-18:00, 토일 10:00-19:00",
+        "mapUrl": "https://www.google.com/maps/search/Café+Lomi+Paris+Montmartre+Marcadet"
+      },
+      {
+        "id": "cafe-10",
+        "name": "Café Marguerite",
+        "subtitle": "카페 마르게리트 (무스티에)",
+        "area": "provence",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 4 근처",
+          "cafe-type"
+        ],
+        "rating": "€5",
+        "photo": "",
+        "desc": "무스티에생트마리 마을 성당 뷰 테라스 유기농 카페. 라벤더 음료, 유기농 타파스, 홈메이드 케이크. 절벽 폭포 소리 들으며 즐기는 힐링 카페. · 추천: 라벤더 레모네이드, 유기농 타르트, 카페오레 · 영업: 매일 08:00-00:00",
+        "mapUrl": "https://www.google.com/maps/search/Café+Marguerite+Moustiers-Sainte-Marie"
+      },
+      {
+        "id": "cafe-11",
+        "name": "Le Café de la Fontaine",
+        "subtitle": "르 카페 드 라 퐁텐 (고르드)",
+        "area": "provence",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 4 근처",
+          "cafe-type"
+        ],
+        "rating": "€4",
+        "photo": "",
+        "desc": "고르드 마을 광장 분수 앞 로컬 테라스 카페. 프로방스식 로컬 타르트와 카페오레가 대표 메뉴. 절벽 마을 골목 산책 후 쉬어가기 딱 좋은 곳. · 추천: 로컬 타르트, 카페오레, 라벤더 아이스크림 · 영업: 정보 없음",
+        "mapUrl": "https://www.google.com/maps/search/Café+Fontaine+Gordes+village+Provence"
+      },
+      {
+        "id": "cafe-12",
+        "name": "Le Café de la Place",
+        "subtitle": "르 카페 드 라 플라스 (생폴)",
+        "area": "cotedazur",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 5 근처",
+          "cafe-type"
+        ],
+        "rating": "€5",
+        "photo": "",
+        "desc": "생폴드방스 마을 광장 앞 카페. 현지인들이 페탕크(쇠공 굴리기) 경기를 하며 카페오레를 즐기는 진짜 프로방스 일상 풍경. 마을 게이트 바로 앞 위치. · 추천: 카페오레, 밀크피즈, 크루아상 · 영업: 매일 07:00-00:00 (여름 기준)",
+        "mapUrl": "https://www.google.com/maps/search/Le+Café+de+la+Place+Saint-Paul-de-Vence"
+      },
+      {
+        "id": "cafe-13",
+        "name": "La Baleine Joyeuse",
+        "subtitle": "라 발렌 주아이즈 (빌프랑슈)",
+        "area": "cotedazur",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 6 근처",
+          "cafe-type"
+        ],
+        "rating": "€4",
+        "photo": "",
+        "desc": "빌프랑슈쉬르메르 항구 앞 해변 로컬 카페. 에메랄드빛 만(灣)을 바라보며 즐기는 아침 크루아상과 에스프레소. 현지인들이 매일 아침 들르는 단골집. · 추천: 에스프레소, 크루아상, 오렌지 주스 · 영업: 매일 08:00-17:00",
+        "mapUrl": "https://www.google.com/maps/search/La+Baleine+Joyeuse+Villefranche+sur+Mer"
+      },
+      {
+        "id": "cafe-14",
+        "name": "Café du Commerce Menton",
+        "subtitle": "카페 뒤 코메르스 (망통 구시가)",
+        "area": "cotedazur",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 6 근처",
+          "디저트"
+        ],
+        "rating": "€4",
+        "photo": "",
+        "desc": "망통 구시가지 현지인 카페. 이 도시 명물인 레몬 타르트(Tarte au Citron)를 꼭 주문해볼 것. 이탈리아 국경 도시 특유의 활기찬 분위기. · 추천: 레몬 타르트(Tarte au Citron), 에스프레소 · 영업: 정보 없음",
+        "mapUrl": "https://www.google.com/maps/search/Café+du+Commerce+Menton+old+town"
+      },
+      {
+        "id": "cafe-15",
+        "name": "Boulangerie Serain Cappa",
+        "subtitle": "불랑주리 세랭 카파 (니스)",
+        "area": "nice",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 8 근처",
+          "디저트"
+        ],
+        "rating": "€3",
+        "photo": "",
+        "desc": "니스 살레야 꽃시장 근처 현지인 아침 단골 빵집. 판 바냐(Pan Bagnat: 니스식 참치 샌드위치)와 피살라디에르(양파 타르트)가 메인. 8시 오픈 후 빠르게 소진. · 추천: 판 바냐(Pan Bagnat), 피살라디에르(Pissaladière), 버터 크루아상 · 영업: 화~토 08:00-19:00 / 월 휴무",
+        "mapUrl": "https://www.google.com/maps/search/Boulangerie+Serain+Cappa+Nice"
+      },
+      {
+        "id": "cafe-16",
+        "name": "Fenocchio",
+        "subtitle": "페노키오 (1966년~)",
+        "area": "nice",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 8 근처",
+          "디저트"
+        ],
+        "rating": "€3",
+        "photo": "",
+        "desc": "1966년 개업한 니스 구시가지 전설의 젤라또. Place Rossetti에서 도보 1분. 무려 94가지 플레이버 중 라벤더·올리브·피스타치오 추천. 현지인도 줄 서는 곳. · 추천: 라벤더 젤라또, 올리브 젤라또, 피스타치오 · 영업: 화~일 10:30-23:00 / 월 휴무",
+        "mapUrl": "https://www.google.com/maps/search/Fenocchio+Glaces+Nice+Place+Rossetti"
+      },
+      {
+        "id": "cafe-17",
+        "name": "Maison Landemaine",
+        "subtitle": "메종 랑드멘 (생제르맹)",
+        "area": "paris",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 11 근처",
+          "디저트"
+        ],
+        "rating": "€5",
+        "photo": "",
+        "desc": "파리 생제르맹 데 프레 수제 빵집. 현지인들이 줄 서는 비에누아즈리(버터 페이스트리) 전문점. 크루아상과 팡 오 쇼콜라가 시그니처. 아침 빵 구입 필수 코스. · 추천: 크루아상, 팡 오 쇼콜라(Pain au Chocolat), 갸또 브르통 · 영업: 월~토 06:30-20:30 / 일 휴무",
+        "mapUrl": "https://www.google.com/maps/search/Maison+Landemaine+Saint-Germain+Paris"
+      },
+      {
+        "id": "cafe-18",
+        "name": "Ladurée Champs-Élysées",
+        "subtitle": "라뒤레 샹젤리제 (마카롱 원조)",
+        "area": "paris",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 10 근처",
+          "디저트"
+        ],
+        "rating": "€7",
+        "photo": "",
+        "desc": "1862년 창업한 파리 마카롱 원조. 장미·라벤더·살구·피스타치오 플레이버가 시그니처. 샹젤리제 지점은 화려한 인테리어로 경험 자체가 특별. 개당 €2.2~. · 추천: 로즈 마카롱, 라벤더 마카롱, 피스타치오 마카롱 · 영업: 매일 08:00-21:30",
+        "mapUrl": "https://www.google.com/maps/search/Ladurée+Champs+Elysées+Paris"
+      }
+    ],
+    "sights": [
+      {
+        "id": "spot-1",
+        "name": "Notre-Dame de la Garde",
+        "subtitle": "노트르담 드 라 가르드",
+        "area": "marseille",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 3",
+          "전망·뷰"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "마르세유를 수호하는 언덕 위 네오비잔틴 성당. 도시 전체와 지중해 파노라마 뷰 제공. 마르세유 방문 시 절대 빠질 수 없는 필수 전망대. · 영업: 매일 07:00-18:00 · 입장: 무료(외부) / €2(내부)",
+        "mapUrl": "https://maps.app.goo.gl/T79dNKbn1gbrVk4D7"
+      },
+      {
+        "id": "spot-2",
+        "name": "Vieux-Port de Marseille",
+        "subtitle": "마르세유 구항구",
+        "area": "marseille",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 3",
+          "전망·뷰"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "2600년 역사의 마르세유 구항구. 매일 아침 어시장이 열리고 지중해를 오가는 페리·보트가 정박. 주변 카페·레스토랑과 함께 산책하기 최고의 장소. · 영업: 야외 상시개방 · 입장: 무료",
+        "mapUrl": "https://maps.app.goo.gl/VUi5DAWGWgnm3bUb8"
+      },
+      {
+        "id": "spot-3",
+        "name": "Marché des Noailles",
+        "subtitle": "노아이 시장",
+        "area": "marseille",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "spot-market"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "마르세유 다문화 지역의 활기찬 시장. 향신료·파니스(병아리콩 튀김)·케밥 등 길거리음식 천국. 현지 이민자 문화와 지중해 식재료가 뒤섞인 진짜 마르세유. · 영업: 월~토 08:00-13:00 · 입장: 무료",
+        "mapUrl": "https://www.google.com/maps/search/Marche+Noailles+Marseille"
+      },
+      {
+        "id": "spot-4",
+        "name": "고르드 (Gordes)",
+        "subtitle": "Gordes · 프랑스 최아름마을",
+        "area": "provence",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 4",
+          "spot-history"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "프로방스 대표 절벽 마을. \"프랑스에서 가장 아름다운 마을\" 중 하나로 선정. 돌담길·성·공방이 가득한 중세 마을. 인근 세낭크 수도원까지 드라이브 강력 추천. · 영업: 야외 상시개방 (마을) · 입장: 무료",
+        "mapUrl": "https://www.google.com/maps/search/Gordes+France"
+      },
+      {
+        "id": "spot-5",
+        "name": "Abbaye de Sénanque",
+        "subtitle": "세낭크 수도원 (12세기)",
+        "area": "provence",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "spot-history"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "12세기 시스터회 수도원. 라벤더 밭 한가운데 자리한 프로방스 최고의 포토스팟. 6월 라벤더 절정 시기에 보라색 물결과 회색 수도원의 조화가 압도적. · 영업: 매일 10:00-17:15 · 입장: €7(투어) / 외관 무료",
+        "mapUrl": "https://www.google.com/maps/search/Abbaye+de+Senanque+Gordes"
+      },
+      {
+        "id": "spot-6",
+        "name": "Village des Bories",
+        "subtitle": "보리 마을",
+        "area": "provence",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "spot-history"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "고르드 인근 선사시대 건식석조 돌집 마을. 모르타르 없이 쌓은 독특한 원형·반원형 돌집들이 보존. 역사 마을 자체가 포토스팟. 6월 라벤더 시즌과 최고 궁합. · 영업: 매일 09:00-17:30 (계절 변동) · 입장: €6",
+        "mapUrl": "https://www.google.com/maps/search/Village+des+Bories+Gordes"
+      },
+      {
+        "id": "spot-7",
+        "name": "루시용 (Roussillon) 오커 트레일",
+        "subtitle": "Sentier des Ocres",
+        "area": "provence",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 4",
+          "자연"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "오렌지·빨강빛 오커 절벽 마을. Sentier des Ocres 45분 하이킹 필수. 신발이 오커 가루로 물들 수 있으니 어두운 색 착용 권장. 일몰 직전 빛이 가장 아름다움. · 영업: 11:00-15:30 (계절 변동) · 입장: €3(트레일)",
+        "mapUrl": "https://www.google.com/maps/search/Sentier+des+Ocres+Roussillon"
+      },
+      {
+        "id": "spot-8",
+        "name": "발랑솔 라벤더 밭 (Valensole)",
+        "subtitle": "6월 라벤더 절정",
+        "area": "provence",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 4",
+          "자연"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "6월 초중순 라벤더 절정. 보라색 광활한 들판이 지평선까지 펼쳐지는 프로방스 최고의 포토스팟. 이른 아침 6~8시 방문 시 안개와 라벤더 황금빛 사진 가능. · 영업: 야외 상시개방 · 입장: 무료",
+        "mapUrl": "https://www.google.com/maps/search/Valensole+lavender+field"
+      },
+      {
+        "id": "spot-9",
+        "name": "무스티에생트마리",
+        "subtitle": "Moustiers-Sainte-Marie",
+        "area": "provence",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 4/5",
+          "spot-history"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "절벽 사이 별 전설이 있는 프로방스 도예마을. 중세 마을 골목 & 도자기 공방 구경. Notre-Dame de Beauvoir 성당까지 258계단 트레킹 후 파노라마 뷰가 최고. · 영업: 야외 상시개방 (마을) · 입장: 무료",
+        "mapUrl": "https://www.google.com/maps/search/Moustiers-Sainte-Marie+France"
+      },
+      {
+        "id": "spot-10",
+        "name": "베르동 협곡 (Gorges du Verdon)",
+        "subtitle": "유럽의 그랜드 캐니언",
+        "area": "provence",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 5",
+          "자연"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "유럽의 그랜드 캐니언. 에메랄드빛 협곡 드라이브 코스. Corniche Sublime 루트 추천. Point Sublime 전망대에서 압도적인 뷰. Lac de Sainte-Croix 카약·패들보드 €10~. · 영업: 야외 상시개방 · 입장: 무료(드라이브) / €10~(카약)",
+        "mapUrl": "https://www.google.com/maps/search/Gorges+du+Verdon"
+      },
+      {
+        "id": "spot-11",
+        "name": "Lac de Sainte-Croix",
+        "subtitle": "생트크루아 호수",
+        "area": "provence",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "자연"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "베르동 협곡 인근 청록빛 인공호수. 패들보드·카약 체험 €10~. 여름 수영 포인트. 협곡 색깔과 호수 에메랄드빛의 조화가 사진빨 최고. · 영업: 야외 상시개방 · 입장: 무료(수영) / €10~(카약체험)",
+        "mapUrl": "https://www.google.com/maps/search/Lac+de+Sainte+Croix+Verdon"
+      },
+      {
+        "id": "spot-12",
+        "name": "Fondation Maeght",
+        "subtitle": "폰다시옹 마에그 (현대미술관)",
+        "area": "cotedazur",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 5 근처",
+          "spot-art"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "미로·샤갈·칼더 작품을 소장한 사립 현대미술관. 조각 정원 & 야외 설치미술 필수 관람. 생폴드방스 마을 바로 위. 미술관 자체가 건축예술 작품. · 영업: 매일 10:00-18:00 (7~8월 19:00까지) · 입장: €20",
+        "mapUrl": "https://www.google.com/maps/search/Fondation+Maeght+Saint-Paul-de-Vence"
+      },
+      {
+        "id": "spot-13",
+        "name": "생폴드방스 성벽 (Remparts)",
+        "subtitle": "16세기 성곽 산책로",
+        "area": "cotedazur",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "전망·뷰"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "16세기 군사 성벽 위 산책로. 알프스와 지중해가 동시에 보이는 전망 포토스팟. 마을을 한 바퀴 도는 성벽 투어는 약 20분. 성벽 위 꽃장식이 아름다움. · 영업: 야외 상시개방 · 입장: 무료",
+        "mapUrl": "https://www.google.com/maps/search/Remparts+Saint-Paul-de-Vence"
+      },
+      {
+        "id": "spot-14",
+        "name": "Chapelle Saint-Pierre",
+        "subtitle": "생피에르 예배당 (장 콕토)",
+        "area": "cotedazur",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 6 근처",
+          "spot-history"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "빌프랑슈쉬르메르 항구 앞 예배당. 시인·화가 장 콕토가 1957년 직접 그린 어민들을 위한 프레스코화로 가득. 작은 공간이지만 예술적 가치 충분. 입장 €3. · 영업: 수~일 09:30-12:30, 14:00-18:00 / 월화 휴무 · 입장: €3",
+        "mapUrl": "https://www.google.com/maps/search/Chapelle+Saint+Pierre+Villefranche+sur+Mer"
+      },
+      {
+        "id": "spot-15",
+        "name": "Jardin Exotique d'Eze",
+        "subtitle": "에즈 선인장 정원",
+        "area": "cotedazur",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 6",
+          "자연"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "해발 800m 절벽 마을 꼭대기 이국적 선인장 정원. 지중해·모나코·이탈리아까지 360° 파노라마 뷰. 니체가 산책했던 Le Sentier Nietzsche 하이킹 코스 시작점. · 영업: 매일 09:00-16:30 (계절 변동) · 입장: €6",
+        "mapUrl": "https://www.google.com/maps/search/Jardin+Exotique+Eze+Village"
+      },
+      {
+        "id": "spot-16",
+        "name": "Parfumerie Fragonard (에즈)",
+        "subtitle": "프라고나르 향수 공장",
+        "area": "cotedazur",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 6 근처",
+          "spot-free"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "코트다쥐르 향수 제조의 역사를 볼 수 있는 향수 공장. 무료 가이드 투어로 향수 제조 과정 체험. 기념품 쇼핑도 가능. 에즈 마을 하산 중 들르기 좋음. · 영업: 매일 08:30-18:30 · 입장: 무료(투어)",
+        "mapUrl": "https://www.google.com/maps/search/Fragonard+Eze+parfumerie"
+      },
+      {
+        "id": "spot-17",
+        "name": "Basilique Saint-Michel (망통)",
+        "subtitle": "바질리크 생미셸 (이탈리아 바로크)",
+        "area": "cotedazur",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 6",
+          "spot-history"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "이탈리아 바로크 양식의 망통 대성당. 앞 광장에는 화려한 모자이크 타일 바닥이 포토스팟. 이탈리아 국경 도시답게 이탈리아 건축 영향이 짙음. · 영업: 월~금 10:00-12:00, 15:00-17:00 · 입장: 무료",
+        "mapUrl": "https://www.google.com/maps/search/Basilique+Saint+Michel+Archange+Menton"
+      },
+      {
+        "id": "spot-18",
+        "name": "Promenade du Soleil (망통)",
+        "subtitle": "망통 해안 산책로",
+        "area": "cotedazur",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 6 근처",
+          "자연"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "망통 해안 산책로. 이탈리아 국경 바로 옆까지 걸어서 이동 가능. 레몬 테마 벽화와 파스텔 건물 배경 포토 추천. 망통의 구시가지와 해변을 연결하는 코스. · 영업: 야외 상시개방 · 입장: 무료",
+        "mapUrl": "https://www.google.com/maps/search/Promenade+du+Soleil+Menton"
+      },
+      {
+        "id": "spot-19",
+        "name": "살레야 꽃시장 (Cours Saleya)",
+        "subtitle": "니스 전통 꽃·먹거리 시장",
+        "area": "nice",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 8",
+          "spot-market"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "니스 구시가지 전통 꽃·과일·먹거리 시장. 오전 7~12시 운영(월 제외). 꽃, 과일, 올리브, 라벤더 비누. 시장 내 Chez Thérésa에서 소카 즉석 구이 필수. · 영업: 화~일 06:00-17:30 / 월 휴무 (안티크 시장) · 입장: 무료",
+        "mapUrl": "https://www.google.com/maps/search/Cours+Saleya+Nice"
+      },
+      {
+        "id": "spot-20",
+        "name": "Colline du Château (니스 성곽)",
+        "subtitle": "해발 92m 언덕 공원",
+        "area": "nice",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 8",
+          "전망·뷰"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "해발 92m 언덕 공원. 니스 구항구·구시가지·프롬나드 해안 파노라마 뷰. 엘리베이터 무료(해변 끝 탑승) 또는 계단 등반. 대형 인공 폭포와 전망 테라스가 인상적. · 영업: 매일 08:30-18:00 (계절 변동) · 입장: 무료",
+        "mapUrl": "https://www.google.com/maps/search/Colline+du+Chateau+Nice"
+      },
+      {
+        "id": "spot-21",
+        "name": "Chapelle de la Miséricorde",
+        "subtitle": "미제리코르드 예배당",
+        "area": "nice",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "spot-history"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "니스 구시가지 바로크 양식 예배당. 황금빛 스투코와 금박 내부 장식이 압도적. 규모는 작지만 단위 면적당 화려함 1위. 살레야 시장에서 도보 3분. · 영업: 화 10:00-18:00 (불규칙 개방) · 입장: 무료",
+        "mapUrl": "https://www.google.com/maps/search/Chapelle+de+la+Misericorde+Nice"
+      },
+      {
+        "id": "spot-22",
+        "name": "Plage Beau Rivage (무료해변)",
+        "subtitle": "니스 지중해 자갈해변",
+        "area": "nice",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 7 근처",
+          "spot-free"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "지중해 자갈해변. 무료 공공해변으로 수영·일광욕 가능. 프롬나드 데 장글레 인접. 지중해 특유의 청록색 바다에서 수영하는 경험. 선베드 유료(€20~). · 영업: 야외 상시개방 · 입장: 무료(해변) / €20~(선베드)",
+        "mapUrl": "https://www.google.com/maps/search/Plage+Beau+Rivage+Nice+public"
+      },
+      {
+        "id": "spot-23",
+        "name": "Musée Masséna (무료)",
+        "subtitle": "마세나 박물관",
+        "area": "nice",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 7 근처",
+          "spot-free"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "무료 입장 니스 역사박물관. 벨에포크 스타일 빌라와 지중해 정원. 니스의 역사와 문화를 담은 전시. 프롬나드 데 장글레 옆에 위치해 접근성 최고. · 영업: 수~일 10:00-18:00 / 월화 휴무 · 입장: 무료",
+        "mapUrl": "https://www.google.com/maps/search/Musée+Masséna+Nice"
+      },
+      {
+        "id": "spot-24",
+        "name": "니스 구항구 (Vieux Port Nice)",
+        "subtitle": "어선 정박 로컬 항구",
+        "area": "nice",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 8 근처",
+          "전망·뷰"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "어선이 정박한 니스 로컬 항구. 성곽 공원 아래 위치. 일몰 시 황금빛 분위기가 최고. 주변에 소카 전문점(Chez Pipo)과 카페들이 몰려 있어 식사하기도 좋음. · 영업: 야외 상시개방 · 입장: 무료",
+        "mapUrl": "https://www.google.com/maps/search/Vieux+Port+Nice+harbour"
+      },
+      {
+        "id": "spot-25",
+        "name": "Champ de Mars",
+        "subtitle": "샹 드 마르스 공원",
+        "area": "paris",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 9 근처",
+          "spot-free"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "에펠탑 앞 무료 공원. 피크닉 명당으로 낮에는 잔디밭에서 여유, 저녁에는 에펠탑 야경 감상. 매시 정각 5분간 반짝이는 에펠탑 조명 쇼는 꼭 볼 것. · 영업: 야외 상시개방 · 입장: 무료",
+        "mapUrl": "https://www.google.com/maps/search/Champ+de+Mars+Paris"
+      },
+      {
+        "id": "spot-26",
+        "name": "Musée du Louvre",
+        "subtitle": "루브르 박물관",
+        "area": "paris",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 10",
+          "spot-art"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "세계 최대 미술관. 모나리자·밀로의 비너스·사모트라케의 니케. 화요일 휴관 주의. 줄 피하려면 오전 9시 개관 전 도착 또는 온라인 사전 예약 필수. · 영업: 월·목~일 09:00-18:00, 수·금 09:00-21:00 / 화 휴무 · 입장: €17",
+        "mapUrl": "https://www.google.com/maps/search/Musee+du+Louvre+Paris"
+      },
+      {
+        "id": "spot-27",
+        "name": "Jardin des Tuileries",
+        "subtitle": "튈르리 정원",
+        "area": "paris",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 10",
+          "spot-free"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "루브르~콩코르드 광장을 잇는 프랑스식 정원. 조각상과 연못, 카페가 배치된 산책 코스. 콩코르드 쪽 끝에는 개선문 방향 샹젤리제 뷰도 가능. · 영업: 매일 07:00-21:00 (계절 변동) · 입장: 무료",
+        "mapUrl": "https://www.google.com/maps/search/Jardin+des+Tuileries+Paris"
+      },
+      {
+        "id": "spot-28",
+        "name": "Jardin du Palais Royal",
+        "subtitle": "팔레루아얄 정원",
+        "area": "paris",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 10 근처",
+          "spot-free"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "무료 왕궁 정원. 다니엘 뷔랑의 흑백 줄무늬 기둥 설치미술(Colonnes de Buren)이 포토스팟. 아케이드를 따라 갤러리·카페·레스토랑이 늘어선 세련된 공간. · 영업: 매일 08:00-22:30 (계절 변동) · 입장: 무료",
+        "mapUrl": "https://www.google.com/maps/search/Jardin+du+Palais+Royal+Paris"
+      },
+      {
+        "id": "spot-29",
+        "name": "Arc de Triomphe (개선문)",
+        "subtitle": "옥상 전망대 · €13",
+        "area": "paris",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 10",
+          "전망·뷰"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "나폴레옹이 건설한 개선문. 옥상 전망대에서 샹젤리제~에펠탑까지 방사형 거리 조감 뷰. 전망 자체로는 에펠탑 2층보다 가성비가 좋음. 지하도로 안전하게 접근. · 영업: 매일 10:00-22:30 · 입장: €13",
+        "mapUrl": "https://www.google.com/maps/search/Arc+de+Triomphe+Paris"
+      },
+      {
+        "id": "spot-30",
+        "name": "Sacré-Cœur (사크레쾨르)",
+        "subtitle": "몽마르트르 언덕 성당",
+        "area": "paris",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 11",
+          "spot-history"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "몽마르트르 언덕 꼭대기 흰색 성당. 돔 옥상에서 파리 전체 파노라마 가능. 좁은 계단 골목·포도밭(6월 미개방)·Place du Tertre 화가 광장과 함께 반나절 코스. · 영업: 매일 06:30-22:30 · 입장: 무료(성당) / €8(돔)",
+        "mapUrl": "https://www.google.com/maps/search/Sacre+Coeur+Montmartre+Paris"
+      },
+      {
+        "id": "spot-31",
+        "name": "Place du Tertre",
+        "subtitle": "화가들의 광장 (몽마르트르)",
+        "area": "paris",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 11 근처",
+          "spot-market"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "몽마르트르 화가들의 광장. 초상화 즉석 제작 & 거리 예술가들의 아지트. 사크레쾨르 옆 공간. 관광지화됐지만 파리 예술 에너지를 느끼기 좋음. · 영업: 야외 상시개방 (화가 거리) · 입장: 무료",
+        "mapUrl": "https://www.google.com/maps/search/Place+du+Tertre+Montmartre+Paris"
+      },
+      {
+        "id": "spot-32",
+        "name": "Musée d'Orsay",
+        "subtitle": "오르세 미술관",
+        "area": "paris",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 11",
+          "spot-art"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "인상파·후기인상파 미술관. 모네·르누아르·반 고흐·세잔 원화. 구 기차역 건물 개조. 목요일 야간 개방(~21:45). 루브르보다 대기 짧고 개인적으로 더 감동적. · 영업: 화~일 09:30-18:00, 목 09:30-21:45 / 월 휴무 · 입장: €16",
+        "mapUrl": "https://www.google.com/maps/search/Musee+Orsay+Paris"
+      },
+      {
+        "id": "spot-33",
+        "name": "Jardin du Luxembourg",
+        "subtitle": "뤽상부르 정원",
+        "area": "paris",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 11 근처",
+          "spot-free"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "파리 대표 무료 공원. 분수·조각상·야외 체스 테이블. 봄~여름 야외 카페와 좌석 대여. 생제르맹 데 프레 산책과 연계하기 좋음. 현지인 산책·조깅 명소. · 영업: 매일 07:30-19:30 (계절 변동) · 입장: 무료",
+        "mapUrl": "https://www.google.com/maps/search/Jardin+du+Luxembourg+Paris"
+      }
+    ]
+  },
+  "stays": [
+    {
+      "id": "stay-1",
+      "name": "🏠 구항에 위치한 아늑한 스튜디오",
+      "status": "Airbnb",
+      "note": "마르세유 구항(Vieux-Port) 부근",
+      "specs": {
+        "체크인": "2026-06-03",
+        "체크아웃": "2026-06-05",
+        "숙박": "2박",
+        "요금": "₩267,648",
+        "예약처": "Airbnb"
+      },
+      "url": "https://www.google.com/maps/search/Vieux-Port+Marseille"
+    },
+    {
+      "id": "stay-2",
+      "name": "🏨 Hôtel Le Relais",
+      "status": "호텔",
+      "note": "르 를레 · 무스티에생트마리",
+      "specs": {
+        "체크인": "2026-06-05",
+        "체크아웃": "2026-06-06",
+        "숙박": "1박",
+        "요금": "—",
+        "예약처": "Booking.com"
+      },
+      "url": "https://maps.app.goo.gl/kJ5t46Wh2vWWygXcA"
+    },
+    {
+      "id": "stay-3",
+      "name": "🏠 Saint-Jeannet 에어비앤비",
+      "status": "Airbnb",
+      "note": "생자네 · 코트다쥐르 내륙",
+      "specs": {
+        "체크인": "2026-06-06",
+        "체크아웃": "2026-06-08",
+        "숙박": "2박",
+        "요금": "₩178,628",
+        "예약처": "Airbnb"
+      },
+      "url": "https://www.google.com/maps/search/Saint-Jeannet+France"
+    },
+    {
+      "id": "stay-4",
+      "name": "🏠 니스 에어비앤비",
+      "status": "Airbnb",
+      "note": "니스 구시가지 근처",
+      "specs": {
+        "체크인": "2026-06-08",
+        "체크아웃": "2026-06-10",
+        "숙박": "2박",
+        "요금": "—",
+        "예약처": "Airbnb"
+      },
+      "url": "https://www.google.com/maps/search/Nice+Old+Town+accommodation"
+    },
+    {
+      "id": "stay-5",
+      "name": "🏠 파리 에어비앤비",
+      "status": "Airbnb",
+      "note": "마레 지구 (Marais)",
+      "specs": {
+        "체크인": "2026-06-10",
+        "체크아웃": "2026-06-13",
+        "숙박": "3박",
+        "요금": "₩699,821",
+        "예약처": "Airbnb"
+      },
+      "url": "https://www.google.com/maps/search/Le+Marais+Paris+accommodation"
+    }
+  ],
+  "tips": [
+    {
+      "title": "🕐 시차",
+      "table": [],
+      "items": [
+        "한국보다 -7시간 (서머타임, 6월)"
+      ]
+    },
+    {
+      "title": "💱 환율",
+      "table": [],
+      "items": [
+        "1 EUR ≈ 1,700 KRW (2026.03 기준)"
+      ]
+    },
+    {
+      "title": "🌤️ 날씨",
+      "table": [],
+      "items": [
+        "남부 25~32°C (건조, 맑음), 파리 18~25°C"
+      ]
+    },
+    {
+      "title": "🔌 전압",
+      "table": [],
+      "items": [
+        "230V/50Hz, C타입 또는 SE타입 플러그"
+      ]
+    },
+    {
+      "title": "🚌 교통",
+      "table": [],
+      "items": [
+        "파리 Navigo 카드 / 남부 렌터카 추천"
+      ]
+    },
+    {
+      "title": "💳 결제",
+      "table": [],
+      "items": [
+        "Visa/Mastercard 광범위 사용, 소규모 상점은 현금"
+      ]
+    },
+    {
+      "title": "📱 통신",
+      "table": [],
+      "items": [
+        "유럽 eSIM 또는 로밍 추천"
+      ]
+    },
+    {
+      "title": "🚨 긴급",
+      "table": [],
+      "items": [
+        "유럽 112 / 대한민국 대사관 +33 1 47 53 01 01"
+      ]
+    },
+    {
+      "title": "💜 라벤더",
+      "table": [],
+      "items": [
+        "6월 중순부터 개화 시작, 발랑솔/고르드 세낭크 수도원 추천"
+      ]
+    }
+  ]
+}

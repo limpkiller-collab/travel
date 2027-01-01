@@ -491,7 +491,7 @@
       "note": "1~2일차 지출만 기록됨 · 숙소 미기록"
     },
     "fb": { "path": "dashboards/taichung2026/expense", "schema": 1 },
-    "url": "https://limpkiller-collab.github.io/taichung-travel-2026/"
+    "url": "./trip.html?id=taichung2026"
   },
   {
     "id": "france2026",
@@ -526,7 +526,7 @@
       "etc": 1994013
     },
     "fb": { "path": "dashboards/france2026/expenses", "schema": 2 },
-    "url": "https://limpkiller-collab.github.io/france-travel-2026/"
+    "url": "./trip.html?id=france2026"
   },
   {
     "id": "hiroshima2026",
@@ -560,7 +560,7 @@
       "etc": 372938
     },
     "fb": { "path": "dashboards/hiroshima2026/expenses", "schema": 2 },
-    "url": "https://limpkiller-collab.github.io/hiroshima-travel-2026/"
+    "url": "./trip.html?id=hiroshima2026"
   },
   {
     "id": "jeju2026",
@@ -595,7 +595,7 @@
       "etc": 733770
     },
     "fb": { "path": "dashboards/jeju2026/expenses", "schema": 2 },
-    "url": "https://limpkiller-collab.github.io/jeju-travel-2026/"
+    "url": "./trip.html?id=jeju2026"
   },
   {
     "id": "vietnam2026",

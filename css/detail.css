@@ -215,3 +215,21 @@ html.theme-dark .day-map .leaflet-tile-pane{filter:invert(100%) hue-rotate(180de
 }
 .site-foot a{color:var(--text);text-decoration:none;border-bottom:1px solid var(--border)}
 .empty-msg{padding:36px 12px;text-align:center;color:var(--text-sub);font-size:13px;border:1px dashed var(--border)}
+
+/* Tablet & Mobile Responsive Polish */
+html,body{overflow-x:clip}
+@media(max-width:768px){
+  .wrap{padding:0 16px}
+  .day-map{height:220px}
+  .stay-grid,.info-grid{grid-template-columns:1fr}
+}
+@media(max-width:540px){
+  .tile-grid{grid-template-columns:repeat(2,1fr);gap:10px}
+  .tile-body{padding:9px 10px}
+  .tile-name{font-size:13px}
+  .nav-tab{padding:12px 12px;font-size:13px}
+  .fchip{padding:7px 11px;min-height:36px}
+  .exp-table{display:block;overflow-x:auto;white-space:nowrap}
+  .toolbar{gap:8px}
+  .hero{padding:20px 0 18px}
+}

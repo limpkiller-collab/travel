@@ -1,0 +1,1406 @@
+{
+  "schemaVersion": 2,
+  "id": "taichung2026",
+  "meta": {
+    "title": "타이중",
+    "en": "Taichung, Taiwan",
+    "emoji": "🏮",
+    "subtitle": "르웨탄 호수 데이트립과 야시장·카페 투어 · 3박 4일",
+    "start": "2026-04-17",
+    "end": "2026-04-20",
+    "accentColor": "#D97706",
+    "tripCode": "taichung_202604_v1",
+    "firebasePath": "dashboards/taichung2026",
+    "firebaseSchema": 1,
+    "currency": {
+      "code": "TWD",
+      "symbol": "NT$",
+      "fallbackRate": 44.5
+    }
+  },
+  "budget": {
+    "flightKrw": 0,
+    "hotelLocal": 0,
+    "prepaid": []
+  },
+  "days": [
+    {
+      "day": 1,
+      "date": "2026-04-17",
+      "dateLabel": "4/17",
+      "title": "인천 출발 → 타이중 도착",
+      "subtitle": "4월 17일 금요일 · 이동 + 시내 탐방 + 야시장",
+      "weather": "",
+      "mapCaption": "",
+      "budgetLocal": 0,
+      "route": [],
+      "items": [
+        {
+          "id": "d1-1",
+          "time": "11:30 ~ 13:55 KST",
+          "title": "인천국제공항 출발 준비",
+          "desc": "인천공항 제1터미널 출발. 국제선 2시간 전 도착 권장. 체크인 & 출국심사.",
+          "tags": [
+            "항공"
+          ],
+          "links": [
+            {
+              "label": "지도",
+              "url": "https://www.google.com/maps/search/Incheon+International+Airport+Terminal+1"
+            }
+          ]
+        },
+        {
+          "id": "d1-2",
+          "time": "13:55 → 16:10 (현지시각)",
+          "title": "TW669 인천 → 타이중",
+          "desc": "비행 약 3시간 15분 . 대만은 한국보다 1시간 느림 . 타이중 칭촨강공항(RMQ) T2 도착.",
+          "tags": [
+            "항공",
+            "비행 3h15m"
+          ],
+          "links": [
+            {
+              "label": "지도",
+              "url": "https://www.google.com/maps/search/Taichung+Airport+RMQ"
+            }
+          ]
+        },
+        {
+          "id": "d1-3",
+          "time": "16:10 ~ 16:40",
+          "title": "입국심사 & 이지카드 구매",
+          "desc": "입국심사 후 수하물 수령. 공항 편의점에서 이지카드(悠遊卡) 구매 및 충전. ~100 NTD (₩4,500)",
+          "tags": [
+            "교통카드"
+          ],
+          "links": []
+        },
+        {
+          "id": "d1-4",
+          "time": "16:50 ~ 17:40",
+          "title": "공항 → 숙소 이동",
+          "desc": "302번 버스 — 약 40~60분, ~56 NTD (₩2,500) 택시(권장) — 약 20~30분, ~400 NTD (₩18,000)",
+          "tags": [
+            "이동"
+          ],
+          "links": [
+            {
+              "label": "경로",
+              "url": "https://www.google.com/maps/dir/Taichung+Airport/Taichung+Railway+Station"
+            }
+          ]
+        },
+        {
+          "id": "d1-5",
+          "time": "17:40 ~ 18:30",
+          "title": "숙소 체크인 & 휴식",
+          "desc": "후보 1: Loosha Hostel — 타이중역 도보 2분 후보 2: Ease Single Inn — 타이중역 도보 5~10분",
+          "tags": [
+            "숙소"
+          ],
+          "links": [
+            {
+              "label": "지도",
+              "url": "https://www.google.com/maps/search/Loosha+Hostel+Taichung"
+            }
+          ]
+        },
+        {
+          "id": "d1-6",
+          "time": "18:30 ~ 19:00",
+          "title": "궁원안과(宮原眼科) 방문",
+          "desc": "숙소에서 도보 3분 . 일제시대 안과 리모델링 디저트 명소. 아이스크림 3스쿱 + 토핑 추천. ~200 NTD (₩9,000)",
+          "tags": [
+            "맛집",
+            "관광"
+          ],
+          "links": [
+            {
+              "label": "지도",
+              "url": "https://www.google.com/maps/search/宮原眼科+Taichung"
+            },
+            {
+              "label": "",
+              "url": "https://www.google.com/maps/search/第四信用合作社+Taichung"
+            },
+            {
+              "label": "",
+              "url": "https://www.google.com/maps/search/台中驛鉄道文化園區"
+            }
+          ]
+        },
+        {
+          "id": "d1-7",
+          "time": "19:00 ~ 21:30",
+          "title": "이중지에(一中街) 야시장",
+          "desc": "버스 10분 또는 택시 5분. 학생 거리라 활기차고 저렴. 추천: XXL 프라이드치킨, 버블티, 취두부, 고구마볼. ~300 NTD (₩13,500)",
+          "tags": [
+            "야시장",
+            "맛집"
+          ],
+          "links": [
+            {
+              "label": "지도",
+              "url": "https://www.google.com/maps/search/一中街夜市+Taichung"
+            },
+            {
+              "label": "",
+              "url": "https://www.google.com/maps/search/Coffury+Studio+No.71+台中+一中街"
+            },
+            {
+              "label": "",
+              "url": "https://www.google.com/maps/search/豐味綠豆沙牛乳+一中街+台中"
+            }
+          ]
+        },
+        {
+          "id": "d1-8",
+          "time": "21:30 ~",
+          "title": "숙소 복귀 & 휴식",
+          "desc": "편의점에서 간식 구입 후 숙소에서 편안하게 휴식.",
+          "tags": [
+            "숙소"
+          ],
+          "links": []
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "date": "2026-04-18",
+      "dateLabel": "4/18",
+      "title": "르웨탄(일월담) 데이트립",
+      "subtitle": "4월 18일 토요일 · 호수 일일여행 + 야시장",
+      "weather": "",
+      "mapCaption": "",
+      "budgetLocal": 0,
+      "route": [],
+      "items": [
+        {
+          "id": "d2-1",
+          "time": "07:00 ~ 07:30",
+          "title": "기상 & 아침식사",
+          "desc": "타이중역 근처 전통 아침 식당에서 단빙(蛋餅) 과 또우장(豆漿) . ~80 NTD (₩3,600)",
+          "tags": [
+            "아침"
+          ],
+          "links": []
+        },
+        {
+          "id": "d2-2",
+          "time": "08:00 ~ 09:30",
+          "title": "타이중 → 르웨탄 이동",
+          "desc": "타이완하오싱 6670번 버스 — 간청역(干城站) 출발. 약 1시간 30분. 일월담 패스 구매 권장 (왕복 버스+유람선+케이블카). ~800 NTD (₩36,000)",
+          "tags": [
+            "하오싱 6670"
+          ],
+          "links": [
+            {
+              "label": "경로",
+              "url": "https://www.google.com/maps/dir/Taichung+Railway+Station/Sun+Moon+Lake"
+            }
+          ]
+        },
+        {
+          "id": "d2-3",
+          "time": "09:30 ~ 10:30",
+          "title": "수이서(水社) 부두 — 자전거",
+          "desc": "호수 둘레 자전거 라이딩. 약 3km 가장 아름다운 구간. ~200 NTD (₩9,000)",
+          "tags": [
+            "자전거"
+          ],
+          "links": [
+            {
+              "label": "지도",
+              "url": "https://www.google.com/maps/search/水社碼頭+Sun+Moon+Lake"
+            }
+          ]
+        },
+        {
+          "id": "d2-4",
+          "time": "10:30 ~ 12:00",
+          "title": "유람선 투어",
+          "desc": "수이서 → 현광사(玄光寺) → 이다사오(伊達邵) 순환. 호수 위 산과 사원 풍경 감상. 패스 포함.",
+          "tags": [
+            "유람선"
+          ],
+          "links": [
+            {
+              "label": "지도",
+              "url": "https://www.google.com/maps/search/Sun+Moon+Lake+Cruise"
+            }
+          ]
+        },
+        {
+          "id": "d2-5",
+          "time": "12:00 ~ 13:00",
+          "title": "이다사오(伊達邵) 점심",
+          "desc": "원주민 먹자골목. 추천: 찻잎 달걀, 원주민 소시지, 산채 요리. ~200 NTD (₩9,000)",
+          "tags": [
+            "점심"
+          ],
+          "links": [
+            {
+              "label": "지도",
+              "url": "https://www.google.com/maps/search/伊達邵+Sun+Moon+Lake"
+            },
+            {
+              "label": "",
+              "url": "https://www.google.com/maps/search/富園餐廳+日月潭+伊達邵"
+            },
+            {
+              "label": "",
+              "url": "https://www.google.com/maps/search/柴犬咖啡+日月潭纜車"
+            },
+            {
+              "label": "",
+              "url": "https://www.google.com/maps/search/Tiao+Cafe+日月潭+水社碼頭"
+            }
+          ]
+        },
+        {
+          "id": "d2-6",
+          "time": "13:00 ~ 14:30",
+          "title": "르웨탄 케이블카 & 카페 휴식",
+          "desc": "케이블카 약 10분, 호수 전경 감상 (패스 포함). 이후 호숫가 카페에서 대만 고산차 한 잔. ~150 NTD (₩6,800)",
+          "tags": [
+            "케이블카",
+            "카페"
+          ],
+          "links": [
+            {
+              "label": "지도",
+              "url": "https://www.google.com/maps/search/日月潭纜車+Sun+Moon+Lake+Ropeway"
+            }
+          ]
+        },
+        {
+          "id": "d2-7",
+          "time": "15:30 ~ 17:00",
+          "title": "르웨탄 → 타이중 복귀",
+          "desc": "6670번 버스, 약 1시간 30분. 버스에서 휴식.",
+          "tags": [
+            "하오싱 6670"
+          ],
+          "links": []
+        },
+        {
+          "id": "d2-8",
+          "time": "18:30 ~ 21:30",
+          "title": "펑지아(逢甲) 야시장",
+          "desc": "타이중 최대 야시장! 버스 25분 또는 택시 15분. 필수: 닭튀김, 꿔바로우, 파총유빙, 버블티, 대왕오징어. 현금 필수! ~400 NTD (₩18,000)",
+          "tags": [
+            "야시장",
+            "맛집"
+          ],
+          "links": [
+            {
+              "label": "지도",
+              "url": "https://www.google.com/maps/search/逢甲夜市+Fengjia+Night+Market"
+            },
+            {
+              "label": "",
+              "url": "https://www.google.com/maps/search/炒麵麵包+逢甲夜市"
+            },
+            {
+              "label": "",
+              "url": "https://www.google.com/maps/search/大腸包小腸+逢甲夜市"
+            },
+            {
+              "label": "",
+              "url": "https://www.google.com/maps/search/明治雞排+逢甲夜市"
+            }
+          ]
+        },
+        {
+          "id": "d2-9",
+          "time": "21:30 ~",
+          "title": "숙소 복귀",
+          "desc": "택시로 복귀. ~200 NTD (₩9,000)",
+          "tags": [
+            "숙소"
+          ],
+          "links": []
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "date": "2026-04-19",
+      "dateLabel": "4/19",
+      "title": "시내 여유 투어 & 감성 카페",
+      "subtitle": "4월 19일 일요일 · 관광 + 카페 + 고미습지 석양",
+      "weather": "",
+      "mapCaption": "",
+      "budgetLocal": 0,
+      "route": [],
+      "items": [
+        {
+          "id": "d3-1",
+          "time": "09:00 ~ 10:00",
+          "title": "제2시장(第二市場) 아침",
+          "desc": "1917년 개장 역사 재래시장. 추천: 루러우판(滷肉飯), 미엔셴(麵線), 유위겅(魷魚羹). ~100 NTD (₩4,500)",
+          "tags": [
+            "아침"
+          ],
+          "links": [
+            {
+              "label": "지도",
+              "url": "https://www.google.com/maps/search/台中第二市場"
+            },
+            {
+              "label": "",
+              "url": "https://www.google.com/maps/search/山河魯肉飯+第二市場+台中"
+            },
+            {
+              "label": "",
+              "url": "https://www.google.com/maps/search/王家菜頭粿糯米腸+第二市場+台中"
+            },
+            {
+              "label": "",
+              "url": "https://www.google.com/maps/search/老賴紅茶+台中"
+            }
+          ]
+        },
+        {
+          "id": "d3-2",
+          "time": "10:30 ~ 12:00",
+          "title": "심계신촌(審計新村) + 초오도(草悟道) 산책",
+          "desc": "청년 창업 마을과 초오도 녹지 산책로. 주말 플리마켓 , 수공예 소품숍, 디자인 가게.",
+          "tags": [
+            "관광",
+            "감성"
+          ],
+          "links": [
+            {
+              "label": "지도",
+              "url": "https://www.google.com/maps/search/審計新村+Taichung"
+            },
+            {
+              "label": "",
+              "url": "https://www.google.com/maps/search/國立臺灣美術館+Taichung"
+            }
+          ]
+        },
+        {
+          "id": "d3-3",
+          "time": "12:00 ~ 13:30",
+          "title": "감성 카페에서 브런치",
+          "desc": "초오도 주변에서 핸드드립 커피 와 브런치. 추천: Hecho Cafe (2층 테라스 뷰) 또는 Mojocoffee (리틀 유럽). ~250 NTD (₩11,300)",
+          "tags": [
+            "카페",
+            "브런치"
+          ],
+          "links": [
+            {
+              "label": "지도",
+              "url": "https://www.google.com/maps/search/Hecho+Cafe+Taichung+美村路"
+            }
+          ]
+        },
+        {
+          "id": "d3-4",
+          "time": "14:00 ~ 15:00",
+          "title": "무지개마을(彩虹眷村) 방문",
+          "desc": "퇴역 군인 할아버지가 그린 형형색색 벽화 마을. 택시 약 15분, 입장 무료. 택시 ~200 NTD (₩9,000)",
+          "tags": [
+            "관광"
+          ],
+          "links": [
+            {
+              "label": "지도",
+              "url": "https://www.google.com/maps/search/彩虹眷村+Rainbow+Village+Taichung"
+            }
+          ]
+        },
+        {
+          "id": "d3-5",
+          "time": "15:30 ~ 16:30",
+          "title": "심원춘(沁園春) 샤오롱바오",
+          "desc": "대만 3대 샤오롱바오 맛집. 추천: 샤오롱바오, 딤섬 세트. 2시 이후 대기 짧음. ~300 NTD (₩13,500)",
+          "tags": [
+            "맛집"
+          ],
+          "links": [
+            {
+              "label": "지도",
+              "url": "https://www.google.com/maps/search/沁園春+Taichung"
+            }
+          ]
+        },
+        {
+          "id": "d3-6",
+          "time": "17:00 ~ 18:30",
+          "title": "고미습지(高美濕地) 석양",
+          "desc": "\"대만의 순천만\". 309번 버스 약 1시간. 나무 산책로에서 일몰 감상 (4월 ~18:15). 맨발 갯벌 체험 가능.",
+          "tags": [
+            "석양 명소"
+          ],
+          "links": [
+            {
+              "label": "지도",
+              "url": "https://www.google.com/maps/search/高美濕地+Gaomei+Wetlands"
+            }
+          ]
+        },
+        {
+          "id": "d3-7",
+          "time": "19:30 ~ 20:30",
+          "title": "시내 복귀 & 저녁",
+          "desc": "숙소 근처에서 우육면(牛肉麵) 또는 푸딘왕 족발 . ~200 NTD (₩9,000)",
+          "tags": [
+            "저녁"
+          ],
+          "links": [
+            {
+              "label": "",
+              "url": "https://www.google.com/maps/search/春水堂+四維街+Taichung"
+            }
+          ]
+        },
+        {
+          "id": "d3-8",
+          "time": "20:30 ~",
+          "title": "마지막 밤 산책 & 짐 정리",
+          "desc": "숙소 주변 가볍게 산책하며 여행 마무리.",
+          "tags": [
+            "숙소"
+          ],
+          "links": []
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "date": "2026-04-20",
+      "dateLabel": "4/20",
+      "title": "마지막 여유 & 귀국",
+      "subtitle": "4월 20일 월요일 · 오전 관광 + 오후 출발",
+      "weather": "",
+      "mapCaption": "",
+      "budgetLocal": 0,
+      "route": [],
+      "items": [
+        {
+          "id": "d4-1",
+          "time": "08:30 ~ 09:30",
+          "title": "아침 & 짐 정리",
+          "desc": "마지막 대만 아침. 단빙 + 또우장. 체크아웃 준비. ~80 NTD (₩3,600)",
+          "tags": [
+            "아침"
+          ],
+          "links": []
+        },
+        {
+          "id": "d4-2",
+          "time": "09:30 ~ 10:00",
+          "title": "체크아웃 & 짐 보관",
+          "desc": "숙소 짐 보관 또는 타이중역 코인라커(소형 ~50 NTD (₩2,300) ).",
+          "tags": [
+            "체크아웃"
+          ],
+          "links": []
+        },
+        {
+          "id": "d4-3",
+          "time": "10:00 ~ 11:30",
+          "title": "타이중 오페라하우스 or 공원 산책",
+          "desc": "택시 15분. 타이중 국가오페라하우스 (이토 도요 건축) 외관 감상 + 1층 카페. 또는 타이중공원(도보 11분) 산책.",
+          "tags": [
+            "관광"
+          ],
+          "links": [
+            {
+              "label": "지도",
+              "url": "https://www.google.com/maps/search/臺中國家歌劇院+National+Taichung+Theater"
+            },
+            {
+              "label": "",
+              "url": "https://www.google.com/maps/search/堁夏咖啡+台中歌劇院"
+            },
+            {
+              "label": "",
+              "url": "https://www.google.com/maps/search/VVG+Theater+Cafe+台中歌劇院"
+            },
+            {
+              "label": "",
+              "url": "https://www.google.com/maps/search/REC+COFFEE+台中+CTBC+惠中路"
+            }
+          ]
+        },
+        {
+          "id": "d4-4",
+          "time": "11:30 ~ 12:30",
+          "title": "마지막 점심",
+          "desc": "궁원안과 근처 타이중 육원(肉圓) 또는 푸딘왕 족발 . 펑리수 선물 쇼핑도. ~150 NTD (₩6,800)",
+          "tags": [
+            "점심"
+          ],
+          "links": []
+        },
+        {
+          "id": "d4-5",
+          "time": "13:30 ~ 14:30",
+          "title": "숙소 → 공항 이동",
+          "desc": "302번 버스 ~56 NTD (₩2,500) 또는 택시 ~400 NTD (₩18,000) . 출발 2.5시간 전 공항 도착.",
+          "tags": [
+            "이동"
+          ],
+          "links": [
+            {
+              "label": "경로",
+              "url": "https://www.google.com/maps/dir/Taichung+Railway+Station/Taichung+Airport"
+            }
+          ]
+        },
+        {
+          "id": "d4-6",
+          "time": "15:00 ~ 17:10",
+          "title": "체크인 & 면세 쇼핑",
+          "desc": "칭촨강공항 T2. 체크인, 출국심사. 면세점에서 파인애플케이크, 누가크래커 쇼핑.",
+          "tags": [
+            "항공"
+          ],
+          "links": []
+        },
+        {
+          "id": "d4-7",
+          "time": "17:10 → 20:55 KST",
+          "title": "TW670 타이중 → 인천",
+          "desc": "비행 약 2시간 45분 . 인천공항 제1터미널 20:55 도착.",
+          "tags": [
+            "항공",
+            "비행 2h45m"
+          ],
+          "links": [
+            {
+              "label": "지도",
+              "url": "https://www.google.com/maps/search/Incheon+International+Airport"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "places": {
+    "areas": [
+      {
+        "id": "jung",
+        "label": "중구·역 주변"
+      },
+      {
+        "id": "seo",
+        "label": "서구·초오도"
+      },
+      {
+        "id": "buk",
+        "label": "북구·일중가"
+      },
+      {
+        "id": "situn",
+        "label": "서둔구·오페라"
+      },
+      {
+        "id": "nantun",
+        "label": "남둔구·공익로"
+      },
+      {
+        "id": "fengchia",
+        "label": "펑지아"
+      },
+      {
+        "id": "sunmoon",
+        "label": "르웨탄"
+      }
+    ],
+    "restaurants": [
+      {
+        "id": "panel-food-jung-1",
+        "name": "궁원안과",
+        "subtitle": "宮原眼科 Miyahara",
+        "area": "jung",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "디저트"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "1927년 일제시대 안과를 리모델링한 아이스크림 & 펑리수 명소. 해리포터 도서관 같은 인테리어. · ~200 NTD (₩9,000) 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/宮原眼科+Taichung"
+      },
+      {
+        "id": "panel-food-jung-2",
+        "name": "제4신용합작사",
+        "subtitle": "第四信用合作社",
+        "area": "jung",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "디저트"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "1960년대 은행 건물 리모델링. 궁원안과 자매점. 빙수·와플·아이스크림 특화. 레트로 은행 인테리어. · ~180 NTD (₩8,100) 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/第四信用合作社+Taichung"
+      },
+      {
+        "id": "panel-food-jung-3",
+        "name": "제2시장",
+        "subtitle": "第二市場",
+        "area": "jung",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "필수 맛집"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "1917년 개장 역사 시장. 아침식사 성지. 루러우판, 미엔셴, 유위겅, 육원 등 로컬 음식의 보고. · ~100 NTD (₩4,500) 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/台中第二市場"
+      },
+      {
+        "id": "panel-food-jung-4",
+        "name": "심원춘",
+        "subtitle": "沁園春",
+        "area": "jung",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "필수 맛집"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "대만 3대 샤오롱바오 맛집. 1949년 개점 전통 딤섬 레스토랑. 현금만 취급. · ~300 NTD (₩13,500) 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/沁園春+台中"
+      },
+      {
+        "id": "panel-food-jung-5",
+        "name": "푸딘왕 족발",
+        "subtitle": "富鼎旺豬腳",
+        "area": "jung",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "필수 맛집"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "현지인도 줄 서는 족발 전문점. 콜라겐 풍부, 부드러운 식감. 가성비 뛰어남. 점심시간 대기 있음. · ~200 NTD (₩9,000) 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/富鼎旺豬腳+台中"
+      },
+      {
+        "id": "panel-food-jung-6",
+        "name": "진품소식",
+        "subtitle": "珍品小吃",
+        "area": "jung",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "#현지인맛집"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "타이중 모범가(模範街) 재래시장 안 로컬 아침식사 성지. 볶음면(炒麵)과 돼지혈탕(豬血湯) 조합이 현지인 단골 메뉴. 새벽 6시~오후 1시 영업. · ~80 NTD (₩3,600) 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/珍品小吃+模範街+台中"
+      },
+      {
+        "id": "panel-food-jung-7",
+        "name": "왕예왕육갱",
+        "subtitle": "王爺王肉羹",
+        "area": "jung",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "#현지인맛집"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "타이중 중구 로컬들이 아침마다 찾는 전통 육갱(肉羹) 노포. 진한 전분 육수에 부드러운 돼지고기. 반세기 넘는 역사. · ~80 NTD (₩3,600) 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/王爺王肉羹+台中+中區"
+      },
+      {
+        "id": "panel-food-seo-1",
+        "name": "춘수당 본점",
+        "subtitle": "春水堂 創始店",
+        "area": "seo",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "필수 맛집"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "1983년 창업, 버블티(珍珠奶茶) 원조 . 우육면, 공부면 등 식사 메뉴도 훌륭. 대기 15~30분. · ~250 NTD (₩11,300) 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/春水堂+四維街+台中"
+      },
+      {
+        "id": "panel-food-seo-2",
+        "name": "미촌점두빙",
+        "subtitle": "美村點頭冰",
+        "area": "seo",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "빙수"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "타이중 로컬·여행자 모두 인기 빙수 가게. 생망고 듬뿍. 여름 시즌 망고빙수 필수! · ~120 NTD (₩5,400) 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/美村點頭冰+台中"
+      },
+      {
+        "id": "panel-food-seo-3",
+        "name": "산동수교우육면",
+        "subtitle": "山東水餃牛肉麵",
+        "area": "seo",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "로컬"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "서구 공익로 근처 만두·우육면 전문점. 수제 물만두와 진한 소고기 국물이 일품. · ~180 NTD (₩8,100) 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/山東水餃+公益路+台中"
+      },
+      {
+        "id": "panel-food-seo-4",
+        "name": "수주 Shuchu",
+        "subtitle": "水廚 Shuchu",
+        "area": "seo",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "#현지인맛집"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "2024 미슐랭 가이드 타이완 빕구르망 신규 선정 . 타이완 현지 식재료를 활용한 창작 타이완 요리. 현지 미식가들이 즐겨 찾는 곳으로 저녁 예약 권장. · ~600 NTD (₩27,000) 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/水廚+Shuchu+台中+西區"
+      },
+      {
+        "id": "panel-food-buk-1",
+        "name": "이중지에 야시장",
+        "subtitle": "一中街夜市",
+        "area": "buk",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "야시장"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "타이중역 근처 학생 거리 야시장. 가격이 저렴하고 활기찬 분위기. · ~300 NTD (₩13,500) 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/一中街夜市+Taichung"
+      },
+      {
+        "id": "panel-food-buk-2",
+        "name": "풍미녹두사우유",
+        "subtitle": "豐味綠豆沙牛乳",
+        "area": "buk",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "로컬 음료"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "동해 상권에서 일중가까지 입소문 난 녹두 쉐이크. 녹두사+우유 조합 인기. · ~55 NTD (₩2,500) 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/豐味綠豆沙牛乳+一中街+台中"
+      },
+      {
+        "id": "panel-food-buk-3",
+        "name": "강정 13번지",
+        "subtitle": "港町十三番地",
+        "area": "buk",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "#현지인맛집"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "북구 쌍십로의 현지인 단골 저렴 이자카야. 관광객 없이 합리적인 가격에 꼬치·안주류를 즐길 수 있어 타이중 현지 직장인들에게 인기. 야식 명소. · ~350 NTD (₩15,800) 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/港町十三番地+台中+北區雙十路"
+      },
+      {
+        "id": "panel-food-situn-1",
+        "name": "펑지아 야시장",
+        "subtitle": "逢甲夜市",
+        "area": "situn",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "야시장"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "타이중 최대 규모 야시장. 1km 이상 먹자골목. 대만 야시장 문화의 정수. · ~400 NTD (₩18,000) 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/逢甲夜市+Fengjia+Night+Market"
+      },
+      {
+        "id": "panel-food-situn-2",
+        "name": "딩왕 마라훠궈",
+        "subtitle": "鼎王麻辣鍋",
+        "area": "situn",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "훠궈"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "타이중 최고 인기 훠궈. 마라탕 + 산약탕 하프앤하프. 고급스러운 중국풍 인테리어. · ~600 NTD (₩27,000) 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/鼎王麻辣鍋+台中+公益路"
+      },
+      {
+        "id": "panel-food-situn-3",
+        "name": "CHER AQUA 경다식공간",
+        "subtitle": "CHER AQUA · 淨茶食空間",
+        "area": "situn",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "오페라 근처"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "오페라하우스 근처 모던 찻집. 정갈한 티세트와 대만식 경양식. 조용한 분위기. · ~350 NTD (₩15,800) 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/CHER+AQUA+淨茶食+台中+惠來路"
+      },
+      {
+        "id": "panel-food-nantun-1",
+        "name": "야비 키친",
+        "subtitle": "Yabi Kitchen 椰林",
+        "area": "nantun",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "동남아"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "초오도 그린벨트 근처 태국·동남아 요리. 아름다운 건물, People's Park 도보 3분. · ~350 NTD (₩15,800) 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/Yabi+Kitchen+台中+公益路"
+      },
+      {
+        "id": "panel-food-nantun-2",
+        "name": "고고가 극상계탕",
+        "subtitle": "GOGOGA 極上雞湯",
+        "area": "nantun",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "신파중식"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "10시간 슬로우쿠킹 닭백숙과 신파 중화요리. 가족 식사에 적합. · ~400 NTD (₩18,000) 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/GOGOGA+極上雞湯+台中"
+      },
+      {
+        "id": "panel-food-nantun-3",
+        "name": "청선 샤브샤브",
+        "subtitle": "菁選涮涮鍋",
+        "area": "nantun",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "#현지인맛집"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "남둔구 현지인 평점 최상위 1인 샤브샤브 전문점. 신선한 해산물과 고기를 직접 골라 담는 방식. 관광지 바가지 없는 합리적인 가격으로 현지인 신뢰 맛집. · ~400 NTD (₩18,000) 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/菁選涮涮鍋+台中+惠文路"
+      },
+      {
+        "id": "panel-food-fengchia-1",
+        "name": "관지림 차오몐몐바오",
+        "subtitle": "官芝霖大腸包小腸",
+        "area": "fengchia",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "야시장 명물"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "펑지아 대표 간식! 찹쌀소시지 안에 대만 소시지를 넣은 특이한 조합. 줄이 길어도 먹을 가치 있음. · ~60 NTD (₩2,700) 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/官芝霖大腸包小腸+逢甲"
+      },
+      {
+        "id": "panel-food-fengchia-2",
+        "name": "명치지파이",
+        "subtitle": "明治雞排",
+        "area": "fengchia",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "야시장 명물"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "얼굴만한 XXL 크기의 대만식 치킨까스. 바삭한 겉면과 촉촉한 속살. 펑지아 필수 체험. · ~75 NTD (₩3,400) 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/明治雞排+逢甲夜市"
+      },
+      {
+        "id": "panel-food-sunmoon-1",
+        "name": "이다사오 먹자골목",
+        "subtitle": "伊達邵老街",
+        "area": "sunmoon",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "르웨탄 필수"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "르웨탄 호수의 원주민 문화 마을. 사오족 전통 요리와 길거리 음식 천국. · ~200 NTD (₩9,000) 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/伊達邵老街+日月潭"
+      },
+      {
+        "id": "panel-food-sunmoon-2",
+        "name": "푸위안 레스토랑",
+        "subtitle": "富園餐廳",
+        "area": "sunmoon",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "현지식"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "이다사오 부두 근처. 신선한 현지 재료 사용. 현지인 맛집으로 입소문. · ~300 NTD (₩13,500) 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/富園餐廳+日月潭"
+      },
+      {
+        "id": "panel-food-sunmoon-3",
+        "name": "현광사 찻잎달걀",
+        "subtitle": "玄光寺 阿嬤茶葉蛋",
+        "area": "sunmoon",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "르웨탄 명물"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "유람선 중간 정류장 현광사의 명물. 르웨탄 아쌈 홍차에 삶은 달걀. 1개에 13 NTD. · ~13 NTD/개 (₩590) 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/玄光寺+日月潭"
+      }
+    ],
+    "cafes": [
+      {
+        "id": "panel-cafe-jung-1",
+        "name": "제4신용합작사",
+        "subtitle": "第四信用合作社",
+        "area": "jung",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "디저트 카페"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "궁원안과 자매 카페. 은행 건물 리모델링. 빙수 & 아이스크림 특화. 은행 금고 인테리어. · ~180 NTD (₩8,100) 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/第四信用合作社+Taichung"
+      },
+      {
+        "id": "panel-cafe-jung-2",
+        "name": "Phase Coffee Roasters",
+        "subtitle": "中山路 스페셜티",
+        "area": "jung",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "스페셜티"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "중산로 리노베이션 건물. 웅장한 건축미 + 고품질 커피 & 음식. 포토제닉한 인테리어. · ~200 NTD (₩9,000) 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/Phase+Coffee+Roasters+台中+中山路"
+      },
+      {
+        "id": "panel-cafe-jung-3",
+        "name": "孔雀咖啡",
+        "subtitle": "Peacocks Coffee · 柳川 강변",
+        "area": "jung",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "🌊 강변뷰"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "柳川(류천) 강변 바로 옆. 피콕블루 외관이 시선을 사로잡는 아늑한 카페. 2층 공간이 녹식물로 꾸며져 있어 한적하고 편안한 분위기. 가성비 좋은 핸드드립. · ~140 NTD (₩6,300) 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/孔雀咖啡+Peacocks+Coffee+台中+中區"
+      },
+      {
+        "id": "panel-cafe-jung-4",
+        "name": "富吉珈琲",
+        "subtitle": "Fuji Cafe · 쇼와 일본풍",
+        "area": "jung",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "🍵 야외 테라스"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "옛 태양병(太陽餅) 공장 건물을 개조한 쇼와 시대 일본풍 카페. 야외 테이블·의자 구역 있음. 깔끔하고 조용한 분위기. 핸드드립 중심. · ~150 NTD (₩6,750) 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/富吉珈琲+Fuji+Cafe+台中+中區"
+      },
+      {
+        "id": "panel-cafe-jung-5",
+        "name": "Fleet Street",
+        "subtitle": "艦隊街咖啡 · 북카페",
+        "area": "jung",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "📚 북카페"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "헤리티지 건물 속 서점 겸 카페. 야외 테이블 있음. 오전 10시 이전 방문 시 간단한 아침 식사 제공. 조용하고 차분한 독서 분위기. · ~150 NTD (₩6,750) 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/Fleet+Street+艦隊街咖啡+台中+中區"
+      },
+      {
+        "id": "panel-cafe-jung-6",
+        "name": "Mamonaku Cafe",
+        "subtitle": "まもなく · 구역 플랫폼 카페",
+        "area": "jung",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "🚃 열차 카페"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "구 타이중역 플랫폼 위 완전 야외 열차 카페. 퇴역 자강호(自強號) 차량 개조. 레트로 분위기 최고. 예약 불가·현장 대기. 90분 이용 제한. 중구 최저가. · ~100 NTD (₩4,500) 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/Mamonaku+Cafe+台中+舊車站+月台"
+      },
+      {
+        "id": "panel-cafe-jung-7",
+        "name": "想想人文空間",
+        "subtitle": "Xiangxiang Humanistic Space",
+        "area": "jung",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "🌿 인문 공간"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "Cafe Nomad 조용함 ★★★★★ 만점의 인문학 카페. 혼자만의 시간을 보내거나 독서·작업에 최적. 한적하고 아늑한 분위기로 오래 앉아 있기 좋음. · ~130 NTD (₩5,850) 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/想想人文空間+台中+中區"
+      },
+      {
+        "id": "panel-cafe-jung-8",
+        "name": "喫茶 Sénmi",
+        "subtitle": "공중 다락 카페 · 예약제",
+        "area": "jung",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "🏙️ 공중 카페"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "중구 5층에 숨겨진 일본+프랑스 혼합 스타일 공중 카페. 건축가 顏水龍과 협업한 아치창·모자이크 타일 공간. 계절 한정 디저트 유명. 예약 필수. · ~180 NTD (₩8,100) 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/喫茶+Senmi+台中+中區"
+      },
+      {
+        "id": "panel-cafe-seo-1",
+        "name": "Hecho Cafe",
+        "subtitle": "做咖啡 hecho",
+        "area": "seo",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "감성 브런치"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "초오도 그린벨트 작은 골목. 2층 테라스에서 Hotel One & Park Lane 뷰. 흑판 레코드 분위기. · ~250 NTD (₩11,300) 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/做咖啡+hecho+台中+美村路"
+      },
+      {
+        "id": "panel-cafe-seo-2",
+        "name": "The Factory Mojocoffee",
+        "subtitle": "리틀유럽 스페셜티",
+        "area": "seo",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "스페셜티"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "바닥부터 천장까지 유리창. 리틀 유럽(精城路) 골목. 블루스 음악 + 야외 좌석. 자가 로스팅. · ~180 NTD (₩8,100) 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/Mojocoffee+The+Factory+台中"
+      },
+      {
+        "id": "panel-cafe-seo-3",
+        "name": "성진커피",
+        "subtitle": "成真咖啡 Come True",
+        "area": "seo",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "수플레 팬케이크"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "심계신촌 내 인기 카페. 수플레 팬케이크 가 시그니처. 엄선 원두 사용. 주말 대기. · ~220 NTD (₩9,900) 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/成真咖啡+審計新村+台中"
+      },
+      {
+        "id": "panel-cafe-seo-4",
+        "name": "I'm Talato",
+        "subtitle": "塔拉朵義式冰淇淋",
+        "area": "seo",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "젤라토"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "인스타 감성 폭발 젤라토 카페. 파스텔톤 인테리어, 욕조 포토존으로 유명. · ~200 NTD (₩9,000) 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/I'm+Talato+塔拉朵+Taichung"
+      },
+      {
+        "id": "panel-cafe-seo-5",
+        "name": "Fun inn 풍운커피",
+        "subtitle": "風淾咖啡 27F",
+        "area": "seo",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "고층 전망"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "27층 고층 전망 카페! 타이중 시내 파노라마 뷰. 평가 대비 저렴. 시간 제한 없음. · ~150 NTD (₩6,800) 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/風淾咖啡+Fun+inn+台中"
+      },
+      {
+        "id": "panel-cafe-seo-6",
+        "name": "Coffee Stopover",
+        "subtitle": "스페셜티 로스터리",
+        "area": "seo",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "#현지인카페"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "\"대만 베스트 25 카페\" 선정. 자가 로스팅 스페셜티 커피 전문점. 민권로 골목의 조용한 공간으로 관광객보다 현지 커피 애호가들이 즐겨 찾는 곳. · ~180 NTD (₩8,100) 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/Coffee+Stopover+台中+民權路"
+      },
+      {
+        "id": "panel-cafe-seo-7",
+        "name": "세수배전소",
+        "subtitle": "細水焙煎所",
+        "area": "seo",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "#현지인카페"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "근미(勤美) 근처 낡은 건물 리모델링 로스터리. 천창 채광이 아름다운 공간. 현지 커피 매니아들 사이에서 입소문. 예약제 운영. · ~200 NTD (₩9,000) 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/細水焙煎所+台中+勤美"
+      },
+      {
+        "id": "panel-cafe-seo-8",
+        "name": "이역 카페",
+        "subtitle": "離域 Café",
+        "area": "seo",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "#현지인카페"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "심계신촌 바로 옆 야간 감성 카페. 평일 오후 3시~자정까지 영업. 현지 젊은이들이 밤새 머무는 공간. 조용하고 아늑한 분위기로 현지 단골 가득. · ~180 NTD (₩8,100) 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/離域+Café+台中+審計新村"
+      },
+      {
+        "id": "panel-cafe-buk-1",
+        "name": "Coffury Studio No.71",
+        "subtitle": "유럽풍 야간 카페",
+        "area": "buk",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "야간 카페"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "유럽 빈티지풍 인테리어. 야외 테라스 인스타 인기. 자정까지 영업해 야시장 후 방문 추천. · ~200 NTD (₩9,000) 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/Coffury+Studio+No.71+台中"
+      },
+      {
+        "id": "panel-cafe-situn-1",
+        "name": "REC COFFEE",
+        "subtitle": "26층 전망 카페",
+        "area": "situn",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "고층 전망"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "일본 수상 경력 커피 브랜드. CTBC빌딩 26층 . 바닥~천장 유리창. 낮&야경 모두 탁월. · ~220 NTD (₩9,900) 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/REC+COFFEE+台中+CTBC"
+      },
+      {
+        "id": "panel-cafe-situn-2",
+        "name": "Café Crotchet",
+        "subtitle": "堁夏咖啡 (오페라 6F)",
+        "area": "situn",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "공중정원 뷰"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "타이중 오페라하우스 6층. 샬롯공원이 내려다보이는 무대급 뷰. 프렌치 디저트 전문. · ~280 NTD (₩12,600) 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/堁夏咖啡+台中歌劇院"
+      },
+      {
+        "id": "panel-cafe-situn-3",
+        "name": "VVG Theater Café",
+        "subtitle": "好樣劇場咖啡",
+        "area": "situn",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "브런치 카페"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "오페라하우스 1층 내 카페. 계절 변경 메뉴. 파니니, 피자, 샐러드. 문화 공간 분위기. · ~220 NTD (₩9,900) 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/VVG+Theater+Cafe+台中歌劇院"
+      },
+      {
+        "id": "panel-cafe-nantun-1",
+        "name": "Brewsome Coffee",
+        "subtitle": "MRT 난둔역 근처",
+        "area": "nantun",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "인스타 감성"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "난둔 MRT역 도보 1분. 심미적 인테리어로 인스타 인기. 오래 앉아 있기 좋은 공간. · ~180 NTD (₩8,100) 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/Brewsome+Coffee+台中+南屯"
+      },
+      {
+        "id": "panel-cafe-nantun-2",
+        "name": "DAS kafeD",
+        "subtitle": "오페라 맞은편 카페",
+        "area": "nantun",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "모던 카페"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "오페라하우스 맞은편 주거 빌딩 내. 독일식 커피 문화. 넓고 세련된 공간. · ~200 NTD (₩9,000) 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/DAS+kafeD+台中+南屯"
+      },
+      {
+        "id": "panel-cafe-sunmoon-1",
+        "name": "Tiao Café",
+        "subtitle": "수이서 부두 카페",
+        "area": "sunmoon",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "스페셜티"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "수이서 부두 보드워크 바로 옆. 모던 스페셜티 커피와 가벼운 브런치. 호수 분위기. · ~180 NTD (₩8,100) 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/Tiao+Cafe+日月潭+水社"
+      },
+      {
+        "id": "panel-cafe-sunmoon-2",
+        "name": "시바커피",
+        "subtitle": "柴犬咖啡景觀餐廳",
+        "area": "sunmoon",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "테마 카페"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "르웨탄 케이블카역 옆. 시바견 테마 카페. 호수 전망 + 귀여운 강아지 디자인. · ~200 NTD (₩9,000) 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/柴犬咖啡+日月潭"
+      },
+      {
+        "id": "panel-cafe-sunmoon-3",
+        "name": "르웨탄 아쌈 티하우스",
+        "subtitle": "日月潭 紅茶 茶館",
+        "area": "sunmoon",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "대만차"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "르웨탄은 아쌈 홍차의 산지. 호숫가에서 마시는 대만 고산차 한 잔의 여유. 여러 찻집 산재. · ~150 NTD (₩6,800) 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/日月潭紅茶+茶館"
+      }
+    ],
+    "sights": []
+  },
+  "stays": [],
+  "tips": [
+    {
+      "title": "✈️ 항공편",
+      "table": [],
+      "items": []
+    },
+    {
+      "title": "🏨 숙소 후보",
+      "table": [],
+      "items": []
+    },
+    {
+      "title": "💳 교통카드 & 결제",
+      "table": [],
+      "items": []
+    },
+    {
+      "title": "🌡️ 4월 날씨",
+      "table": [],
+      "items": []
+    },
+    {
+      "title": "⏰ 시차 & 전압",
+      "table": [],
+      "items": []
+    },
+    {
+      "title": "📱 통신",
+      "table": [],
+      "items": []
+    }
+  ]
+}

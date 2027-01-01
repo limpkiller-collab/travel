@@ -11,7 +11,7 @@ export const MAP_COLORS = {
 
 const padIso = (id) => String(id).padStart(3, '0');
 
-export function createMapController({ boxEl, tipEl, legendEl, summaryEl }) {
+export function createMapController({ boxEl, tipEl, legendEl, summaryEl, onSelectTrip, onSelectWish }) {
   let mapReady = false;
   let countryLayer = null;
   let pinLayer = null;
@@ -208,13 +208,15 @@ export function createMapController({ boxEl, tipEl, legendEl, summaryEl }) {
               info.visitedOverseas[0] ||
               info.visitedDomestic[0] ||
               info.planned.find((x) => x.start);
-            if (firstTrip && document.getElementById('trip-' + firstTrip.id)) {
-              scrollFlash('trip-' + firstTrip.id);
+            if (firstTrip) {
+              if (onSelectTrip) onSelectTrip(firstTrip.id);
+              else scrollFlash('trip-' + firstTrip.id);
               return;
             }
             const firstWish = info.planned[0] || info.wish[0];
-            if (firstWish && document.getElementById('wish-' + firstWish.id)) {
-              scrollFlash('wish-' + firstWish.id);
+            if (firstWish) {
+              if (onSelectWish) onSelectWish(firstWish.id);
+              else scrollFlash('wish-' + firstWish.id);
             }
           } : null);
       });
@@ -329,9 +331,11 @@ export function createMapController({ boxEl, tipEl, legendEl, summaryEl }) {
         .on('click', () => {
           if (cl.trips.length) {
             const latest = [...cl.trips].sort((a, b) => (a.start < b.start ? 1 : -1))[0];
-            scrollFlash('trip-' + latest.id);
+            if (onSelectTrip) onSelectTrip(latest.id);
+            else scrollFlash('trip-' + latest.id);
           } else if (cl.wishes.length) {
-            scrollFlash('wish-' + cl.wishes[0].id);
+            if (onSelectWish) onSelectWish(cl.wishes[0].id);
+            else scrollFlash('wish-' + cl.wishes[0].id);
           }
         });
     });

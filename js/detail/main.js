@@ -26,6 +26,7 @@ let activeDay = 1;
 let foodArea = 'all';
 let foodMenu = 'all';
 let cafeArea = 'all';
+let spotArea = 'all';
 let spFilterDay = 'all';
 let spFilterCat = 'all';
 
@@ -84,8 +85,11 @@ function renderHero() {
     </div>
   `;
 
+  const sightCnt = tripData.places?.sights?.length || 0;
   document.getElementById('cnt-food').textContent = (tripData.places?.restaurants?.length || 0) + state.food.length;
   document.getElementById('cnt-cafe').textContent = (tripData.places?.cafes?.length || 0) + state.cafe.length;
+  document.getElementById('cnt-spot').textContent = sightCnt;
+  document.getElementById('tabBtnSpot').hidden = sightCnt === 0;
   document.getElementById('cnt-hotel').textContent = (tripData.stays?.length || 0) + state.hotel.length;
 }
 
@@ -243,24 +247,32 @@ function openPlaceSheet(item) {
 
 function renderPlacePanel(kind) {
   const isFood = kind === 'food';
-  const panel = document.getElementById(isFood ? 'panel-food' : 'panel-cafe');
+  const isSpot = kind === 'spot';
+  const panel = document.getElementById(isFood ? 'panel-food' : isSpot ? 'panel-spot' : 'panel-cafe');
   const areas = tripData.places?.areas || [];
-  const staticList = isFood ? tripData.places?.restaurants || [] : tripData.places?.cafes || [];
-  const customList = (isFood ? state.food : state.cafe).map((c, i) => ({
-    id: c._id || `custom-${kind}-${i}`,
-    name: c.name || c.title || '추가 장소',
-    subtitle: c.sub || c.menu || '',
-    area: c.region || c.area || 'all',
-    menu: c.menu || '',
-    starred: Boolean(c.starred),
-    badges: ['직접 추가'],
-    rating: c.rating || '',
-    photo: c.photo || '',
-    desc: c.desc || c.note || '',
-    mapUrl: c.link || c.mapUrl || '',
-  }));
+  const staticList = isFood
+    ? tripData.places?.restaurants || []
+    : isSpot
+      ? tripData.places?.sights || []
+      : tripData.places?.cafes || [];
+  const customList = isSpot
+    ? []
+    : (isFood ? state.food : state.cafe).map((c, i) => ({
+        id: c._id || `custom-${kind}-${i}`,
+        name: c.name || c.title || '추가 장소',
+        subtitle: c.sub || c.menu || '',
+        area: c.region || c.area || 'all',
+        menu: c.menu || '',
+        starred: Boolean(c.starred),
+        badges: ['직접 추가'],
+        rating: c.rating || '',
+        photo: c.photo || '',
+        desc: c.desc || c.note || '',
+        mapUrl: c.link || c.mapUrl || '',
+      }));
   const baseList = [...staticList, ...customList];
-  const curArea = isFood ? foodArea : cafeArea;
+  const curArea = isFood ? foodArea : isSpot ? spotArea : cafeArea;
+  const fallbackEmoji = isFood ? '🍜' : isSpot ? '🏛️' : '☕';
 
   const menus = isFood ? [...new Set(baseList.map((x) => x.menu).filter(Boolean))] : [];
   const filtered = baseList.filter(
@@ -298,7 +310,7 @@ function renderPlacePanel(kind) {
                     ${
                       it.photo
                         ? `<img src="${it.photo}" alt="${it.name}" loading="lazy" referrerpolicy="no-referrer">`
-                        : `<div class="tile-noimg">${isFood ? '🍜' : '☕'}</div>`
+                        : `<div class="tile-noimg">${fallbackEmoji}</div>`
                     }
                     ${it.starred ? '<span class="tile-star">⭐ 별표</span>' : ''}
                   </div>
@@ -322,7 +334,7 @@ function renderPlacePanel(kind) {
     const swap = () => {
       const box = document.createElement('div');
       box.className = 'tile-noimg';
-      box.textContent = isFood ? '🍜' : '☕';
+      box.textContent = fallbackEmoji;
       img.replaceWith(box);
     };
     img.addEventListener('error', swap, { once: true });
@@ -331,6 +343,7 @@ function renderPlacePanel(kind) {
   panel.querySelectorAll('[data-area]').forEach((b) => {
     b.onclick = () => {
       if (isFood) foodArea = b.dataset.area;
+      else if (isSpot) spotArea = b.dataset.area;
       else cafeArea = b.dataset.area;
       renderPlacePanel(kind);
     };
@@ -441,6 +454,7 @@ function renderAll() {
   renderSchedule();
   renderPlacePanel('food');
   renderPlacePanel('cafe');
+  if (tripData.places?.sights?.length) renderPlacePanel('spot');
   renderHotelPanel();
   renderSpend();
   renderInfoPanel();

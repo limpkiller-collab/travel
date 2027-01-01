@@ -55,10 +55,25 @@ export function createFirebaseSync({ tripData, onRemoteState, onStatus }) {
         day: e.prepaid || Number(e.day) === 0 ? 'pre' : String(e.day),
         cat: CAT_MAP_FROM_V2[e.category] || '기타',
         title: e.desc || e.place || '',
-        amt: String(e.amount || 0),
+        amt: String(e.amount ?? e.amountKRW ?? 0),
         cur: e.currency || 'KRW',
         rate: Number(e.exchangeRate) || 1,
         rateDate: e.exchangeRateDate || '',
+      }));
+  }
+
+  function convertV1ToLocal(expenseV1 = []) {
+    return (Array.isArray(expenseV1) ? expenseV1 : Object.values(expenseV1 || {}))
+      .filter(Boolean)
+      .map((e, i) => ({
+        _id: 'fb1_' + i,
+        day: e.day ? String(e.day) : 'pre',
+        cat: CAT_MAP_FROM_V2[e.category] || e.category || '기타',
+        title: e.desc || e.place || e.title || '',
+        amt: String(e.amountKRW || e.amount || 0),
+        cur: 'KRW',
+        rate: 1,
+        rateDate: e.date || '',
       }));
   }
 
@@ -85,7 +100,11 @@ export function createFirebaseSync({ tripData, onRemoteState, onStatus }) {
         const localExpense =
           Array.isArray(val.localExpense) && val.localExpense.length
             ? val.localExpense
-            : convertV2ToLocal(val.expenses);
+            : val.expenses
+              ? convertV2ToLocal(val.expenses)
+              : val.expense
+                ? convertV1ToLocal(val.expense)
+                : [];
 
         onRemoteState({
           localExpense,
@@ -146,7 +165,7 @@ export function createFirebaseSync({ tripData, onRemoteState, onStatus }) {
       lastTs = payload._ts;
       onStatus('syncing', '저장 중…');
       db.ref(fbPath)
-        .set(payload)
+        .update(payload)
         .then(() => {
           onStatus('ok', '클라우드 최신');
           if (onSaved) onSaved();

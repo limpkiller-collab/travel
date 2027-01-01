@@ -1,0 +1,1249 @@
+{
+  "schemaVersion": 2,
+  "id": "hiroshima2026",
+  "meta": {
+    "title": "히로시마",
+    "en": "Hiroshima, Japan",
+    "emoji": "⛩️",
+    "subtitle": "미야지마와 평화기념공원 · 2박 3일",
+    "start": "2026-07-24",
+    "end": "2026-07-26",
+    "accentColor": "#D97706",
+    "tripCode": "hiroshima2026",
+    "firebasePath": "dashboards/hiroshima2026",
+    "firebaseSchema": 2,
+    "currency": {
+      "code": "JPY",
+      "symbol": "¥",
+      "fallbackRate": 9.5
+    }
+  },
+  "budget": {
+    "flightKrw": 0,
+    "hotelLocal": 0,
+    "prepaid": []
+  },
+  "days": [
+    {
+      "day": 1,
+      "date": "2026-07-24",
+      "dateLabel": "7/24 금",
+      "title": "도착 & 시내",
+      "subtitle": "인천 → 히로시마 · 평화공원 · 혼도리",
+      "weather": "",
+      "mapCaption": "",
+      "budgetLocal": 0,
+      "route": [],
+      "items": [
+        {
+          "id": "d1-1",
+          "time": "07:45",
+          "title": "인천국제공항 출발 (7C1611)",
+          "desc": "제주항공 7C1611 · 인천 제1터미널 출발. 국제선이므로 3시간 전(인천) 도착 권장. 위탁수하물 기본 15kg.",
+          "tags": [
+            "항공"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://www.google.com/maps/search/Incheon+International+Airport+Terminal+1"
+            }
+          ]
+        },
+        {
+          "id": "d1-2",
+          "time": "09:30",
+          "title": "히로시마공항(HIJ) 도착",
+          "desc": "제주항공 7C1611 히로시마공항 도착. 입국심사 & 수하물 수령. Q-code(검역 사전입력) 미리 준비.",
+          "tags": [
+            "항공"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://www.google.com/maps/search/Hiroshima+Airport+HIJ"
+            }
+          ]
+        },
+        {
+          "id": "d1-3",
+          "time": "10:15",
+          "title": "공항 리무진버스 → 시내",
+          "desc": "히로시마공항 → 히로시마역/버스센터 리무진버스. 소요 약 50분, 1인 ¥1,450. 시내까지 가장 빠른 교통편.",
+          "tags": [
+            "이동"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://www.google.com/maps/search/Hiroshima+Airport+Limousine+Bus"
+            }
+          ]
+        },
+        {
+          "id": "d1-4",
+          "time": "11:30",
+          "title": "WeBase Hiroshima 짐 보관",
+          "desc": "에비스초·핫초보리 인근 숙소. 정식 체크인 전 짐만 맡기고 시내 관광 시작. 혼도리 도보권.",
+          "tags": [
+            "숙소"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://maps.app.goo.gl/ByPjzs6HsLkEm5my5"
+            }
+          ]
+        },
+        {
+          "id": "d1-5",
+          "time": "12:00",
+          "title": "점심 — 오코노미무라",
+          "desc": "히로시마식 오코노미야키 빌딩(20여 점포). 핫초보리 인접. 면을 겹겹이 올린 히로시마 스타일 필수 체험.",
+          "tags": [
+            "meal"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://maps.app.goo.gl/mkn3B4vGdJxYzt3L8"
+            }
+          ]
+        },
+        {
+          "id": "d1-6",
+          "time": "14:00",
+          "title": "히로시마 평화기념공원",
+          "desc": "원폭 희생자를 기리는 평화기념공원. 위령비 · 평화의 종 · 원폭의 아이상. 강변 산책로.",
+          "tags": [
+            "관광"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://www.google.com/maps/search/Hiroshima+Peace+Memorial+Park"
+            }
+          ]
+        },
+        {
+          "id": "d1-7",
+          "time": "14:40",
+          "title": "원폭 돔 (A-Bomb Dome)",
+          "desc": "유네스코 세계유산 원폭 돔(겐바쿠 돔). 1945년 그대로 보존된 상징적 건축물. 외부 상시 관람.",
+          "tags": [
+            "관광"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://www.google.com/maps/search/Atomic+Bomb+Dome+Hiroshima"
+            }
+          ]
+        },
+        {
+          "id": "d1-8",
+          "time": "15:30",
+          "title": "평화기념자료관",
+          "desc": "원폭 피해의 역사를 담은 평화기념자료관. 입장료 ¥200. 약 1~1.5시간 관람 권장.",
+          "tags": [
+            "관광"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://www.google.com/maps/search/Hiroshima+Peace+Memorial+Museum"
+            }
+          ]
+        },
+        {
+          "id": "d1-9",
+          "time": "17:00",
+          "title": "혼도리 상점가 쇼핑",
+          "desc": "약 577m·200여 점포의 아케이드 상점가. 패션·잡화·드러그스토어·기념품. 핫초보리~평화공원을 잇는 시내 중심.",
+          "tags": [
+            "관광"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://www.google.com/maps/search/Hondori+Shopping+Arcade+Hiroshima"
+            }
+          ]
+        },
+        {
+          "id": "d1-10",
+          "time": "18:00",
+          "title": "돈키호테 핫초보리점 쇼핑",
+          "desc": "돈키호테 히로시마핫초보리점. 과자·코스메·잡화·기념품 면세 쇼핑. 늦게까지 영업해 저녁 쇼핑에 최적.",
+          "tags": [
+            "관광"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://maps.app.goo.gl/nGisJCLbPfu7tb1h8"
+            }
+          ]
+        },
+        {
+          "id": "d1-11",
+          "time": "19:30",
+          "title": "저녁 — 히로시마 마루카지리 나카짱",
+          "desc": "에비스초·핫초보리 인근 해산물·굴 이자카야. 히로시마 굴과 신선 해산물에 한잔. 현지 분위기 가득.",
+          "tags": [
+            "meal"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://www.google.com/maps/search/히로시마+마루카지리+나카짱"
+            }
+          ]
+        },
+        {
+          "id": "d1-12",
+          "time": "21:00",
+          "title": "WeBase Hiroshima 체크인",
+          "desc": "2박(7/24~7/26) · 총 ¥21,577. 혼도리·핫초보리 도보권으로 시내 관광 최적.",
+          "tags": [
+            "숙소"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://maps.app.goo.gl/ByPjzs6HsLkEm5my5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "date": "2026-07-25",
+      "dateLabel": "7/25 토",
+      "title": "미야지마 & 시내",
+      "subtitle": "오전 미야지마 · 오후 혼도리/핫초보리",
+      "weather": "",
+      "mapCaption": "",
+      "budgetLocal": 0,
+      "route": [],
+      "items": [
+        {
+          "id": "d2-1",
+          "time": "08:00",
+          "title": "아침 — 요시노야 혼도리점",
+          "desc": "혼도리의 규동(소고기덮밥) 체인. 빠르고 든든한 아침. 미야지마 이동 전 간단히.",
+          "tags": [
+            "meal"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://maps.app.goo.gl/Uy6Ww7Zefcmf3xdD8"
+            }
+          ]
+        },
+        {
+          "id": "d2-2",
+          "time": "08:40",
+          "title": "미야지마구치행 이동",
+          "desc": "히로시마 시내 → 미야지마구치. JR 산요본선(약 25분) 또는 히로덴 전차. 미야지마구치역에서 페리 환승.",
+          "tags": [
+            "이동"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://www.google.com/maps/search/Miyajimaguchi+Station"
+            }
+          ]
+        },
+        {
+          "id": "d2-3",
+          "time": "09:20",
+          "title": "미야지마 페리 → 오토리이",
+          "desc": "JR 페리 오토리이 코스(09:10~16:10)면 바다에서 대형 도리이 근접. 페리 약 10분, 편도 ¥200.",
+          "tags": [
+            "이동"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://www.google.com/maps/search/Miyajima+Ferry+Terminal"
+            }
+          ]
+        },
+        {
+          "id": "d2-4",
+          "time": "09:45",
+          "title": "이쓰쿠시마 신사 (오토리이)",
+          "desc": "유네스코 세계유산 이쓰쿠시마 신사. 바다 위 오토리이가 상징. 조수 시간에 따라 풍경이 달라짐. 입장 ¥300.",
+          "tags": [
+            "관광"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://www.google.com/maps/search/Itsukushima+Shrine+Miyajima"
+            }
+          ]
+        },
+        {
+          "id": "d2-5",
+          "time": "11:00",
+          "title": "미야지마 굴 간식 (야키가키)",
+          "desc": "오모테산도 야키가키노 하야시 등에서 껍질째 구운 굴 구이를 가볍게. 미야지마 미식의 핵심을 간식으로.",
+          "tags": [
+            "meal"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://www.google.com/maps/search/Yakigaki+no+Hayashi+Miyajima"
+            }
+          ]
+        },
+        {
+          "id": "d2-6",
+          "time": "12:00",
+          "title": "미야지마 오모테산도 상점가",
+          "desc": "모미지만주·샤모지(주걱)·굴 간식 가득한 참배길 상점가. 갓 튀긴 모미지만주와 기념품 쇼핑. 섬 상점은 16~17시 마감.",
+          "tags": [
+            "관광"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://www.google.com/maps/search/Miyajima+Omotesando+Shopping+Street"
+            }
+          ]
+        },
+        {
+          "id": "d2-7",
+          "time": "13:30",
+          "title": "페리·전차로 시내 복귀",
+          "desc": "미야지마 → 미야지마구치 → 히로시마 시내. 오후 시내 관광으로 전환. 약 50분 소요.",
+          "tags": [
+            "이동"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://www.google.com/maps/search/Miyajima+to+Hiroshima"
+            }
+          ]
+        },
+        {
+          "id": "d2-8",
+          "time": "14:45",
+          "title": "늦은 점심 — 잇푸도 후쿠로마치점",
+          "desc": "후쿠로마치의 돈코츠 라멘 명가(잇푸도). 진한 국물과 가는 면. 시내 복귀 후 늦은 점심으로.",
+          "tags": [
+            "meal"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://maps.app.goo.gl/dXm1GyiMRDkp5Lxt8"
+            }
+          ]
+        },
+        {
+          "id": "d2-9",
+          "time": "16:00",
+          "title": "핫초보리·PARCO 쇼핑",
+          "desc": "후쿠야·텐만야 백화점과 히로시마 PARCO가 모인 쇼핑 중심. 패션·코스메·잡화·캐릭터숍. 혼도리와 연결.",
+          "tags": [
+            "관광"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://maps.app.goo.gl/TRp6UNXmPmFtkF9JA"
+            }
+          ]
+        },
+        {
+          "id": "d2-10",
+          "time": "19:00",
+          "title": "저녁 — 니쿠노마스이 (야키니쿠)",
+          "desc": "히로시마 고기(야키니쿠·스테이크) 노포. 질 좋은 와규로 즐기는 저녁 만찬. 예약 권장.",
+          "tags": [
+            "meal"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://maps.app.goo.gl/pP8XCSGdgiwAuEJE7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "date": "2026-07-26",
+      "dateLabel": "7/26 일",
+      "title": "시내 & 귀국",
+      "subtitle": "마지막 쇼핑 · 히로시마 → 인천",
+      "weather": "",
+      "mapCaption": "",
+      "budgetLocal": 0,
+      "route": [],
+      "items": [
+        {
+          "id": "d3-1",
+          "time": "08:30",
+          "title": "아침 — 교자노오쇼",
+          "desc": "전국구 교자·중화요리 체인(교자노오쇼). 바삭한 군만두·볶음밥·라멘. 저렴하고 든든한 아침.",
+          "tags": [
+            "meal"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://maps.app.goo.gl/5MJeRcZvwYRH7T777"
+            }
+          ]
+        },
+        {
+          "id": "d3-2",
+          "time": "09:30",
+          "title": "혼도리·기념품 마지막 쇼핑",
+          "desc": "귀국 전 혼도리 상점가에서 마지막 기념품(모미지만주·커피원두·잡화) 쇼핑.",
+          "tags": [
+            "관광"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://www.google.com/maps/search/Hondori+Shopping+Arcade+Hiroshima"
+            }
+          ]
+        },
+        {
+          "id": "d3-3",
+          "time": "10:45",
+          "title": "이른 점심 — 사누키야 핫초보리",
+          "desc": "핫초보리의 사누키 우동 전문점. 쫄깃한 면과 깔끔한 국물. 공항버스 전 빠르게.",
+          "tags": [
+            "meal"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://maps.app.goo.gl/hEvMe3hRUQTEaKjz7"
+            }
+          ]
+        },
+        {
+          "id": "d3-4",
+          "time": "11:30",
+          "title": "공항 리무진버스 탑승",
+          "desc": "버스센터/히로시마역 → 히로시마공항 리무진버스(약 50분). 14:40 국제선 기준 늦어도 11:40 탑승. 1인 ¥1,450.",
+          "tags": [
+            "이동"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://www.google.com/maps/search/Hiroshima+Bus+Center+Airport+Limousine"
+            }
+          ]
+        },
+        {
+          "id": "d3-5",
+          "time": "12:40",
+          "title": "히로시마공항 도착·체크인",
+          "desc": "공항 도착 후 체크인 & 출국심사. 면세 쇼핑. 국제선 탑승수속은 출발 60분 전 마감.",
+          "tags": [
+            "항공"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://www.google.com/maps/search/Hiroshima+Airport+HIJ"
+            }
+          ]
+        },
+        {
+          "id": "d3-6",
+          "time": "14:40",
+          "title": "히로시마 출발 (7C1616)",
+          "desc": "제주항공 7C1616 히로시마(HIJ) → 인천(ICN). 위탁수하물 15kg.",
+          "tags": [
+            "항공"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://www.google.com/maps/search/Hiroshima+Airport+HIJ"
+            }
+          ]
+        },
+        {
+          "id": "d3-7",
+          "time": "16:20",
+          "title": "인천국제공항 도착",
+          "desc": "인천 제1터미널 도착. 여행 종료. 수고하셨습니다!",
+          "tags": [
+            "항공"
+          ],
+          "links": [
+            {
+              "label": "구글 지도",
+              "url": "https://www.google.com/maps/search/Incheon+International+Airport+Terminal+1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "places": {
+    "areas": [
+      {
+        "id": "hiroshima",
+        "label": "🏙️ 히로시마 시내"
+      },
+      {
+        "id": "miyajima",
+        "label": "⛩️ 미야지마"
+      }
+    ],
+    "restaurants": [
+      {
+        "id": "food-1",
+        "name": "오코노미무라",
+        "subtitle": "お好み村 (오코노미야키 빌딩)",
+        "area": "hiroshima",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 1",
+          "일정 포함"
+        ],
+        "rating": "¥1100",
+        "photo": "",
+        "desc": "히로시마식 오코노미야키 점포 20여 곳이 모인 3개 층 빌딩. 핫초보리 인접. 골라 먹는 재미가 있어 첫 끼로 제격. 면을 겹겹이 올린 히로시마 스타일. · 추천: 히로시마 오코노미야키(소바·우동 추가), 굴 토핑 · 영업: 점포별 상이 (대략 11:00-22:00)",
+        "mapUrl": "https://maps.app.goo.gl/mkn3B4vGdJxYzt3L8"
+      },
+      {
+        "id": "food-2",
+        "name": "히로시마 마루카지리 나카짱",
+        "subtitle": "広島丸かじり なかちゃん · 해산물·굴",
+        "area": "hiroshima",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 1",
+          "local-rec"
+        ],
+        "rating": "¥2800",
+        "photo": "",
+        "desc": "에비스초·핫초보리 인근 해산물·굴 이자카야. 히로시마 굴과 신선 해산물을 안주로 한잔하기 좋은 로컬 분위기. 저녁 추천. · 추천: 굴 요리, 모둠 회·해산물, 사케 · 영업: 저녁 영업 (부정기 휴무)",
+        "mapUrl": "https://www.google.com/maps/search/히로시마+마루카지리+나카짱"
+      },
+      {
+        "id": "food-3",
+        "name": "니쿠노마스이",
+        "subtitle": "肉のますい · 야키니쿠·스테이크",
+        "area": "hiroshima",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 2",
+          "local-rec"
+        ],
+        "rating": "¥3500",
+        "photo": "",
+        "desc": "히로시마 고기(야키니쿠·스테이크) 노포. 질 좋은 와규를 즐기는 저녁 만찬. 예약 권장. · 추천: 와규 스테이크, 야키니쿠 모둠 · 영업: 저녁 영업 (부정기 휴무)",
+        "mapUrl": "https://maps.app.goo.gl/pP8XCSGdgiwAuEJE7"
+      },
+      {
+        "id": "food-4",
+        "name": "잇푸도 후쿠로마치점",
+        "subtitle": "一風堂 · 돈코츠 라멘",
+        "area": "hiroshima",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 2",
+          "로컬"
+        ],
+        "rating": "¥1000",
+        "photo": "",
+        "desc": "후쿠로마치의 돈코츠 라멘 명가(잇푸도). 진한 국물과 가는 면. 시내 복귀 후 늦은 점심으로. · 추천: 시로마루·아카마루 라멘, 교자 · 영업: 대략 11:00-22:00",
+        "mapUrl": "https://maps.app.goo.gl/dXm1GyiMRDkp5Lxt8"
+      },
+      {
+        "id": "food-5",
+        "name": "요시노야 혼도리점",
+        "subtitle": "吉野家 · 규동",
+        "area": "hiroshima",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 2",
+          "로컬"
+        ],
+        "rating": "¥600",
+        "photo": "",
+        "desc": "혼도리의 규동(소고기덮밥) 체인. 빠르고 저렴한 아침·간단식. 미야지마 이동 전 든든하게. · 추천: 규동, 아침 정식 · 영업: 대략 07:00-23:00",
+        "mapUrl": "https://maps.app.goo.gl/Uy6Ww7Zefcmf3xdD8"
+      },
+      {
+        "id": "food-6",
+        "name": "교자노오쇼",
+        "subtitle": "餃子の王将 · 교자·중화",
+        "area": "hiroshima",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 3",
+          "로컬"
+        ],
+        "rating": "¥800",
+        "photo": "",
+        "desc": "전국구 교자·중화요리 체인. 바삭한 군만두와 볶음밥·라멘. 저렴하고 든든한 아침/브런치. · 추천: 군만두(교자), 차한, 텐신항 · 영업: 대략 11:00-23:00",
+        "mapUrl": "https://maps.app.goo.gl/5MJeRcZvwYRH7T777"
+      },
+      {
+        "id": "food-7",
+        "name": "사누키야 핫초보리",
+        "subtitle": "さぬきや · 사누키 우동",
+        "area": "hiroshima",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 3",
+          "로컬"
+        ],
+        "rating": "¥700",
+        "photo": "",
+        "desc": "핫초보리의 사누키 우동 전문점. 쫄깃한 면과 깔끔한 국물. 귀국 전 빠르게 즐기는 이른 점심. · 추천: 붓카케 우동, 가케 우동, 튀김 · 영업: 대략 11:00-20:00",
+        "mapUrl": "https://maps.app.goo.gl/hEvMe3hRUQTEaKjz7"
+      },
+      {
+        "id": "food-8",
+        "name": "핫쇼 (Hassho)",
+        "subtitle": "はっしょう · 핫초보리",
+        "area": "hiroshima",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "local-rec"
+        ],
+        "rating": "¥1300",
+        "photo": "",
+        "desc": "핫초보리역 도보 5분 오코노미야키 명가. 양배추 단맛과 바삭한 면의 식감이 일품. 파 토핑(네기) 추가 추천. 17:30 오픈 직후 입장이 웨이팅 회피 팁. · 추천: 오코노미야키 + 네기(파) 토핑 · 영업: 17:30-22:30 / 월 휴무",
+        "mapUrl": "https://www.google.com/maps/search/Hassho+okonomiyaki+Hiroshima"
+      },
+      {
+        "id": "food-9",
+        "name": "미짱 소혼텐",
+        "subtitle": "みっちゃん総本店 (1950년~)",
+        "area": "hiroshima",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "local-rec"
+        ],
+        "rating": "¥1300",
+        "photo": "",
+        "desc": "1950년 창업, 히로시마 오코노미야키 원조로 불리는 노포. 핫초보리 본점은 늘 줄이 길다. 진한 소스와 두툼한 면의 정통 스타일. · 추천: 스페셜 오코노미야키(굴·새우) · 영업: 11:00-14:30, 17:30-21:00 / 화 휴무",
+        "mapUrl": "https://www.google.com/maps/search/Micchan+Sohonten+Hiroshima"
+      },
+      {
+        "id": "food-10",
+        "name": "나가타야 (Nagataya)",
+        "subtitle": "長田屋 · 평화공원 앞",
+        "area": "hiroshima",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 1 근처",
+          "로컬"
+        ],
+        "rating": "¥1400",
+        "photo": "",
+        "desc": "평화기념공원 다리 앞 인기 오코노미야키. 관광 동선에 최적이라 점심 웨이팅 길다. 신선한 굴·새우 토핑이 유명. · 추천: 스페셜(굴·새우·치즈) 오코노미야키 · 영업: 11:00-20:30 / 수 휴무",
+        "mapUrl": "https://www.google.com/maps/search/Nagataya+okonomiyaki+Hiroshima"
+      },
+      {
+        "id": "food-11",
+        "name": "바쿠단야",
+        "subtitle": "ばくだん屋 (히로시마 츠케멘)",
+        "area": "hiroshima",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "일정 포함"
+        ],
+        "rating": "¥900",
+        "photo": "",
+        "desc": "차가운 면을 매콤한 소스에 찍어 먹는 히로시마식 츠케멘 대명사. 매운맛을 0~단계로 조절. 핫초보리 본점은 심야까지 영업. · 추천: 히로시마 츠케멘(매운맛 단계 선택) · 영업: 11:30-24:00",
+        "mapUrl": "https://www.google.com/maps/search/Bakudanya+Hatchobori+Hiroshima"
+      },
+      {
+        "id": "food-12",
+        "name": "카키테이 (Kakitei)",
+        "subtitle": "牡蠣亭 · 강변 굴 요리",
+        "area": "hiroshima",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "local-rec"
+        ],
+        "rating": "¥3000",
+        "photo": "",
+        "desc": "평화공원 인근 강변 굴 요리 전문점. 굴구이·굴튀김·굴밥 등 히로시마 굴을 코스로. 테라스 강변 뷰가 매력. 예약 권장. · 추천: 굴 코스, 굴 그라탱, 굴튀김 · 영업: 11:30-14:00, 17:30-21:30 / 부정기 휴무",
+        "mapUrl": "https://www.google.com/maps/search/Kakitei+oyster+Hiroshima"
+      },
+      {
+        "id": "food-13",
+        "name": "카키야 (Kakiya)",
+        "subtitle": "牡蠣屋 · 미야지마 굴",
+        "area": "miyajima",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "일정 포함"
+        ],
+        "rating": "¥2500",
+        "photo": "",
+        "desc": "미야지마 오모테산도 굴 요리 전문점. 앞바다에서 갓 잡은 신선한 굴. 카키야 정식(~¥2,500)이면 굴구이·튀김·절임·굴밥까지 코스로 즐긴다. · 추천: 카키야 정식, 생굴, 굴구이 · 영업: 10:00-17:00 (섬 영업시간 유의)",
+        "mapUrl": "https://www.google.com/maps/search/Kakiya+Miyajima+oyster"
+      },
+      {
+        "id": "food-14",
+        "name": "우에노 (Ueno)",
+        "subtitle": "あなごめし うえの (1901년~)",
+        "area": "miyajima",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "일정 포함"
+        ],
+        "rating": "¥2200",
+        "photo": "",
+        "desc": "미야지마구치역 앞 아나고메시(붕장어 덮밥) 100년 노포. 숯불에 구운 장어의 불향과 달짝지근한 비법 소스가 밥에 깊이 밴다. 도시락 포장도 인기. · 추천: 아나고메시(붕장어 덮밥), 아나고 도시락 · 영업: 10:00-19:00 / 부정기 휴무",
+        "mapUrl": "https://www.google.com/maps/search/Anagomeshi+Ueno+Miyajimaguchi"
+      },
+      {
+        "id": "food-15",
+        "name": "야키가키노 하야시",
+        "subtitle": "焼がきのはやし · 미야지마",
+        "area": "miyajima",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 2",
+          "로컬"
+        ],
+        "rating": "¥2000",
+        "photo": "",
+        "desc": "미야지마 오모테산도 굴 구이 노포. 껍질째 숯불에 구운 통굴을 그 자리에서. 굴튀김·굴밥 정식도 인기. 점심 시간 혼잡. · 추천: 굴 구이(가키구이), 굴튀김 정식 · 영업: 10:00-17:00 / 수 휴무",
+        "mapUrl": "https://www.google.com/maps/search/Yakigaki+no+Hayashi+Miyajima"
+      }
+    ],
+    "cafes": [
+      {
+        "id": "cafe-1",
+        "name": "Caffè Ponte",
+        "subtitle": "카페 폰테 · 원폭돔 강변 (강뷰)",
+        "area": "hiroshima",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 1 근처",
+          "cafe-type"
+        ],
+        "rating": "¥900",
+        "photo": "",
+        "desc": "원폭돔·평화공원 맞은편 모토야스강변 오픈 카페. 테라스에서 강과 돔을 바라보며 즐기는 커피·젤라토·이탈리안. 강뷰 명당으로 산책 중 쉬어가기 좋다. · 추천: 카페라떼, 젤라토, 브런치 플레이트 · 영업: 평일 10:00-22:00 / 주말 08:00-22:00",
+        "mapUrl": "https://www.google.com/maps/search/Caffe+Ponte+Hiroshima"
+      },
+      {
+        "id": "cafe-2",
+        "name": "Archive Coffee Roasters",
+        "subtitle": "아카이브 커피 · 강변 스페셜티 (강뷰)",
+        "area": "hiroshima",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 1 근처",
+          "cafe-type"
+        ],
+        "rating": "¥700",
+        "photo": "",
+        "desc": "평화공원 도보 5분, 강변 벚나무를 마주한 스페셜티 로스터리(2022년 오픈). 직접 로스팅한 싱글오리진과 핸드드립. 한적하게 강을 보며 커피 즐기기 좋은 숨은 명소. · 추천: 싱글오리진 드립, 라떼, 원두 구매 · 영업: 대략 10:00-18:00 / 부정기 휴무",
+        "mapUrl": "https://www.google.com/maps/search/Archive+Coffee+Roasters+Hiroshima"
+      },
+      {
+        "id": "cafe-3",
+        "name": "Akushu Café",
+        "subtitle": "아쿠슈 카페 · 오리즈루타워 1F",
+        "area": "hiroshima",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 1 근처",
+          "cafe-type"
+        ],
+        "rating": "¥600",
+        "photo": "",
+        "desc": "원폭돔 바로 앞 오리즈루타워 1층 카페. 커피는 Obscura 원두 사용. 관람 전후 들르기 좋고, 타워 전망대(유료)에서는 평화공원과 강이 한눈에. · 추천: Obscura 블렌드 커피, 시즌 음료 · 영업: 10:00-18:00 (타워 운영 기준)",
+        "mapUrl": "https://www.google.com/maps/search/Akushu+Cafe+Orizuru+Tower+Hiroshima"
+      },
+      {
+        "id": "cafe-4",
+        "name": "Hachidori-sha Social Book Café",
+        "subtitle": "하치도리샤 · 조용한 북카페",
+        "area": "hiroshima",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "cafe-type"
+        ],
+        "rating": "¥700",
+        "photo": "",
+        "desc": "평화공원 인근 2층 소셜 북카페. 유기농 메뉴와 책이 어우러진 조용하고 아늑한 공간. 시내 중심에서 한 박자 쉬어가기 좋은 힐링 카페. · 추천: 유기농 라떼, 차이, 가벼운 식사 · 영업: 대략 11:00-19:00 / 부정기 휴무",
+        "mapUrl": "https://www.google.com/maps/search/Hachidori-sha+Social+Book+Cafe+Hiroshima"
+      },
+      {
+        "id": "cafe-5",
+        "name": "FLEX Cafe Chatty",
+        "subtitle": "플렉스 카페 채티 · 교바시강변 (강뷰)",
+        "area": "hiroshima",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "cafe-type"
+        ],
+        "rating": "¥900",
+        "photo": "",
+        "desc": "교바시강변 테라스 카페. 강바람을 맞으며 즐기는 한적한 식사·티타임. 사계절 풍경이 바뀌는 테라스석이 일품. 번잡한 시내에서 벗어난 휴식처. · 추천: 런치 플레이트, 커피, 디저트 · 영업: 대략 11:00-21:00 / 부정기 휴무",
+        "mapUrl": "https://www.google.com/maps/search/FLEX+Cafe+Chatty+Hiroshima"
+      },
+      {
+        "id": "cafe-6",
+        "name": "il vento",
+        "subtitle": "일 벤토 · 교바시강변 (강뷰)",
+        "area": "hiroshima",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "cafe-type"
+        ],
+        "rating": "¥900",
+        "photo": "",
+        "desc": "교바시강변 RCC 문화센터 1층의 강변 캐주얼 카페. 산책 중 가볍게 들러 강을 보며 점심·티타임. 조용하고 여유로운 분위기. · 추천: 파스타 런치, 커피, 케이크 · 영업: 대략 11:00-20:00 / 부정기 휴무",
+        "mapUrl": "https://www.google.com/maps/search/il+vento+Kyobashi+Hiroshima"
+      },
+      {
+        "id": "cafe-7",
+        "name": "Obscura Coffee Roasters 혼도리",
+        "subtitle": "オブスクラ · 혼도리점",
+        "area": "hiroshima",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 2 근처",
+          "cafe-type"
+        ],
+        "rating": "¥600",
+        "photo": "",
+        "desc": "히로시마 대표 스페셜티 로스터리의 혼도리점. 싱글오리진·핸드드립·에스프레소. 이 지점 한정 「혼도리 블렌드」. 원두·드립백은 기념품으로 인기. 테이크아웃 중심. · 추천: 혼도리 블렌드, 핸드드립, 원두 선물 · 영업: 09:00-19:00 (부정기 휴무)",
+        "mapUrl": "https://www.google.com/maps/search/Obscura+Coffee+Roasters+Hondori+Hiroshima"
+      },
+      {
+        "id": "cafe-8",
+        "name": "Obscura Coffee 후쿠로마치 본점",
+        "subtitle": "オブスクラ · 본점",
+        "area": "hiroshima",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "cafe-type"
+        ],
+        "rating": "¥600",
+        "photo": "",
+        "desc": "후쿠로마치 골목의 오브스큐라 본점. 직접 로스팅한 원두로 내리는 정성스러운 한 잔. 차분한 좌석에서 즐기는 핸드드립. 혼도리에서 도보 5분. · 추천: 싱글오리진 드립, 카페라떼 · 영업: 10:00-19:00 (부정기 휴무)",
+        "mapUrl": "https://www.google.com/maps/search/Obscura+Coffee+Roasters+Fukuromachi+Hiroshima"
+      },
+      {
+        "id": "cafe-9",
+        "name": "Hiroshima Andersen",
+        "subtitle": "ヒロシマアンデルセン · 혼도리",
+        "area": "hiroshima",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "디저트"
+        ],
+        "rating": "¥800",
+        "photo": "",
+        "desc": "혼도리의 랜드마크 베이커리 카페. 옛 은행 건물을 개조한 공간에서 빵·디저트·커피. 1층 베이커리에서 기념품용 구움과자도 구입 가능. · 추천: 데니시·페이스트리, 모닝 세트 · 영업: 10:00-20:00",
+        "mapUrl": "https://www.google.com/maps/search/Hiroshima+Andersen"
+      },
+      {
+        "id": "cafe-10",
+        "name": "Progress Life Style Coffee",
+        "subtitle": "프로그레스 · 스페셜티",
+        "area": "hiroshima",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "cafe-type"
+        ],
+        "rating": "¥700",
+        "photo": "",
+        "desc": "혼도리 인근 스페셜티 핸드드립 카페. 오키나와 흑당 라떼, 말차 치즈케이크 등 시그니처 디저트. 차분한 인테리어로 휴식하기 좋다. · 추천: 흑당 라떼, 말차 치즈케이크, 푸어오버 · 영업: 11:00-19:00 / 부정기 휴무",
+        "mapUrl": "https://www.google.com/maps/search/Progress+Life+Style+Coffee+Hiroshima"
+      },
+      {
+        "id": "cafe-11",
+        "name": "Sarasvati",
+        "subtitle": "サラスヴァティ · 미야지마",
+        "area": "miyajima",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "cafe-type"
+        ],
+        "rating": "¥800",
+        "photo": "",
+        "desc": "미야지마 오모테산도의 자가배전 스페셜티 카페. 직접 로스팅한 커피와 수제 케이크. 섬 관광 중 한적하게 쉬어가기 좋은 분위기. · 추천: 자가배전 드립커피, 치즈케이크 · 영업: 08:30-19:00",
+        "mapUrl": "https://www.google.com/maps/search/Sarasvati+Miyajima"
+      },
+      {
+        "id": "cafe-12",
+        "name": "모미지도 (Momijido)",
+        "subtitle": "紅葉堂 · 아게모미지 원조",
+        "area": "miyajima",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 2 근처",
+          "디저트"
+        ],
+        "rating": "¥200",
+        "photo": "",
+        "desc": "미야지마 명물 「아게모미지」(튀긴 모미지만주) 원조집. 갓 튀겨 바삭하고 따끈한 간식. 클래식 모미지만주는 선물용으로도 최적. · 추천: 아게모미지(팥·커스터드·치즈) · 영업: 09:30-17:30",
+        "mapUrl": "https://www.google.com/maps/search/Momijido+Miyajima"
+      },
+      {
+        "id": "cafe-13",
+        "name": "야마다야 (Yamadaya)",
+        "subtitle": "やまだ屋 · 모미지만주",
+        "area": "miyajima",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "디저트"
+        ],
+        "rating": "¥150",
+        "photo": "",
+        "desc": "미야지마 대표 모미지만주 노포. 클래식 팥부터 신상 「토오리만(생모미지)」까지 종류가 다양해 기념품으로 인기. 시식 가능. · 추천: 토오리만(생모미지), 클래식 모미지만주 세트 · 영업: 08:30-18:00",
+        "mapUrl": "https://www.google.com/maps/search/Yamadaya+Miyajima+momiji"
+      }
+    ],
+    "sights": [
+      {
+        "id": "spot-1",
+        "name": "히로시마 평화기념공원",
+        "subtitle": "平和記念公園",
+        "area": "hiroshima",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 1",
+          "spot-history"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "원폭 희생자를 기리는 추모 공원. 위령비·평화의 종·원폭의 아이상 등 기념물이 모여 있고 강변 산책로가 이어진다. 시내 관광의 출발점. · 영업: 상시 개방 · 입장: 무료",
+        "mapUrl": "https://www.google.com/maps/search/Hiroshima+Peace+Memorial+Park"
+      },
+      {
+        "id": "spot-2",
+        "name": "원폭 돔 (A-Bomb Dome)",
+        "subtitle": "原爆ドーム · 유네스코 세계유산",
+        "area": "hiroshima",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 1",
+          "spot-history"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "1945년 원폭 투하 당시의 모습 그대로 보존된 상징적 건축물. 유네스코 세계유산. 외부에서 상시 관람 가능하며 야간 조명도 인상적. · 영업: 외부 상시 관람 · 입장: 무료(외부)",
+        "mapUrl": "https://www.google.com/maps/search/Atomic+Bomb+Dome+Hiroshima"
+      },
+      {
+        "id": "spot-3",
+        "name": "평화기념자료관",
+        "subtitle": "平和記念資料館",
+        "area": "hiroshima",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 1",
+          "spot-history"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "원폭 피해의 실상과 평화의 메시지를 전하는 자료관. 본관·동관 전시. 깊이 있는 관람을 위해 1~1.5시간 권장. 입장 ¥200. · 영업: 08:30-18:00 (계절 변동) · 입장: ¥200",
+        "mapUrl": "https://www.google.com/maps/search/Hiroshima+Peace+Memorial+Museum"
+      },
+      {
+        "id": "spot-4",
+        "name": "혼도리 상점가",
+        "subtitle": "本通り商店街 · 쇼핑 아케이드",
+        "area": "hiroshima",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 1",
+          "spot-market"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "약 577m·200여 점포의 지붕 덮인 아케이드 상점가. 패션·잡화·드러그스토어·기념품·카페가 밀집. 하루 평균 10만 명이 찾는 시내 쇼핑 중심. · 영업: 점포별 상이 (대략 10:00-20:00) · 입장: 무료",
+        "mapUrl": "https://www.google.com/maps/search/Hondori+Shopping+Arcade+Hiroshima"
+      },
+      {
+        "id": "spot-5",
+        "name": "핫초보리 (백화점가)",
+        "subtitle": "八丁堀 · 후쿠야·텐만야",
+        "area": "hiroshima",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 2",
+          "spot-market"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "후쿠야·텐만야 백화점과 대형 상업시설이 모인 쇼핑 거점. 패션·코스메·식품관(데파치카)까지. 혼도리 동쪽 끝과 연결되어 쇼핑 동선이 자연스럽다. · 영업: 대략 10:00-20:00 · 입장: 무료",
+        "mapUrl": "https://www.google.com/maps/search/Hatchobori+Hiroshima+department+store"
+      },
+      {
+        "id": "spot-6",
+        "name": "히로시마 파르코",
+        "subtitle": "PARCO 広島",
+        "area": "hiroshima",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 2 근처",
+          "spot-market"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "혼도리·핫초보리 사이의 패션·잡화·코스메 쇼핑몰(본관·신관). 트렌디한 브랜드와 캐릭터숍·잡화가 강점. 비 오거나 더운 날 실내 쇼핑에 최적. · 영업: 10:00-20:30 · 입장: 무료",
+        "mapUrl": "https://maps.app.goo.gl/TRp6UNXmPmFtkF9JA"
+      },
+      {
+        "id": "spot-7",
+        "name": "돈키호테 히로시마핫초보리점",
+        "subtitle": "ドン・キホーテ · 종합 디스카운트",
+        "area": "hiroshima",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 1",
+          "spot-market"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "핫초보리의 대형 종합 디스카운트 스토어. 과자·코스메·잡화·전자제품·기념품을 한 번에. 늦게까지 영업해 저녁 쇼핑·면세에 최적. · 영업: 대략 09:00-26:00(심야) · 입장: 무료",
+        "mapUrl": "https://maps.app.goo.gl/nGisJCLbPfu7tb1h8"
+      },
+      {
+        "id": "spot-8",
+        "name": "슈케이엔 정원",
+        "subtitle": "縮景園 · 일본 정원",
+        "area": "hiroshima",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 3",
+          "자연"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "1620년 조성된 다이묘 정원. 연못을 중심으로 축소한 산수 풍경을 거니는 회유식 정원. 히로시마성과 인접. 입장 ¥260. · 영업: 09:00-18:00 (계절 변동) · 입장: ¥260",
+        "mapUrl": "https://www.google.com/maps/search/Shukkeien+Garden+Hiroshima"
+      },
+      {
+        "id": "spot-9",
+        "name": "히로시마성",
+        "subtitle": "広島城 · 잉어성",
+        "area": "hiroshima",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "spot-history"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "1589년 축성, 「잉어성(리조)」으로 불리는 평성. 재건 천수각은 역사 박물관 겸 전망대. 해자와 돌담, 호국신사가 어우러진 도심 속 성곽. · 영업: 09:00-18:00 (계절 변동) · 입장: ¥370(천수각)",
+        "mapUrl": "https://www.google.com/maps/search/Hiroshima+Castle"
+      },
+      {
+        "id": "spot-10",
+        "name": "이쓰쿠시마 신사",
+        "subtitle": "厳島神社 · 유네스코 세계유산",
+        "area": "miyajima",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 2",
+          "spot-history"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "바다 위에 떠 있는 듯한 회랑이 상징인 세계유산 신사. 만조 때는 신전이 물에 잠긴 듯, 간조 때는 갯벌이 드러나 풍경이 완전히 달라진다. 입장 ¥300. · 영업: 06:30-18:00 (계절 변동) · 입장: ¥300",
+        "mapUrl": "https://www.google.com/maps/search/Itsukushima+Shrine+Miyajima"
+      },
+      {
+        "id": "spot-11",
+        "name": "미야지마 대도리이",
+        "subtitle": "大鳥居 · 바다 위 주홍 도리이",
+        "area": "miyajima",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 2",
+          "전망·뷰"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "바다 위에 선 거대한 주홍빛 도리이. 미야지마의 상징이자 일본 3경 중 하나. 간조 때는 도리이 바로 아래까지 걸어갈 수 있다. 조수 시간 확인 필수. · 영업: 상시 (조수 시간 확인) · 입장: 무료",
+        "mapUrl": "https://www.google.com/maps/search/Itsukushima+Great+Torii+Miyajima"
+      },
+      {
+        "id": "spot-12",
+        "name": "미야지마 오모테산도 상점가",
+        "subtitle": "表参道商店街",
+        "area": "miyajima",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 2",
+          "spot-market"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "선착장에서 신사로 이어지는 참배길 상점가. 모미지만주·굴 간식·샤모지(주걱) 등 미야지마 먹거리와 기념품이 가득. 섬 상점은 대부분 16~17시 마감. · 영업: 대략 09:00-17:00 · 입장: 무료",
+        "mapUrl": "https://www.google.com/maps/search/Miyajima+Omotesando+Shopping+Street"
+      },
+      {
+        "id": "spot-13",
+        "name": "다이쇼인 (大聖院)",
+        "subtitle": "미야지마 최고(最古) 사찰",
+        "area": "miyajima",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 DAY 2 근처",
+          "spot-history"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "미야지마에서 가장 오래된 진언종 사찰. 마니차가 늘어선 계단, 동굴 법당, 오백나한상 등 볼거리가 풍부. 신사에서 도보로 이어지는 조용한 산책 코스. · 영업: 08:00-17:00 · 입장: 무료",
+        "mapUrl": "https://www.google.com/maps/search/Daishoin+Temple+Miyajima"
+      }
+    ]
+  },
+  "stays": [
+    {
+      "id": "stay-1",
+      "name": "🏨 WeBase Hiroshima",
+      "status": "호텔",
+      "note": "에비스초·핫초보리 인근 (혼도리 도보권)",
+      "specs": {
+        "체크인": "2026-07-24",
+        "체크아웃": "2026-07-26",
+        "숙박": "2박",
+        "요금": "—",
+        "예약처": "Google Maps 예약"
+      },
+      "url": "https://maps.app.goo.gl/ByPjzs6HsLkEm5my5"
+    }
+  ],
+  "tips": [
+    {
+      "title": "🕐 시차",
+      "table": [],
+      "items": [
+        "한국과 동일 (시차 없음)"
+      ]
+    },
+    {
+      "title": "💱 환율",
+      "table": [],
+      "items": [
+        "100 JPY ≈ 930 KRW (2026.06 기준, 자동 갱신)"
+      ]
+    },
+    {
+      "title": "🌤️ 날씨",
+      "table": [],
+      "items": [
+        "7월 말 27~33°C, 장마 끝물·고온다습. 양산·물·선크림 필수"
+      ]
+    },
+    {
+      "title": "🔌 전압",
+      "table": [],
+      "items": [
+        "100V/50·60Hz, A타입 플러그 (한국 기기 변환 어댑터 필요)"
+      ]
+    },
+    {
+      "title": "🚋 교통",
+      "table": [],
+      "items": [
+        "시내 노면전차(히로덴)·버스, 미야지마는 JR+페리. IC카드 ICOCA 편리"
+      ]
+    },
+    {
+      "title": "💳 결제",
+      "table": [],
+      "items": [
+        "카드·IC카드 사용 확대, 소규모 상점·섬 일부는 현금 필요"
+      ]
+    },
+    {
+      "title": "📱 통신",
+      "table": [],
+      "items": [
+        "일본 eSIM 또는 로밍 추천"
+      ]
+    },
+    {
+      "title": "🚨 긴급",
+      "table": [],
+      "items": [
+        "경찰 110 / 화재·구급 119 / 주히로시마 대한민국 총영사관"
+      ]
+    },
+    {
+      "title": "🦪 미식 팁",
+      "table": [],
+      "items": [
+        "오코노미야키·히로시마 굴·츠케멘·아나고메시·모미지만주 필수"
+      ]
+    },
+    {
+      "title": "⛴️ 미야지마 팁",
+      "table": [],
+      "items": [
+        "섬 상점은 16~17시 마감. 굴·장어는 낮 시간대 방문 / 조수 시간 확인"
+      ]
+    }
+  ]
+}

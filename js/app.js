@@ -6,7 +6,7 @@ import {
   nightsOf,
   tripStatus,
 } from './stats.js';
-import { renderWishlist } from './wishlist.js';
+import { estimateWishCost, renderWishlist } from './wishlist.js';
 import { createMapController } from './map.js';
 
 const FB_BASE = 'https://travel-dashboard-sync-default-rtdb.asia-southeast1.firebasedatabase.app/';
@@ -52,6 +52,7 @@ today.setHours(0, 0, 0, 0);
 
 let TRIPS = [];
 let WISHLIST = [];
+let activeView = 'home'; // 'home' | 'trips' | 'wishlist'
 let fYear = '전체';
 let fRegion = '전체';
 let yMetric = 'total';
@@ -60,11 +61,35 @@ let statsTab = 'money'; // 'money' | 'time' | 'place' | 'taste'
 let wishFilter = '전체';
 const live = {};
 
+function switchView(view, scrollTargetId = null) {
+  if (!['home', 'trips', 'wishlist'].includes(view)) view = 'home';
+  activeView = view;
+  document.querySelectorAll('.view').forEach((v) => v.classList.toggle('active', v.id === 'view-' + view));
+  document.querySelectorAll('[data-view]').forEach((b) => b.classList.toggle('on', b.dataset.view === view));
+  if (location.hash !== '#' + view) {
+    history.replaceState(null, '', '#' + view);
+  }
+  if (scrollTargetId) {
+    setTimeout(() => {
+      const el = document.getElementById(scrollTargetId);
+      if (el) {
+        el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        el.classList.add('flash');
+        setTimeout(() => el.classList.remove('flash'), 1600);
+      }
+    }, 60);
+  } else {
+    window.scrollTo({ top: 0, behavior: 'instant' });
+  }
+}
+
 const mapCtrl = createMapController({
   boxEl: document.getElementById('mapBox'),
   tipEl: document.getElementById('mapTip'),
   legendEl: document.getElementById('mapLegend'),
   summaryEl: document.getElementById('mapSummary'),
+  onSelectTrip: (tripId) => switchView('trips', 'trip-' + tripId),
+  onSelectWish: (wishId) => switchView('wishlist', 'wish-' + wishId),
 });
 
 function chips(el, items, cur, onpick) {
@@ -598,7 +623,47 @@ function renderTasteTab(panel, st) {
   panel.innerHTML = ratingBlock + styleBlock;
 }
 
+function renderWishlistPreview(globalRegionMedianMap) {
+  const box = document.getElementById('wishlistPreviewBox');
+  if (!box) return;
+  const order = { 높음: 0, 보통: 1, 낮음: 2 };
+  const top = [...WISHLIST]
+    .filter((w) => w.status !== '다녀옴')
+    .sort((a, b) => (order[a.priority] ?? 9) - (order[b.priority] ?? 9))
+    .slice(0, 3);
+  if (!top.length) {
+    box.innerHTML = '<div class="wish-empty">등록된 위시리스트가 없습니다.</div>';
+    return;
+  }
+  box.innerHTML = `<div class="wish-grid">${top
+    .map((w) => {
+      const est = estimateWishCost(w, globalRegionMedianMap);
+      return `<div class="wish-card" style="cursor:pointer" data-preview-wish="${w.id}">
+        <div class="wish-top">
+          <span class="wish-meta"><span class="rdot" style="background:${RCOLOR[w.region] || 'var(--mute)'}"></span>${w.type} · ${w.country}</span>
+          <span class="badge ${w.status === '예정' ? 'up' : 'wish'}">${w.status}</span>
+        </div>
+        <div class="wish-city"><h3>${w.city}</h3><span class="wish-prio prio-${w.priority === '높음' ? 'hi' : w.priority === '낮음' ? 'lo' : 'mid'}">${w.priority}</span></div>
+        <p class="wish-reason">${w.reason || ''}</p>
+        <div class="wish-specs">
+          <div><b>${w.bestSeason || '—'}</b>적정 계절</div>
+          <div><b>${w.expectedDays ? w.expectedDays + '일' : '—'}</b>예상 기간</div>
+          <div><b>${est.label}</b>예상 경비</div>
+        </div>
+      </div>`;
+    })
+    .join('')}</div>`;
+  box.querySelectorAll('[data-preview-wish]').forEach((c) => {
+    c.onclick = () => switchView('wishlist', 'wish-' + c.dataset.previewWish);
+  });
+}
+
 function render() {
+  const navTrips = document.getElementById('navCntTrips');
+  const navWish = document.getElementById('navCntWish');
+  if (navTrips) navTrips.textContent = TRIPS.length;
+  if (navWish) navWish.textContent = WISHLIST.length;
+
   const years = [...new Set(TRIPS.map((t) => t.start.slice(0, 4)))].sort();
   const byY = (t) => fYear === '전체' || t.start.slice(0, 4) === fYear;
   const byR = (t) => fRegion === '전체' || t.region === fRegion;
@@ -623,15 +688,16 @@ function render() {
   );
 
   const sel = selectedTrips();
-  const st = computeStats(TRIPS, sel, WISHLIST, today);
+  const allStats = computeStats(TRIPS, TRIPS, WISHLIST, today);
 
-  renderSummary(st);
+  renderSummary(allStats);
   renderTripList(sel);
-  renderStats(st);
+  renderStats(allStats);
+  renderWishlistPreview(allStats.money.globalRegionMedianMap);
   renderWishlist({
     container: document.getElementById('wishlistBox'),
     wishlist: WISHLIST,
-    globalRegionMedianMap: st.money.globalRegionMedianMap,
+    globalRegionMedianMap: allStats.money.globalRegionMedianMap,
     rcolor: RCOLOR,
     filterType: wishFilter,
     onFilterType: (v) => {
@@ -649,9 +715,9 @@ function render() {
 
   mapCtrl.update({
     allTrips: TRIPS,
-    selTrips: sel,
+    selTrips: TRIPS,
     wishlist: WISHLIST,
-    summary: st.summary,
+    summary: allStats.summary,
     today,
   });
 
@@ -725,6 +791,29 @@ async function boot() {
     console.error(err);
     return;
   }
+  document.querySelectorAll('[data-view]').forEach((btn) => {
+    btn.onclick = () => switchView(btn.dataset.view);
+  });
+  document.querySelectorAll('[data-view-link]').forEach((a) => {
+    a.onclick = (e) => {
+      e.preventDefault();
+      switchView(a.dataset.viewLink);
+    };
+  });
+  const goWish = document.getElementById('goWishlistBtn');
+  if (goWish) goWish.onclick = () => switchView('wishlist');
+
+  const initHash = location.hash.replace('#', '');
+  if (['home', 'trips', 'wishlist'].includes(initHash)) {
+    switchView(initHash);
+  }
+  window.addEventListener('hashchange', () => {
+    const h = location.hash.replace('#', '');
+    if (['home', 'trips', 'wishlist'].includes(h) && h !== activeView) {
+      switchView(h);
+    }
+  });
+
   mapCtrl.init();
   render();
   syncFirebase();

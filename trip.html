@@ -20,7 +20,7 @@
 
 <header class="top-bar">
   <div class="wrap top-inner">
-    <a class="back-link" href="./index.html">← 나의 여행기록</a>
+    <a class="back-link" href="./index.html#trips">← 개별 여행 목록</a>
     <div class="top-actions">
       <span class="sync-pill" id="syncPill"><i id="syncDot"></i><span id="syncLabel">연결 중</span></span>
       <button type="button" class="icon-btn" id="themeBtn" title="다크/라이트 전환">◐</button>
@@ -42,6 +42,7 @@
     <button type="button" class="nav-tab active" data-tab="schedule">일정</button>
     <button type="button" class="nav-tab" data-tab="food">맛집 <span class="tab-cnt" id="cnt-food"></span></button>
     <button type="button" class="nav-tab" data-tab="cafe">카페 <span class="tab-cnt" id="cnt-cafe"></span></button>
+    <button type="button" class="nav-tab" data-tab="spot" id="tabBtnSpot" hidden>관광 <span class="tab-cnt" id="cnt-spot"></span></button>
     <button type="button" class="nav-tab" data-tab="hotel">숙소 <span class="tab-cnt" id="cnt-hotel"></span></button>
     <button type="button" class="nav-tab" data-tab="spend">경비</button>
     <button type="button" class="nav-tab" data-tab="info">정보</button>
@@ -52,6 +53,7 @@
   <section class="panel active" id="panel-schedule"></section>
   <section class="panel" id="panel-food"></section>
   <section class="panel" id="panel-cafe"></section>
+  <section class="panel" id="panel-spot"></section>
   <section class="panel" id="panel-hotel"></section>
   <section class="panel" id="panel-spend"></section>
   <section class="panel" id="panel-info"></section>
@@ -154,6 +156,6 @@
 
 <div class="toast" id="toast"></div>
 
-<script type="module" src="./js/detail/main.js?v=2"></script>
+<script type="module" src="./js/detail/main.js?v=3"></script>
 </body>
 </html>
