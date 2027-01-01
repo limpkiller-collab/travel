@@ -220,7 +220,7 @@ function renderSchedule() {
 function openPlaceSheet(item) {
   const body = document.getElementById('sheetBody');
   body.innerHTML = `
-    ${item.photo ? `<img class="sheet-img" src="${item.photo}" alt="${item.name}">` : ''}
+    ${item.photo ? `<img class="sheet-img" src="${item.photo}" alt="${item.name}" referrerpolicy="no-referrer" onerror="this.style.display='none'">` : ''}
     <h2 style="font-size:20px;font-weight:800">${item.name}${item.starred ? ' ⭐' : ''}</h2>
     ${item.subtitle ? `<p style="margin-top:4px;font-size:13px;color:var(--text-sub)">${item.subtitle}</p>` : ''}
     <div style="margin-top:10px;display:flex;gap:6px;flex-wrap:wrap">
@@ -291,7 +291,11 @@ function renderPlacePanel(kind) {
               .map(
                 (it) => `<div class="tile-card" data-place-id="${it.id}">
                   <div class="tile-img">
-                    ${it.photo ? `<img src="${it.photo}" alt="${it.name}" loading="lazy">` : `<div class="tile-noimg">${isFood ? '🍜' : '☕'}</div>`}
+                    ${
+                      it.photo
+                        ? `<img src="${it.photo}" alt="${it.name}" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML='<div class=\\'tile-noimg\\'>${isFood ? '🍜' : '☕'}</div>'">`
+                        : `<div class="tile-noimg">${isFood ? '🍜' : '☕'}</div>`
+                    }
                     ${it.starred ? '<span class="tile-star">⭐ 별표</span>' : ''}
                   </div>
                   <div class="tile-body">
