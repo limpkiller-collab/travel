@@ -1,0 +1,559 @@
+import { createFirebaseSync } from './firebase-sync.js';
+import { createDayMapManager } from './leaflet-map.js';
+import { expKrw, fetchExchangeRate, fmtW, renderSpendPanel } from './expense.js';
+
+const params = new URLSearchParams(location.search);
+const tripId = params.get('id') || 'vietnam2026';
+
+let tripData = null;
+let fbSync = null;
+let rateInfo = { rate: 1, src: '기본값', date: '' };
+const mapMgr = createDayMapManager();
+
+// Mutable runtime state (synced with Firebase)
+let state = {
+  localExpense: [],
+  food: [],
+  cafe: [],
+  schedule: [],
+  hotel: [],
+  done: [],
+  hidden: [],
+};
+
+let activeTab = 'schedule';
+let activeDay = 1;
+let foodArea = 'all';
+let foodMenu = 'all';
+let cafeArea = 'all';
+let spFilterDay = 'all';
+let spFilterCat = 'all';
+
+function showToast(msg) {
+  const el = document.getElementById('toast');
+  if (!el) return;
+  el.textContent = msg;
+  el.classList.add('show');
+  setTimeout(() => el.classList.remove('show'), 2200);
+}
+
+function setSyncStatus(kind, text) {
+  const dot = document.getElementById('syncDot');
+  const lab = document.getElementById('syncLabel');
+  if (!dot || !lab) return;
+  const col = { ok: 'var(--pos)', syncing: 'var(--warn)', error: 'var(--neg)', offline: 'var(--text-sub)' };
+  dot.style.background = col[kind] || col.ok;
+  lab.textContent = text;
+}
+
+function renderHero() {
+  const m = tripData.meta;
+  document.title = `${m.title} | Travel Archive`;
+  if (m.accentColor) {
+    document.documentElement.style.setProperty('--accent', m.accentColor);
+  }
+  document.getElementById('heroKicker').textContent = m.en || 'Travel Dashboard';
+  document.getElementById('heroTitle').textContent = `${m.emoji ? m.emoji + ' ' : ''}${m.title}`;
+  document.getElementById('heroSub').textContent = `${m.start.replaceAll('-', '.')} – ${m.end.replaceAll('-', '.')} · ${m.subtitle || ''}`;
+
+  // Summary 3 chips (Design v2)
+  const totalDays = (tripData.days || []).length;
+  const totalItems = (tripData.days || []).reduce((s, d) => s + (d.items || []).length, 0) + state.schedule.length;
+  const doneCount = state.done.length;
+  const rate = rateInfo.rate || m.currency?.fallbackRate || 1;
+  const onsiteSpent = state.localExpense
+    .filter((e) => e.day !== 'pre')
+    .reduce((s, e) => s + expKrw(e, rate), 0);
+  const onsiteBudget = (tripData.days || []).reduce((s, d) => s + (d.budgetLocal || 0) * rate, 0);
+
+  document.getElementById('summaryChips').innerHTML = `
+    <div class="s-chip">
+      <span>여행 일정</span>
+      <b>${totalDays}일 · ${totalItems}개 항목</b>
+      <small>완료 ${doneCount}건</small>
+    </div>
+    <div class="s-chip">
+      <span>장소 큐레이션</span>
+      <b>맛집 ${(tripData.places?.restaurants?.length || 0) + state.food.length} · 카페 ${(tripData.places?.cafes?.length || 0) + state.cafe.length}</b>
+      <small>숙소 ${(tripData.stays?.length || 0) + state.hotel.length}곳</small>
+    </div>
+    <div class="s-chip">
+      <span>현장 누적 경비 (사전결제 제외)</span>
+      <b>${fmtW(onsiteSpent)}</b>
+      <small>현장 예산 ${fmtW(onsiteBudget)}</small>
+    </div>
+  `;
+
+  document.getElementById('cnt-food').textContent = (tripData.places?.restaurants?.length || 0) + state.food.length;
+  document.getElementById('cnt-cafe').textContent = (tripData.places?.cafes?.length || 0) + state.cafe.length;
+  document.getElementById('cnt-hotel').textContent = (tripData.stays?.length || 0) + state.hotel.length;
+}
+
+function renderSchedule() {
+  const panel = document.getElementById('panel-schedule');
+  const days = tripData.days || [];
+  if (!days.length) {
+    panel.innerHTML = '<div class="empty-msg">등록된 일정이 없습니다.</div>';
+    return;
+  }
+  const curDay = days.find((d) => d.day === activeDay) || days[0];
+  activeDay = curDay.day;
+
+  const customForDay = state.schedule
+    .filter((s) => Number(s.day) === curDay.day)
+    .map((s) => ({
+      id: s._id || 'custom-' + s.title,
+      time: s.time || '',
+      title: s.title || '',
+      desc: s.desc || '',
+      tags: ['직접 추가'],
+      links: [],
+      isCustom: true,
+    }));
+
+  const allItems = [...(curDay.items || []), ...customForDay].filter(
+    (it) => !state.hidden.includes(it.id)
+  );
+
+  panel.innerHTML = `
+    <div class="toolbar">
+      <div class="chip-row">
+        ${days
+          .map(
+            (d) =>
+              `<button type="button" class="fchip${d.day === curDay.day ? ' active' : ''}" data-day="${d.day}">DAY ${d.day} (${d.dateLabel || d.date.slice(5)})</button>`
+          )
+          .join('')}
+      </div>
+      <div class="chip-row">
+        <button type="button" class="btn-ghost" id="btnAddSchedule">📅 일정 추가</button>
+        <button type="button" class="btn-primary" id="btnAddExpFromDay">💸 사용경비</button>
+      </div>
+    </div>
+
+    <div class="day-head">
+      <h2>DAY ${curDay.day} · ${curDay.title}</h2>
+      <p>${curDay.subtitle || ''}</p>
+      ${curDay.weather ? `<div class="weather-bar">${curDay.weather}</div>` : ''}
+    </div>
+
+    <div id="dayMapBox" class="day-map"></div>
+    ${curDay.mapCaption ? `<p class="map-cap">${curDay.mapCaption}</p>` : ''}
+
+    <div class="check-list">
+      ${allItems
+        .map((it) => {
+          const isDone = state.done.includes(it.id);
+          return `<div class="check-item${isDone ? ' is-done' : ''}" data-item-id="${it.id}">
+            <div class="ci-row">
+              <input type="checkbox" class="ci-box" data-done-id="${it.id}" ${isDone ? 'checked' : ''}>
+              <div class="ci-main" data-toggle-detail="${it.id}">
+                <div class="ci-top">
+                  ${it.time ? `<span class="ci-time">${it.time}</span>` : ''}
+                  <span class="ci-title">${it.title}</span>
+                  <span class="ci-tags">${(it.tags || []).map((tg) => `<span class="ci-tag">${tg}</span>`).join('')}</span>
+                </div>
+                <div class="ci-detail">
+                  ${it.desc ? `<div>${it.desc}</div>` : '<div>추가 메모 없음</div>'}
+                  ${
+                    it.links && it.links.length
+                      ? `<div class="ci-links">${it.links
+                          .map((l) => `<a href="${l.url}" target="_blank" rel="noopener">${l.label || '지도 열기'} ↗</a>`)
+                          .join('')}</div>`
+                      : ''
+                  }
+                </div>
+              </div>
+              ${it.isCustom ? `<button type="button" class="ci-del" data-del-sched="${it.id}">삭제</button>` : ''}
+            </div>
+          </div>`;
+        })
+        .join('')}
+    </div>
+  `;
+
+  mapMgr.renderDayMap('dayMapBox', curDay.route || []);
+
+  panel.querySelectorAll('[data-day]').forEach((b) => {
+    b.onclick = () => {
+      activeDay = Number(b.dataset.day);
+      renderSchedule();
+    };
+  });
+  panel.querySelectorAll('[data-done-id]').forEach((cb) => {
+    cb.onchange = () => {
+      const id = cb.dataset.doneId;
+      if (cb.checked) {
+        if (!state.done.includes(id)) state.done.push(id);
+      } else {
+        state.done = state.done.filter((x) => x !== id);
+      }
+      renderHero();
+      renderSchedule();
+      pushChanges();
+    };
+  });
+  panel.querySelectorAll('[data-toggle-detail]').forEach((el) => {
+    el.onclick = () => {
+      el.closest('.check-item').classList.toggle('open');
+    };
+  });
+  panel.querySelectorAll('[data-del-sched]').forEach((btn) => {
+    btn.onclick = () => {
+      if (!confirm('삭제 시 되돌릴 수 없습니다. 삭제할까요?')) return;
+      state.schedule = state.schedule.filter((s) => s._id !== btn.dataset.delSched);
+      renderHero();
+      renderSchedule();
+      pushChanges();
+    };
+  });
+  panel.querySelector('#btnAddSchedule').onclick = () => {
+    document.getElementById('sf-day').value = String(activeDay);
+    openModal('scheduleModal');
+  };
+  panel.querySelector('#btnAddExpFromDay').onclick = () => {
+    document.getElementById('ef-day').value = String(activeDay);
+    openModal('expenseModal');
+  };
+}
+
+function openPlaceSheet(item) {
+  const body = document.getElementById('sheetBody');
+  body.innerHTML = `
+    ${item.photo ? `<img class="sheet-img" src="${item.photo}" alt="${item.name}">` : ''}
+    <h2 style="font-size:20px;font-weight:800">${item.name}${item.starred ? ' ⭐' : ''}</h2>
+    ${item.subtitle ? `<p style="margin-top:4px;font-size:13px;color:var(--text-sub)">${item.subtitle}</p>` : ''}
+    <div style="margin-top:10px;display:flex;gap:6px;flex-wrap:wrap">
+      ${(item.badges || []).map((b) => `<span class="ci-tag">${b}</span>`).join('')}
+      ${item.rating ? `<span class="ci-tag">${item.rating}</span>` : ''}
+    </div>
+    ${item.desc ? `<p style="margin-top:14px;font-size:13.5px;line-height:1.7;color:var(--text-sub)">${item.desc}</p>` : ''}
+    ${
+      item.mapUrl
+        ? `<div style="margin-top:18px"><a class="btn-primary" style="display:inline-block;text-decoration:none" href="${item.mapUrl}" target="_blank" rel="noopener">구글 지도에서 보기 ↗</a></div>`
+        : ''
+    }
+  `;
+  openModal('sheetModal');
+}
+
+function renderPlacePanel(kind) {
+  const isFood = kind === 'food';
+  const panel = document.getElementById(isFood ? 'panel-food' : 'panel-cafe');
+  const areas = tripData.places?.areas || [];
+  const staticList = isFood ? tripData.places?.restaurants || [] : tripData.places?.cafes || [];
+  const customList = (isFood ? state.food : state.cafe).map((c, i) => ({
+    id: c._id || `custom-${kind}-${i}`,
+    name: c.name || c.title || '추가 장소',
+    subtitle: c.sub || c.menu || '',
+    area: c.region || c.area || 'all',
+    menu: c.menu || '',
+    starred: Boolean(c.starred),
+    badges: ['직접 추가'],
+    rating: c.rating || '',
+    photo: c.photo || '',
+    desc: c.desc || c.note || '',
+    mapUrl: c.link || c.mapUrl || '',
+  }));
+  const baseList = [...staticList, ...customList];
+  const curArea = isFood ? foodArea : cafeArea;
+
+  const menus = isFood ? [...new Set(baseList.map((x) => x.menu).filter(Boolean))] : [];
+  const filtered = baseList.filter(
+    (x) =>
+      (curArea === 'all' || x.area === curArea) &&
+      (!isFood || foodMenu === 'all' || x.menu === foodMenu)
+  );
+
+  panel.innerHTML = `
+    <div class="chip-row">
+      <button type="button" class="fchip${curArea === 'all' ? ' active' : ''}" data-area="all">전체 (${baseList.length})</button>
+      ${areas
+        .map((a) => {
+          const cnt = baseList.filter((x) => x.area === a.id).length;
+          return `<button type="button" class="fchip${curArea === a.id ? ' active' : ''}" data-area="${a.id}">${a.label} (${cnt})</button>`;
+        })
+        .join('')}
+    </div>
+    ${
+      menus.length
+        ? `<div class="chip-row" style="margin-top:8px">
+            <button type="button" class="fchip${foodMenu === 'all' ? ' active' : ''}" data-menu="all">메뉴 전체</button>
+            ${menus.map((m) => `<button type="button" class="fchip${foodMenu === m ? ' active' : ''}" data-menu="${m}">${m}</button>`).join('')}
+          </div>`
+        : ''
+    }
+
+    <div class="tile-grid">
+      ${
+        filtered.length
+          ? filtered
+              .map(
+                (it) => `<div class="tile-card" data-place-id="${it.id}">
+                  <div class="tile-img">
+                    ${it.photo ? `<img src="${it.photo}" alt="${it.name}" loading="lazy">` : `<div class="tile-noimg">${isFood ? '🍜' : '☕'}</div>`}
+                    ${it.starred ? '<span class="tile-star">⭐ 별표</span>' : ''}
+                  </div>
+                  <div class="tile-body">
+                    <div class="tile-name">${it.name}</div>
+                    ${it.subtitle ? `<div class="tile-sub">${it.subtitle}</div>` : ''}
+                    <div class="tile-badges">
+                      ${(it.badges || []).slice(0, 3).map((b) => `<span>${b}</span>`).join('')}
+                      ${it.rating ? `<span>${it.rating}</span>` : ''}
+                    </div>
+                  </div>
+                </div>`
+              )
+              .join('')
+          : '<div class="empty-msg">해당 조건의 장소가 없습니다.</div>'
+      }
+    </div>
+  `;
+
+  panel.querySelectorAll('[data-area]').forEach((b) => {
+    b.onclick = () => {
+      if (isFood) foodArea = b.dataset.area;
+      else cafeArea = b.dataset.area;
+      renderPlacePanel(kind);
+    };
+  });
+  panel.querySelectorAll('[data-menu]').forEach((b) => {
+    b.onclick = () => {
+      foodMenu = b.dataset.menu;
+      renderPlacePanel(kind);
+    };
+  });
+  panel.querySelectorAll('[data-place-id]').forEach((card) => {
+    card.onclick = () => {
+      const target = baseList.find((x) => x.id === card.dataset.placeId);
+      if (target) openPlaceSheet(target);
+    };
+  });
+}
+
+function renderHotelPanel() {
+  const panel = document.getElementById('panel-hotel');
+  const stays = tripData.stays || [];
+  if (!stays.length) {
+    panel.innerHTML = '<div class="empty-msg">등록된 숙소가 없습니다.</div>';
+    return;
+  }
+  panel.innerHTML = `
+    <div class="stay-grid">
+      ${stays
+        .map(
+          (s) => `<div class="stay-card">
+            <div class="stay-top">
+              <h3>${s.name}</h3>
+              ${s.status ? `<span class="stay-badge">${s.status}</span>` : ''}
+            </div>
+            ${s.note ? `<p class="stay-note">${s.note}</p>` : ''}
+            <div class="stay-specs">
+              ${Object.entries(s.specs || {})
+                .map(([k, v]) => `<div><span>${k}</span><b>${v}</b></div>`)
+                .join('')}
+            </div>
+            ${s.url ? `<div style="margin-top:14px"><a class="btn-ghost" style="display:inline-block;text-decoration:none" href="${s.url}" target="_blank" rel="noopener">숙소 링크 ↗</a></div>` : ''}
+          </div>`
+        )
+        .join('')}
+    </div>
+  `;
+}
+
+function renderInfoPanel() {
+  const panel = document.getElementById('panel-info');
+  const tips = tripData.tips || [];
+  if (!tips.length) {
+    panel.innerHTML = '<div class="empty-msg">등록된 여행 정보가 없습니다.</div>';
+    return;
+  }
+  panel.innerHTML = `
+    <div class="info-grid">
+      ${tips
+        .map(
+          (t) => `<div class="info-card">
+            <h3>${t.title}</h3>
+            ${
+              t.table && t.table.length
+                ? `<table>${t.table
+                    .map((row, idx) =>
+                      `<tr>${row.map((c) => (idx === 0 ? `<th>${c}</th>` : `<td>${c}</td>`)).join('')}</tr>`
+                    )
+                    .join('')}</table>`
+                : ''
+            }
+            ${t.items && t.items.length ? `<ul>${t.items.map((i) => `<li>${i}</li>`).join('')}</ul>` : ''}
+          </div>`
+        )
+        .join('')}
+    </div>
+  `;
+}
+
+function renderSpend() {
+  renderSpendPanel({
+    container: document.getElementById('panel-spend'),
+    tripData,
+    expenses: state.localExpense,
+    rateInfo,
+    filterDay: spFilterDay,
+    filterCat: spFilterCat,
+    onFilterDay: (d) => {
+      spFilterDay = d;
+      renderSpend();
+    },
+    onFilterCat: (c) => {
+      spFilterCat = c;
+      renderSpend();
+    },
+    onAddClick: () => openModal('expenseModal'),
+    onDelete: (id) => {
+      if (!confirm('삭제 시 되돌릴 수 없습니다. 삭제할까요?')) return;
+      state.localExpense = state.localExpense.filter((e) => e._id !== id);
+      renderHero();
+      renderSpend();
+      pushChanges();
+    },
+  });
+}
+
+function renderAll() {
+  renderHero();
+  renderSchedule();
+  renderPlacePanel('food');
+  renderPlacePanel('cafe');
+  renderHotelPanel();
+  renderSpend();
+  renderInfoPanel();
+}
+
+function pushChanges() {
+  if (fbSync) {
+    fbSync.schedulePush(state, rateInfo.rate, () => showToast('클라우드에 저장되었습니다'));
+  }
+}
+
+function openModal(id) {
+  const el = document.getElementById(id);
+  if (el) el.hidden = false;
+}
+function closeModal(id) {
+  const el = document.getElementById(id);
+  if (el) el.hidden = true;
+}
+
+function wireControls() {
+  document.getElementById('themeBtn').onclick = () => {
+    const h = document.documentElement;
+    const isDark = h.classList.contains('theme-dark');
+    h.classList.toggle('theme-dark', !isDark);
+    h.classList.toggle('theme-light', isDark);
+  };
+
+  document.querySelectorAll('#mainTabs .nav-tab').forEach((btn) => {
+    btn.onclick = () => {
+      activeTab = btn.dataset.tab;
+      document.querySelectorAll('#mainTabs .nav-tab').forEach((b) => b.classList.toggle('active', b === btn));
+      document.querySelectorAll('.panel').forEach((p) => p.classList.toggle('active', p.id === 'panel-' + activeTab));
+      if (activeTab === 'schedule') mapMgr.invalidateAll();
+    };
+  });
+
+  document.querySelectorAll('[data-close]').forEach((btn) => {
+    btn.onclick = () => closeModal(btn.dataset.close);
+  });
+  document.querySelectorAll('.modal-backdrop').forEach((bg) => {
+    bg.onclick = (e) => {
+      if (e.target === bg) bg.hidden = true;
+    };
+  });
+
+  // Populate day/currency selects
+  const dayOpts = (tripData.days || []).map((d) => `<option value="${d.day}">DAY ${d.day} (${d.dateLabel || d.date})</option>`).join('');
+  document.getElementById('ef-day').innerHTML = `<option value="pre">사전결제</option>${dayOpts}`;
+  document.getElementById('sf-day').innerHTML = dayOpts;
+
+  const localCode = tripData.meta.currency?.code || 'KRW';
+  document.getElementById('ef-cur').innerHTML =
+    localCode === 'KRW'
+      ? '<option value="KRW">KRW (원)</option>'
+      : `<option value="${localCode}">${localCode}</option><option value="KRW">KRW (원)</option>`;
+
+  document.getElementById('expenseForm').onsubmit = (e) => {
+    e.preventDefault();
+    const cur = document.getElementById('ef-cur').value;
+    state.localExpense.push({
+      _id: 'exp_' + Date.now(),
+      day: document.getElementById('ef-day').value,
+      cat: document.getElementById('ef-cat').value,
+      title: document.getElementById('ef-title').value.trim(),
+      amt: String(Number(document.getElementById('ef-amt').value) || 0),
+      cur,
+      rate: cur === 'KRW' ? 1 : rateInfo.rate,
+      rateDate: rateInfo.date || new Date().toISOString().slice(0, 10),
+    });
+    e.target.reset();
+    closeModal('expenseModal');
+    renderHero();
+    renderSpend();
+    pushChanges();
+  };
+
+  document.getElementById('scheduleForm').onsubmit = (e) => {
+    e.preventDefault();
+    const day = Number(document.getElementById('sf-day').value);
+    state.schedule.push({
+      _id: 'sch_' + Date.now(),
+      day,
+      time: document.getElementById('sf-time').value.trim(),
+      title: document.getElementById('sf-title').value.trim(),
+      desc: document.getElementById('sf-desc').value.trim(),
+    });
+    e.target.reset();
+    closeModal('scheduleModal');
+    activeDay = day;
+    renderHero();
+    renderSchedule();
+    pushChanges();
+  };
+}
+
+async function boot() {
+  try {
+    const res = await fetch(`./data/trips/${encodeURIComponent(tripId)}.json`);
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    tripData = await res.json();
+  } catch (err) {
+    document.getElementById('heroTitle').textContent = '여행 데이터를 찾을 수 없습니다';
+    document.getElementById('heroSub').textContent = `data/trips/${tripId}.json 로드 실패 (${err.message})`;
+    return;
+  }
+
+  // Initial local state from budget prepaid before Firebase arrives
+  if (tripData.budget?.prepaid?.length) {
+    state.localExpense = tripData.budget.prepaid.map((p, i) => ({ _id: 'pre_' + i, ...p }));
+  }
+
+  const cur = tripData.meta.currency;
+  rateInfo = await fetchExchangeRate(cur, `${tripId}_rate`);
+  document.getElementById('footerRate').textContent =
+    cur && cur.code !== 'KRW'
+      ? `1 ${cur.code} ≈ ${rateInfo.rate.toFixed(4)}원 (${rateInfo.src}${rateInfo.date ? ' ' + rateInfo.date : ''})`
+      : '기준 통화: KRW (원)';
+
+  wireControls();
+  renderAll();
+
+  fbSync = createFirebaseSync({
+    tripData,
+    onRemoteState: (remote) => {
+      state = remote;
+      renderAll();
+    },
+    onStatus: setSyncStatus,
+  });
+  fbSync.start();
+}
+
+boot();

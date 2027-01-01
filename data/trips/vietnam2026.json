@@ -1,0 +1,1621 @@
+{
+  "schemaVersion": 2,
+  "id": "vietnam2026",
+  "meta": {
+    "title": "닌빈 · 하노이",
+    "en": "Ninh Binh · Hanoi, Vietnam",
+    "emoji": "🛶",
+    "subtitle": "땀꼭 2박 + 하노이 1박 · 3박 4일",
+    "start": "2026-12-02",
+    "end": "2026-12-05",
+    "accentColor": "#FF385C",
+    "tripCode": "vietnam_202612_v1",
+    "firebasePath": "dashboards/vietnam2026",
+    "askContextPath": "vietnam-travel-2026/index.html",
+    "currency": {
+      "code": "VND",
+      "symbol": "₫",
+      "fallbackRate": 0.055
+    }
+  },
+  "budget": {
+    "flightKrw": 734400,
+    "hotelLocal": 2569770,
+    "prepaid": [
+      {
+        "day": "pre",
+        "cat": "항공",
+        "title": "비엣젯 왕복 VJ961/VJ960 (결제완료)",
+        "amt": "734400",
+        "cur": "KRW",
+        "rate": 1,
+        "rateDate": "2026-11-08"
+      }
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "date": "2026-12-02",
+      "dateLabel": "12/2 수",
+      "title": "하노이 도착 → 땀꼭 바로 이동",
+      "subtitle": "12/2 (수) · 노이바이 공항 → 땀꼭(닌빈) · 저녁 산책·마사지",
+      "weather": "🌇 일몰 약 17:15 · 🌤️ 15~22℃ 선선 — 바람막이",
+      "mapCaption": "공항 → 땀꼭 약 120km (픽업 차량 2~2.5시간) · 좌표는 근사치",
+      "budgetLocal": 2100000,
+      "route": [
+        {
+          "name": "노이바이 공항 T2",
+          "lat": 21.2187,
+          "lng": 105.8042,
+          "note": ""
+        },
+        {
+          "name": "선샤인 홈스테이 (땀꼭)",
+          "lat": 20.2185,
+          "lng": 105.934,
+          "note": ""
+        },
+        {
+          "name": "땀꼭 선착장 · 산책",
+          "lat": 20.2155,
+          "lng": 105.937,
+          "note": ""
+        },
+        {
+          "name": "Hà Ngân 숯불 분짜 (저녁)",
+          "lat": 20.2177,
+          "lng": 105.9537,
+          "note": ""
+        },
+        {
+          "name": "마사지 (선착장 근처)",
+          "lat": 20.216,
+          "lng": 105.936,
+          "note": ""
+        }
+      ],
+      "items": [
+        {
+          "id": "d1-1",
+          "time": "11:05 → 14:10",
+          "title": "✈️ VJ961 인천 T1 → 하노이 노이바이 T2",
+          "desc": "비엣젯 · 일반석 · A321 · 기내식·무료 위탁수하물 미포함 (기내 수하물만)",
+          "tags": [
+            "항공"
+          ],
+          "links": []
+        },
+        {
+          "id": "d1-2",
+          "time": "14:10 ~ 15:10",
+          "title": "🛂 입국 · eSIM·현금 준비",
+          "desc": "eSIM 켜기 · 공항 ATM/환전소에서 50~100만 VND 준비 (통행료·마사지·식당 대부분 현금)",
+          "tags": [
+            "이동"
+          ],
+          "links": []
+        },
+        {
+          "id": "d1-3",
+          "time": "15:10 → 17:30",
+          "title": "🚐 노이바이 T2 도착장 픽업 → 땀꼭 (선샤인 확정)",
+          "desc": "✅ 숙소 픽업 확정 1,100,000 VND (고속도로 톨비·기타요금 포함) · 비엣젯 VJ961 14:10 T2 도착장에서 기사 미팅 · WhatsApp 기사·미팅 안내 연동 완료 — 호스트 Nga( +84 98 266 74 63 ) · 16:30 이후 출발 시 정체 30~60분",
+          "tags": [
+            "이동"
+          ],
+          "links": []
+        },
+        {
+          "id": "d1-4",
+          "time": "17:30",
+          "title": "🏡 선샤인 홈스테이 체크인 · 휴식",
+          "desc": "⭐ 확정 숙소(1793633916) · 체크인 14:00~ · 조식 포함",
+          "tags": [
+            "숙소"
+          ],
+          "links": []
+        },
+        {
+          "id": "d1-5",
+          "time": "18:30",
+          "title": "🚶 땀꼭 선착장 앞 호숫가 산책",
+          "desc": "메인 거리 걸어서",
+          "tags": [
+            "관광"
+          ],
+          "links": []
+        },
+        {
+          "id": "d1-6",
+          "time": "19:00",
+          "title": "🍢 저녁 — Hà Ngân Tam Cốc 숯불 분짜",
+          "desc": "선착장 동쪽 약 1.5km 도로변 · 그랩 5분 · 분짜 40k · 영업시간 미확인 — 미리 확인하고, 닫았으면 An Tam Coc(선착장 200m)로",
+          "tags": [
+            "맛집"
+          ],
+          "links": []
+        },
+        {
+          "id": "d1-7",
+          "time": "20:30",
+          "title": "💆 마사지 — Trần Hằng Spa (비행 피로 풀기) → 일찍 취침",
+          "desc": "아로마 60분 300k · 대안: Tam Coc Lotus Spa · Sunflower Spa",
+          "tags": [
+            "관광"
+          ],
+          "links": []
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "date": "2026-12-03",
+      "dateLabel": "12/3 목",
+      "title": "메인 관광일 — 짱안 보트 · 펫카페 · 항무아 노을",
+      "subtitle": "12/3 (목) · 짱안 → 펫카페 → 항무아 → 땀꼭 저녁 → 호아루 올드타운 야경",
+      "weather": "🌇 일몰 약 17:15 — 항무아 정상 · 🏮 밤엔 호아루 올드타운 등불 거리",
+      "mapCaption": "짱안 → 펫카페 → 항무아가 한 방향 · 밤엔 닌빈 시내(약 7km) 왕복 · 좌표는 근사치",
+      "budgetLocal": 2150000,
+      "route": [
+        {
+          "name": "선샤인 홈스테이",
+          "lat": 20.2185,
+          "lng": 105.934,
+          "note": ""
+        },
+        {
+          "name": "짱안 보트 투어",
+          "lat": 20.2547,
+          "lng": 105.9147,
+          "note": ""
+        },
+        {
+          "name": "Tam Coc Pet Coffee",
+          "lat": 20.2248671,
+          "lng": 105.9167496,
+          "note": ""
+        },
+        {
+          "name": "항무아 전망대 🌇",
+          "lat": 20.231,
+          "lng": 105.936,
+          "note": ""
+        },
+        {
+          "name": "Crispy Bread (항무아 입구)",
+          "lat": 20.229,
+          "lng": 105.933,
+          "note": ""
+        },
+        {
+          "name": "Chef Hien (저녁)",
+          "lat": 20.215414,
+          "lng": 105.9369546,
+          "note": ""
+        },
+        {
+          "name": "호아루 올드타운 🏮",
+          "lat": 20.2633839,
+          "lng": 105.9681679,
+          "note": ""
+        }
+      ],
+      "items": [
+        {
+          "id": "d2-1",
+          "time": "08:00",
+          "title": "🍳 숙소 조식",
+          "desc": "",
+          "tags": [
+            "숙소"
+          ],
+          "links": []
+        },
+        {
+          "id": "d2-2",
+          "time": "09:00 ~ 12:00",
+          "title": "🚣 짱안 보트 투어",
+          "desc": "그랩 15분 · 약 2.5~3시간 · 석회암 동굴·강 코스 · 12월은 논보다 짱안이 나음",
+          "tags": [
+            "관광"
+          ],
+          "links": []
+        },
+        {
+          "id": "d2-3",
+          "time": "12:00",
+          "title": "🍜 점심 — 보트 투어 후 (미정)",
+          "desc": "후보: Trang An Riverside Garden(예비) · 땀꼭 복귀 시 Bún Phở Quốc Dân / The Last Drop",
+          "tags": [
+            "맛집"
+          ],
+          "links": []
+        },
+        {
+          "id": "d2-4",
+          "time": "13:30 ~ 15:00",
+          "title": "🐶 Tam Coc Pet Coffee",
+          "desc": "짱안에서 그랩 약 10분 · 호숫가에서 강아지·고양이와 쉬기 · 08:00~19:00",
+          "tags": [
+            "카페"
+          ],
+          "links": []
+        },
+        {
+          "id": "d2-5",
+          "time": "15:15",
+          "title": "⛰️ 항무아 전망대",
+          "desc": "펫카페에서 그랩 5~10분 · 계단 약 500개",
+          "tags": [
+            "관광"
+          ],
+          "links": []
+        },
+        {
+          "id": "d2-6",
+          "time": "16:30",
+          "title": "🌇 항무아 정상 노을",
+          "desc": "12월 일몰 약 17:15 · 어두워지기 전 하산",
+          "tags": [
+            "일몰/야간"
+          ],
+          "links": []
+        },
+        {
+          "id": "d2-7",
+          "time": "17:30",
+          "title": "☕ Crispy Bread & Vegan Food (항무아 입구)",
+          "desc": "스무디·베트남 요리 · 하산 후 쉬기",
+          "tags": [
+            "카페"
+          ],
+          "links": []
+        },
+        {
+          "id": "d2-8",
+          "time": "19:00",
+          "title": "🍽️ 저녁 — Chef Hien Restaurant",
+          "desc": "오리구이·분짜·짜조 · 선착장 앞",
+          "tags": [
+            "맛집"
+          ],
+          "links": []
+        },
+        {
+          "id": "d2-9",
+          "time": "20:00",
+          "title": "🚗 그랩 → 호아루 올드타운 (닌빈 시내)",
+          "desc": "약 7km · 15~20분",
+          "tags": [
+            "이동"
+          ],
+          "links": []
+        },
+        {
+          "id": "d2-10",
+          "time": "20:15 ~ 21:30",
+          "title": "🏮 호아루 올드타운 야경 산책",
+          "desc": "등불 켜진 강변 거리 · 끼런 호수·뜨언 탑 · 입장 무료 · 목요일이라 한산하고 공연은 없을 수 있음",
+          "tags": [
+            "관광",
+            "일몰/야간"
+          ],
+          "links": []
+        },
+        {
+          "id": "d2-11",
+          "time": "21:45",
+          "title": "🚗 그랩으로 땀꼭 숙소 복귀",
+          "desc": "",
+          "tags": [
+            "이동"
+          ],
+          "links": []
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "date": "2026-12-04",
+      "dateLabel": "12/4 금",
+      "title": "가벼운 오전 → 하노이 · 호수 · 기찻길",
+      "subtitle": "12/4 (금) · 빗동 사원 자전거 → 하노이 구시가지",
+      "weather": "🌇 일몰 약 17:15 · 🚶 금요일 저녁부터 호안끼엠 보행자 거리",
+      "mapCaption": "땀꼭 → 하노이 약 100km (그랩 약 2시간) · 좌표는 근사치",
+      "budgetLocal": 1800000,
+      "route": [
+        {
+          "name": "선샤인 홈스테이",
+          "lat": 20.2185,
+          "lng": 105.934,
+          "note": ""
+        },
+        {
+          "name": "빗동 사원 (자전거)",
+          "lat": 20.2177,
+          "lng": 105.9216,
+          "note": ""
+        },
+        {
+          "name": "분짜 74 Hàng Quạt",
+          "lat": 21.0325441,
+          "lng": 105.8488354,
+          "note": ""
+        },
+        {
+          "name": "Astoria (체크인)",
+          "lat": 21.0294,
+          "lng": 105.8488,
+          "note": ""
+        },
+        {
+          "name": "호안끼엠 호수",
+          "lat": 21.0287,
+          "lng": 105.8524,
+          "note": ""
+        },
+        {
+          "name": "Café Đinh",
+          "lat": 21.0318,
+          "lng": 105.853,
+          "note": ""
+        },
+        {
+          "name": "Mr Bảy 반쎄오",
+          "lat": 21.0320859,
+          "lng": 105.8469008,
+          "note": ""
+        },
+        {
+          "name": "기찻길 마을",
+          "lat": 21.0328,
+          "lng": 105.8461,
+          "note": ""
+        }
+      ],
+      "items": [
+        {
+          "id": "d3-1",
+          "time": "07:30",
+          "title": "🍳 숙소 조식",
+          "desc": "",
+          "tags": [
+            "숙소"
+          ],
+          "links": []
+        },
+        {
+          "id": "d3-2",
+          "time": "08:30",
+          "title": "🚲 자전거로 빗동 사원",
+          "desc": "약 2.5km 평지 · 아침이라 한적 · 선샤인은 자전거 무료",
+          "tags": [
+            "관광"
+          ],
+          "links": []
+        },
+        {
+          "id": "d3-3",
+          "time": "10:00",
+          "title": "🏡 숙소 복귀 · 씻고 짐 싸기",
+          "desc": "",
+          "tags": [
+            "숙소"
+          ],
+          "links": []
+        },
+        {
+          "id": "d3-4",
+          "time": "11:00 → 13:00",
+          "title": "🚗 체크아웃 → 하노이 (그랩 약 2시간)",
+          "desc": "하노이 숙소에 먼저 짐 맡기기",
+          "tags": [
+            "이동"
+          ],
+          "links": []
+        },
+        {
+          "id": "d3-5",
+          "time": "13:00",
+          "title": "🍜 점심 — 분짜 74 Hàng Quạt",
+          "desc": "점심 전용(10~14시) · 골목 안 노점 · 현금",
+          "tags": [
+            "맛집"
+          ],
+          "links": []
+        },
+        {
+          "id": "d3-6",
+          "time": "14:30",
+          "title": "🏨 Astoria 체크인 · 휴식",
+          "desc": "⭐ 확정 숙소(1794125771) · 예약 주소 16번지 확인",
+          "tags": [
+            "숙소"
+          ],
+          "links": []
+        },
+        {
+          "id": "d3-7",
+          "time": "16:00",
+          "title": "🏞️ 호안끼엠 호수 산책 · 테훅교 · 응옥선 사당",
+          "desc": "",
+          "tags": [
+            "관광"
+          ],
+          "links": []
+        },
+        {
+          "id": "d3-8",
+          "time": "17:00",
+          "title": "☕ Café Đinh (2층 발코니 호수뷰)",
+          "desc": "에그커피 25~30k · 간판 없는 좁은 입구",
+          "tags": [
+            "카페"
+          ],
+          "links": []
+        },
+        {
+          "id": "d3-9",
+          "time": "18:00",
+          "title": "🥞 저녁 — Mr Bảy 반쎄오",
+          "desc": "미쉐린 빕구르망 · 현금",
+          "tags": [
+            "맛집"
+          ],
+          "links": []
+        },
+        {
+          "id": "d3-10",
+          "time": "19:00",
+          "title": "🚂 기찻길 마을 (Train Street)",
+          "desc": "선로변 카페에 앉아 열차 기다리기 · 도착하면 열차 시간 먼저 확인 · 선로 진입 금지",
+          "tags": [
+            "관광",
+            "일몰/야간"
+          ],
+          "links": []
+        },
+        {
+          "id": "d3-11",
+          "time": "20:30",
+          "title": "🚶 주말 보행자 거리 → 숙소",
+          "desc": "금요일 저녁부터 호수 주변 차 없는 거리",
+          "tags": [
+            "일몰/야간"
+          ],
+          "links": []
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "date": "2026-12-05",
+      "dateLabel": "12/5 토",
+      "title": "쌀국수 · 시장 · 마사지 → 밤 비행기",
+      "subtitle": "12/5 (토) · 구시가지 도보 → 22:00 공항 → 12/6 01:45 출발",
+      "weather": "🌇 일몰 약 17:15 — 롱비엔 다리 · ✈️ 공항은 22:00 출발",
+      "mapCaption": "구시가지 도보 동선 · 그랩은 공항 갈 때 한 번",
+      "budgetLocal": 2200000,
+      "route": [
+        {
+          "name": "퍼 밧단",
+          "lat": 21.0336,
+          "lng": 105.8466,
+          "note": ""
+        },
+        {
+          "name": "Cafe Phố Cổ",
+          "lat": 21.0316,
+          "lng": 105.8513,
+          "note": ""
+        },
+        {
+          "name": "동쑤언 시장",
+          "lat": 21.0383,
+          "lng": 105.8497,
+          "note": ""
+        },
+        {
+          "name": "Astoria (체크아웃)",
+          "lat": 21.0294,
+          "lng": 105.8488,
+          "note": ""
+        },
+        {
+          "name": "반미 짬",
+          "lat": 21.0281299,
+          "lng": 105.8425857,
+          "note": ""
+        },
+        {
+          "name": "Hoa Xa Cafe",
+          "lat": 21.0399798,
+          "lng": 105.8501976,
+          "note": ""
+        },
+        {
+          "name": "롱비엔 다리 🌇",
+          "lat": 21.0428,
+          "lng": 105.858,
+          "note": ""
+        },
+        {
+          "name": "숯불고기집",
+          "lat": 21.0336071,
+          "lng": 105.847059,
+          "note": ""
+        },
+        {
+          "name": "Chè Bốn Mùa",
+          "lat": 21.0348,
+          "lng": 105.8497,
+          "note": ""
+        },
+        {
+          "name": "노이바이 공항 ✈️",
+          "lat": 21.2187,
+          "lng": 105.8042,
+          "note": ""
+        }
+      ],
+      "items": [
+        {
+          "id": "d4-1",
+          "time": "08:00",
+          "title": "🍜 아침 — 퍼 밧단 (Phở Bát Đàn)",
+          "desc": "100년 소고기 쌀국수 · 줄 서서 먼저 계산·그릇 직접 · 현금",
+          "tags": [
+            "맛집"
+          ],
+          "links": []
+        },
+        {
+          "id": "d4-2",
+          "time": "08:45",
+          "title": "☕ Cafe Phố Cổ (옥상 호수뷰)",
+          "desc": "오픈 직후라 옥상 자리 잡기 좋음 · 계단 가파름",
+          "tags": [
+            "카페"
+          ],
+          "links": []
+        },
+        {
+          "id": "d4-3",
+          "time": "10:00",
+          "title": "🛍️ 동쑤언 시장",
+          "desc": "커피 원두·말린 과일·차 기념품 · 흥정",
+          "tags": [
+            "관광"
+          ],
+          "links": []
+        },
+        {
+          "id": "d4-4",
+          "time": "11:30",
+          "title": "🏨 숙소 복귀 · 12:00 체크아웃 · 짐 맡기기",
+          "desc": "레이트 체크아웃 가능하면 씻을 곳 확보",
+          "tags": [
+            "숙소"
+          ],
+          "links": []
+        },
+        {
+          "id": "d4-5",
+          "time": "12:30",
+          "title": "🥖 점심 — 반미 짬 (Bánh mì Trâm)",
+          "desc": "반미 쏫방(소고기 스튜) 약 60k",
+          "tags": [
+            "맛집"
+          ],
+          "links": []
+        },
+        {
+          "id": "d4-6",
+          "time": "14:00",
+          "title": "💆 90분 전신 마사지",
+          "desc": "",
+          "tags": [
+            "관광"
+          ],
+          "links": []
+        },
+        {
+          "id": "d4-7",
+          "time": "16:00",
+          "title": "☕ Hoa Xa Cafe (롱비엔역 안)",
+          "desc": "선로·철교 뷰 · 열차 시간 직원에게",
+          "tags": [
+            "카페"
+          ],
+          "links": []
+        },
+        {
+          "id": "d4-8",
+          "time": "17:00",
+          "title": "🌇 롱비엔 다리 노을",
+          "desc": "",
+          "tags": [
+            "일몰/야간"
+          ],
+          "links": []
+        },
+        {
+          "id": "d4-9",
+          "time": "18:30",
+          "title": "🍢 저녁 — 숯불고기집 → 디저트 Chè Bốn Mùa",
+          "desc": "꼬치 약 10k · 짜(디저트) 15~25k",
+          "tags": [
+            "맛집"
+          ],
+          "links": []
+        },
+        {
+          "id": "d4-10",
+          "time": "19:30",
+          "title": "🚶 보행자 거리·야시장",
+          "desc": "",
+          "tags": [
+            "일몰/야간"
+          ],
+          "links": []
+        },
+        {
+          "id": "d4-11",
+          "time": "21:30",
+          "title": "🧳 숙소에서 짐 찾기",
+          "desc": "",
+          "tags": [
+            "숙소"
+          ],
+          "links": []
+        },
+        {
+          "id": "d4-12",
+          "time": "22:00 → 23:00",
+          "title": "🚗 그랩 → 노이바이 공항 T2",
+          "desc": "약 30km · 40~60분 · 늦어도 22:00 출발",
+          "tags": [
+            "이동"
+          ],
+          "links": []
+        },
+        {
+          "id": "d4-13",
+          "time": "12/6 01:45 → 07:55",
+          "title": "✈️ VJ960 하노이 → 인천 T1",
+          "desc": "",
+          "tags": [
+            "항공"
+          ],
+          "links": []
+        }
+      ]
+    }
+  ],
+  "places": {
+    "areas": [
+      {
+        "id": "tamcoc",
+        "label": "🛶 닌빈 · 땀꼭"
+      },
+      {
+        "id": "hanoi",
+        "label": "🏙️ 하노이 구시가지"
+      }
+    ],
+    "restaurants": [
+      {
+        "id": "panel-food-tamcoc-1",
+        "name": "An Tam Coc Restaurant & Coffee",
+        "subtitle": "쌀국수 · 짜조",
+        "area": "tamcoc",
+        "menu": "쌀국수",
+        "starred": true,
+        "badges": [
+          "로컬"
+        ],
+        "rating": "",
+        "photo": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SlZM6nmTon6_Vfd9tFx0TW4wXVK0wpPkkcSPNBEK7SjP8FwRkFo3ce-73uE1ZYd3JfgNEklFfTBFGbmv1aKgfn-OudE36slihovcKkG5g0cQFoSnJAwcYwk7_p0P1xWNl2L_tzS0zTvwc=w400-h533-k-no",
+        "desc": "DAY 1 저녁 대안 · 4.8 (2,225) · 양 많아 나눠 먹기 좋음 · 구글지도",
+        "mapUrl": "https://www.google.com/maps/place/An+Tam+Coc+Restaurant+%26+Coffee/@20.2149749,105.9311552,16.34z/data=!4m15!1m8!3m7!1s0x313679f0d9f25fd3:0x2df5442da5a00929!2zSG9hIEx1LCDri4zruYgg67Kg7Yq464Ko!3b1!8m2!3d20.2676067!4d105.9582372!16zL20vMDdtMjNm!3m5!1s0x31367b9492f085e1:0x1c3601f9d8954942!8m2!3d20.216685!4d105.9383437!16s%2Fg%2F11jt6y51lt"
+      },
+      {
+        "id": "panel-food-tamcoc-2",
+        "name": "Chef Hien Restaurant",
+        "subtitle": "오리구이 · 분짜",
+        "area": "tamcoc",
+        "menu": "가정식·요리",
+        "starred": true,
+        "badges": [
+          "📅 일정 포함"
+        ],
+        "rating": "",
+        "photo": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SkC_18kbjD0uLylIQ68pwqyMmWQ1YH8h5xmrKOZEHwaY_F-d8h0wltLwOzYWteBS7_vCI6ugj9xQRZLYSIV44WnYMXBvYMfnwKmj7Aa87r0FEjk3sbo-zu9sPD4ZaSN1gNiLl5G76NT9lL=w400-h533-k-no",
+        "desc": "📅 DAY 2 저녁 · 4.8 (5,594) · 피크엔 늦게 나옴 · 염소 요리 1개(피하기) · 생맥주 7k 구글지도",
+        "mapUrl": "https://www.google.com/maps/place/Chef+Hien+Restaurant/@20.2152461,105.9350059,17.68z/data=!4m15!1m8!3m7!1s0x313679f0d9f25fd3:0x2df5442da5a00929!2zSG9hIEx1LCDri4zruYgg67Kg7Yq464Ko!3b1!8m2!3d20.2676067!4d105.9582372!16zL20vMDdtMjNm!3m5!1s0x31367be2d24fc801:0x7a2b2dd2d8ced9b1!8m2!3d20.215414!4d105.9369546!16s%2Fg%2F11vbyq6h1d"
+      },
+      {
+        "id": "panel-food-tamcoc-3",
+        "name": "Thảo Béo Restaurant",
+        "subtitle": "가정식",
+        "area": "tamcoc",
+        "menu": "가정식·요리",
+        "starred": false,
+        "badges": [
+          "로컬"
+        ],
+        "rating": "",
+        "photo": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Smg3hXhERG5T23-qnBo5DRiEWIUIcMwiJ3VFYFAIcW_7aJuKdAda9J33tt-Q1KbZndna1UOZBZR3gR8OrDz7XkF0CfgYl1wyGqAMZmf7WDkW-sxLrXbBw_Qmjpnj-4xg51Bil1gd1BcpA=w400-h533-k-no",
+        "desc": "4.9 (2,502) · 가족 운영 · 산 뷰 · 많이 붐빔 · 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Thao+Beo+Restaurant+Tam+Coc+Ninh+Binh"
+      },
+      {
+        "id": "panel-food-tamcoc-4",
+        "name": "HOANG Cuisine",
+        "subtitle": "넴 · 반쎄오",
+        "area": "tamcoc",
+        "menu": "반쎄오·넴",
+        "starred": false,
+        "badges": [
+          "여행자용"
+        ],
+        "rating": "",
+        "photo": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Rk1sn3SRUcuD63qPO17WEdkqkzzuNvFC3zQI_2KcaOr7EmPrcd8uC_pCKREUoddYaTQhB44W7mLRP5k11rEESRzA01uNDPnuM8HJ7iH_dvYoFunHrQRO6F0dU8cbNyMLpz8YNji0rVTMpK=w400-h533-k-no",
+        "desc": "4.7 (2,726) · 여행자 대상, 깔끔 · 염소 요리 있음(피하기) · 메인 80~150k 🔮 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=HOANG+Cuisine+Tam+Coc+Ninh+Binh"
+      },
+      {
+        "id": "panel-food-tamcoc-5",
+        "name": "Bún Phở Quốc Dân",
+        "subtitle": "소고기 쌀국수",
+        "area": "tamcoc",
+        "menu": "쌀국수",
+        "starred": false,
+        "badges": [
+          "로컬"
+        ],
+        "rating": "",
+        "photo": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Sle_LOxXF3cXVgRaxPD8A4kw78SOmTXpf4hc1qCM4R10WNs1qw_fnokkuMYhYNUHTYcQ1xnJiB7Cmdb6fVd57snNNbS3QgYoSjQsiYQUjFEK9c7-F3s0nbiWawTidJFa-Quyq5rw=w400-h533-k-no",
+        "desc": "4.8 (2,046) · 가족 운영 · DAY 2 점심 후보 · \"염소 수프\" 피하기 · 50~70k 🔮 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Bun+Pho+Quoc+Dan+Tam+Coc+Noodle+Soup"
+      },
+      {
+        "id": "panel-food-tamcoc-6",
+        "name": "Hà Ngân Tam Cốc",
+        "subtitle": "숯불 분짜",
+        "area": "tamcoc",
+        "menu": "분짜",
+        "starred": false,
+        "badges": [
+          "📅 일정 포함"
+        ],
+        "rating": "",
+        "photo": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T4It6LbXSqTz7Do7NLt55RkJQ2vUMI_E7Xe5YH-vOHTH7-ZeybbAQWjdoDxLQqf8z5GRbk_B42R8HOlN1kqiSTeTz1Z4rfW-i4vAvTEv4Ea-Z8fTvK65ZVLwpou7emRnjlAxbWqKO4i5rR=w400-h533-k-no",
+        "desc": "📅 DAY 1 저녁 · 5.0 (106) · 가게 앞 숯불 · 리뷰 적음 · 영업시간 미확인 · 분짜 40k 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ha+Ngan+Tam+Coc+bun+cha"
+      },
+      {
+        "id": "panel-food-tamcoc-7",
+        "name": "Vi Tam Coc Food & Drink",
+        "subtitle": "볶음밥 · 닭 쌀국수",
+        "area": "tamcoc",
+        "menu": "볶음밥·덮밥",
+        "starred": true,
+        "badges": [
+          "로컬"
+        ],
+        "rating": "",
+        "photo": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TMcesXy5_9jPcK48lqtnzoG-HYvTMk2BId44Vv-iFR93yAO5MLTBuQwTvQpq_NgGUPUv38O6AGfKGeMTnQiFuOijrFOSnZ1uTZgNTpF8HgaeshrHEte7z4ru4NuUvZLTwgpl88xgQsVw0V=w400-h533-k-no",
+        "desc": "4.8 (923) · 핀 위치와 조사 주소가 달라 확인 필요 · 구글지도",
+        "mapUrl": "https://www.google.com/maps/place/Vi+Tam+Coc+Food+%26+Drink/@20.2175929,105.927524,14.83z/data=!4m15!1m8!3m7!1s0x313679f0d9f25fd3:0x2df5442da5a00929!2zSG9hIEx1LCDri4zruYgg67Kg7Yq464Ko!3b1!8m2!3d20.2676067!4d105.9582372!16zL20vMDdtMjNm!3m5!1s0x31367baff1d3d37f:0xb5a34cbf6ead57fe!8m2!3d20.217134!4d105.9500221!16s%2Fg%2F11vxjzyhk_"
+      },
+      {
+        "id": "panel-food-tamcoc-8",
+        "name": "Pig Family Cafe & Restaurant",
+        "subtitle": "덮밥 · 짜조",
+        "area": "tamcoc",
+        "menu": "볶음밥·덮밥",
+        "starred": true,
+        "badges": [
+          "예비"
+        ],
+        "rating": "",
+        "photo": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Ql0uFl9P6GtfOtrXJP4p0WbxIfwvgpUSbM2T0qTS2QivKu9paWmLOGv_D3B-tIen29MkyFpRRv7sdQkg1kgx0Ajp_3q7TCVnkX9dzXDeTZqIcqTr2bUshkE8nUAIluKHm1WXU=w400-h533-k-no",
+        "desc": "4.5 (1,292) · 품질 들쭉날쭉하다는 평 · 구글지도",
+        "mapUrl": "https://www.google.com/maps/place/Pig+family+cafe+%26+restaurant/@20.2152461,105.9350059,17.68z/data=!4m15!1m8!3m7!1s0x313679f0d9f25fd3:0x2df5442da5a00929!2zSG9hIEx1LCDri4zruYgg67Kg7Yq464Ko!3b1!8m2!3d20.2676067!4d105.9582372!16zL20vMDdtMjNm!3m5!1s0x31367b8a91576e71:0xf8fbb6c184bcfe7f!8m2!3d20.2151372!4d105.9361162!16s%2Fg%2F11kbpprhzb"
+      },
+      {
+        "id": "panel-food-tamcoc-9",
+        "name": "Thuy Linh Restaurant",
+        "subtitle": "볶음밥 · 월남쌈",
+        "area": "tamcoc",
+        "menu": "볶음밥·덮밥",
+        "starred": false,
+        "badges": [
+          "예비"
+        ],
+        "rating": "",
+        "photo": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TCWXZ8VnllasZ6RyX4_MCprU-gpPCqluD2KyPTFT_3wQmyWqcuxHD3sl43VSxtIjyIFnt6BRIgXffcNOWzUhXgrKGoqriKmgOZaFkAijyjXEAbs1NB3-9mqQ2bxx9OG2wdePKb4MDLqTRG=w400-h533-k-no",
+        "desc": "4.7 (963) · 늦은 저녁 백업(23시까지) · 염소 철판 있음 · 17~20시 생맥주 7k 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Thuy+Linh+Restaurant+Tam+Coc"
+      },
+      {
+        "id": "panel-food-tamcoc-10",
+        "name": "The Last Drop Cafe & Restaurant",
+        "subtitle": "분짜 · 파파야 샐러드",
+        "area": "tamcoc",
+        "menu": "분짜",
+        "starred": false,
+        "badges": [
+          "예비"
+        ],
+        "rating": "",
+        "photo": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RKZYkYje69eqODFUVo8EM-guiICKMuJj8DtBnpOrc8HWzHBTybjloBipwVvXg5jKQr2ctILRLe3YiRwLSR7pttOcz95mXONqJkaahr4WLWhw9x57TnHG9MMbIP9lgt-ckT3LaQ=w400-h533-k-no",
+        "desc": "4.8 (468) · 호객 없음 · 20:00 마감 · 카드 수수료 3% · 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=The+Last+Drop+Cafe+Restaurant+Tam+Coc"
+      },
+      {
+        "id": "panel-food-tamcoc-11",
+        "name": "Trang An Riverside Garden",
+        "subtitle": "강변 야외석",
+        "area": "tamcoc",
+        "menu": "가정식·요리",
+        "starred": false,
+        "badges": [
+          "예비"
+        ],
+        "rating": "",
+        "photo": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QK93ag760x57DOh5-_bnMPjbBSg4eFzdV5xl4zuvVXFYQifAUlFt-vol_7Pc7SCy23tCvJ9rxth8uL1xLdb7CAgtmGy3m0EDX9S5MR24i3M4iPtycnSOP7areu0YX_c7_tnEBzMRxwsyk=w400-h533-k-no",
+        "desc": "예비 · 4.6 (824) · 철갑상어 메인급 · 식중독 리뷰 1건 · 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Trang+An+Riverside+Garden+Restaurant"
+      },
+      {
+        "id": "panel-food-tamcoc-12",
+        "name": "Moon Restaurant & coffee",
+        "subtitle": "정보 미확인",
+        "area": "tamcoc",
+        "menu": "기타",
+        "starred": true,
+        "badges": [
+          "예비"
+        ],
+        "rating": "",
+        "photo": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RD9exZr5Kz-hPR59unfqzINdAS1NCk7Tl94JLx88tjM9uQBaOg3-LCcCewPR6YvzdS47xGyZltXk2xw4qrJBxpG3GgFUPcxiLShfz2ROdyNuoxgApKKKfT3GXg2tjucLZnhO5X88TuJ_w=w400-h533-k-no",
+        "desc": "예비 · 평점·메뉴 확인 못 함 — 구글지도 최근 리뷰 확인 · 구글지도",
+        "mapUrl": "https://www.google.com/maps/place/Moon+Restaurant+%26+coffee/@20.2158158,105.9312114,16.29z/data=!4m15!1m8!3m7!1s0x313679f0d9f25fd3:0x2df5442da5a00929!2zSG9hIEx1LCDri4zruYgg67Kg7Yq464Ko!3b1!8m2!3d20.2676067!4d105.9582372!16zL20vMDdtMjNm!3m5!1s0x31367b4b09386be5:0x31bc4f60d317cf22!8m2!3d20.2116883!4d105.9355536!16s%2Fg%2F11z3y_1jt7"
+      },
+      {
+        "id": "panel-food-tamcoc-13",
+        "name": "Nhật Linh",
+        "subtitle": "정보 미확인",
+        "area": "tamcoc",
+        "menu": "기타",
+        "starred": true,
+        "badges": [
+          "예비"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "예비 · 확인 못 함 · 이 일대는 염소 전문점이 흔하니 메뉴 확인 · 구글지도",
+        "mapUrl": "https://www.google.com/maps/place/Nh%E1%BA%ADt+linh/@20.2182092,105.9347269,15.44z/data=!4m15!1m8!3m7!1s0x313679f0d9f25fd3:0x2df5442da5a00929!2zSG9hIEx1LCDri4zruYgg67Kg7Yq464Ko!3b1!8m2!3d20.2676067!4d105.9582372!16zL20vMDdtMjNm!3m5!1s0x31367b42d3455575:0x3855fcdffaeea5be!8m2!3d20.2222389!4d105.925867!16s%2Fg%2F11h18z_2qk"
+      },
+      {
+        "id": "panel-food-hanoi-1",
+        "name": "분짜 74 Hàng Quạt",
+        "subtitle": "분짜 · 점심 전용",
+        "area": "hanoi",
+        "menu": "분짜",
+        "starred": true,
+        "badges": [
+          "📅 일정 포함"
+        ],
+        "rating": "",
+        "photo": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Se5Mc_VWj5P5_pAWDoLiYs2K2Q_BYsim-bYIOSObvwZU8APs9ulgy6-kElN69wgHNpPsgciV3FN3PjeG1VR9sT1nlwrw997ecPWKvxA4eFw9CeEvpuSNv0541ydLTs685ho1j6kMIljee5=w400-h533-k-no",
+        "desc": "📅 DAY 3 점심 · 10:00~14:00 · 골목 안 노점, 원조 확인 · 현금 · 40~65k 구글지도",
+        "mapUrl": "https://www.google.com/maps/place/B%C3%BAn+ch%E1%BA%A3+74+H%C3%A0ng+Qu%E1%BA%A1t/@21.0326443,105.8465125,18z/data=!4m6!3m5!1s0x3135ab001163e089:0x413a37b83f2fc44b!8m2!3d21.0325441!4d105.8488354!16s%2Fg%2F11xmz9plpx"
+      },
+      {
+        "id": "panel-food-hanoi-2",
+        "name": "Mr Bảy 반쎄오 (79 Hàng Điếu)",
+        "subtitle": "반쎄오 · 넴루이",
+        "area": "hanoi",
+        "menu": "반쎄오·넴",
+        "starred": true,
+        "badges": [
+          "미쉐린"
+        ],
+        "rating": "",
+        "photo": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SEZUutOtGlisSQHiPNIujcShF_EfcqJOmOdmyeo9pFnlSrtHQKCk3T8S45mYEhjTw6HNCXTwvAhul7vkANF-nCMrtgosW445HMTicMGnz7p5gjP1B9L1j0xbdZAyejCBBDmxXUkjrZs0I=w400-h533-k-no",
+        "desc": "📅 DAY 3 저녁 · 4.5 (2,499) · 미쉐린 빕구르망 · 현금 · 구글지도",
+        "mapUrl": "https://www.google.com/maps/place/%EB%AF%B8%EC%8A%A4%ED%84%B0+%EB%B2%84%EC%9D%B4+%EB%AF%B8%EC%9E%89+%EB%96%A0%EC%9D%B4+%EB%B0%98%EC%8E%84%EC%98%A4/@21.0332602,105.8437989,16.66z/data=!4m6!3m5!1s0x3135abbe0bdf49c9:0x3749de3069c9b45b!8m2!3d21.0320859!4d105.8469008!16s%2Fg%2F11by_y_5_x"
+      },
+      {
+        "id": "panel-food-hanoi-3",
+        "name": "퍼 밧단 (Phở Bát Đàn)",
+        "subtitle": "소고기 쌀국수",
+        "area": "hanoi",
+        "menu": "쌀국수",
+        "starred": false,
+        "badges": [
+          "📅 일정 포함"
+        ],
+        "rating": "",
+        "photo": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RHZGGP1jt5zQRPY_E0iHmuVWGVIjtgev3TIQljRjzlGL-oxaKFPyBTWEDjR0Mi2UoGXbAzHSd3TZzz80lblG8PS5W8HZgTOzH6rmXbxYzxTRai3euhLIxbdT9eYmlirmyxIPIpCkCT1-E=w400-h533-k-no",
+        "desc": "📅 DAY 4 아침 · 4.3 (5,698) · 100년 · 줄 서서 먼저 계산 · 현금 · 55~70k 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Pho+Gia+Truyen+Bat+Dan+49+Bat+Dan+Hanoi"
+      },
+      {
+        "id": "panel-food-hanoi-4",
+        "name": "반미 짬 (Bánh mì Trâm)",
+        "subtitle": "반미 쏫방",
+        "area": "hanoi",
+        "menu": "반미",
+        "starred": true,
+        "badges": [
+          "📅 일정 포함"
+        ],
+        "rating": "",
+        "photo": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QHpJQ_utw3DoWZff2nAhQs8skE45BFnZ5Z2t8AeBaCvcnJ4qDvLzUu9WPsdLJVSW_19hgNUGXIB0tXsn-z3cQf8tuYEb2ti1S-hZywPPidzeMtYk0_WPqt-IbqjF6IyGCb3EtnYimiRo4=w400-h533-k-no",
+        "desc": "📅 DAY 4 점심 · 4.3 (515) · 최근 국물이 싱겁다는 평 · 약 60k 구글지도",
+        "mapUrl": "https://www.google.com/maps/place/B%C3%A1nh+m%C3%AC+Tr%C3%A2m/@21.0346445,105.8381808,15.25z/data=!4m6!3m5!1s0x3135abe41a3d1b51:0x484eae8aa905b2a!8m2!3d21.0281299!4d105.8425857!16s%2Fg%2F11qbfgtyp1"
+      },
+      {
+        "id": "panel-food-hanoi-5",
+        "name": "숯불고기집 (Quán thịt nướng khói)",
+        "subtitle": "숯불 꼬치",
+        "area": "hanoi",
+        "menu": "꼬치·구이",
+        "starred": true,
+        "badges": [
+          "길거리"
+        ],
+        "rating": "",
+        "photo": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SU9sVz0RudJtZGLi4hUvwc3Np2MDrvaEgat_Sn9h3SebTdSXnojFOHYw-tTZoMli37uYExhkBf3XPkF8SxLI6E8HM_b78XmLhCEAszfQ_1RX-s-PQiIrvbIWeea_mMrQyeERoMuNVLMen_=w400-h533-k-no",
+        "desc": "📅 DAY 4 저녁 · 4.7 (355) · 길거리 노점 · 연기 많음 · 꼬치 약 10k · 반미 45k 구글지도",
+        "mapUrl": "https://www.google.com/maps/place/Qu%C3%A1n+th%E1%BB%8Bt+n%C6%B0%E1%BB%9Bng+kh%C3%B3i/@21.0326443,105.8465125,18z/data=!4m6!3m5!1s0x3135abb63f88cabd:0xe416a0d93ac2b170!8m2!3d21.0336071!4d105.847059!16s%2Fg%2F11thrc9f4b"
+      },
+      {
+        "id": "panel-food-hanoi-6",
+        "name": "Chè Bốn Mùa",
+        "subtitle": "디저트(짜)",
+        "area": "hanoi",
+        "menu": "디저트",
+        "starred": false,
+        "badges": [
+          "디저트"
+        ],
+        "rating": "",
+        "photo": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Rt6dPbES7Kv6IgZBwFFRvBcsoeDgei5MCQOlIIhWIJ6d3H5b5eM7x2jnGHjMoSaiJDW9D-DCcUh07qwv7fdhxWTds-ql9MENf_ZGcHSbwmjrumKrMF9kxw05c_G3fRSLGClSQl=w400-h533-k-no",
+        "desc": "📅 DAY 4 디저트 · 4.0 (2,919) · 1975년 · 붐비고 달아요 · 15~25k 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Che+Bon+Mua+4+Hang+Can+Hanoi"
+      },
+      {
+        "id": "panel-food-hanoi-7",
+        "name": "퍼 10 리꾸옥수",
+        "subtitle": "쌀국수",
+        "area": "hanoi",
+        "menu": "쌀국수",
+        "starred": true,
+        "badges": [
+          "미쉐린"
+        ],
+        "rating": "",
+        "photo": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RYtOfgy_NmPYPgf0ATWYdkpLcmOeSA6Paeqw8eNzrduk894rH4eVbtB_XC4eOgoOJJ6SOzFnnfthJmNqWXoSGmyOZKbAKicdiTVAURn6FtqUEOaR-HC_lvyzQzHI9xo23dy8EuInGteno=w400-h533-k-no",
+        "desc": "DAY 4 아침 대안 · 약 4.1 · 같은 간판 가게 많음, 10번지 확인 · 50~80k 구글지도",
+        "mapUrl": "https://www.google.com/maps/place/Pho+10+Ly+Quoc+Su/@21.0332602,105.8437989,16.66z/data=!4m6!3m5!1s0x3135ab9588b10501:0xf8a3cc53d3aad1eb!8m2!3d21.0304701!4d105.84876!16s%2Fg%2F11fxf7gy7d"
+      },
+      {
+        "id": "panel-food-hanoi-8",
+        "name": "바잉꾸온 타잉번 (Bánh cuốn Thanh Vân)",
+        "subtitle": "바잉꾸온",
+        "area": "hanoi",
+        "menu": "기타",
+        "starred": false,
+        "badges": [
+          "로컬"
+        ],
+        "rating": "",
+        "photo": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SXdT2aXvjOwgtwiNxs0QHtIlmCLxWtmj9hGFdHdq93wXGQDRztjwq8q_RnidHAIkw7XqyexpqS2EGqcElblUvIZq-qSUf0i3U28vx-4ab2roaM_nP0T1iMCE6ydewpysHKLf24kefA5wHM=w400-h533-k-no",
+        "desc": "DAY 3 저녁 대안 · 4.3 (772) · 1973년, 4대째 · 45~50k 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Banh+cuon+Thanh+Van+14+Hang+Ga+Hanoi"
+      },
+      {
+        "id": "panel-food-hanoi-9",
+        "name": "장어 당면 (Miến lươn Đông Thịnh)",
+        "subtitle": "장어 당면",
+        "area": "hanoi",
+        "menu": "국수·당면",
+        "starred": false,
+        "badges": [
+          "로컬"
+        ],
+        "rating": "",
+        "photo": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RxRSHuWqxKXf8GNvgl6Lhjzpxuo1pNDhXT-E2ScuScvFvDIumd0nO3hgnHI0-V-bAraQ3qlEWayXiIi4A6bygKzI--AkQzL3KIdWjhwJk-kzz2woKLw2IrjQ_2B-ZmWB9Vj5kD=w400-h533-k-no",
+        "desc": "4.1 (1,379) · 하루 종일 영업 · 87번지 확인 · 30~80k 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Mien+luon+Dong+Thinh+87+Hang+Dieu+Hanoi"
+      },
+      {
+        "id": "panel-food-hanoi-10",
+        "name": "퍼가 응엣 (Phở Gà Nguyệt)",
+        "subtitle": "닭고기 쌀국수",
+        "area": "hanoi",
+        "menu": "쌀국수",
+        "starred": false,
+        "badges": [
+          "미쉐린"
+        ],
+        "rating": "",
+        "photo": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S_Xo0HeW3S-QjBDGKVa6JKHlAAiodfCaVq8hl2ZzM_AkYIxs_VlATQHwMWfQJMEHuGOEobzMrDbb1dBKZUhW3-eeHuHN_fLrdXHksz2LWFjY4jc3xd3Z4LMTGsqHkoYG3NEzQM-VZjWcG2=w400-h533-k-no",
+        "desc": "4.4 (3,632) · 저녁~새벽 · 일반 쌀국수보다 조금 비쌈 · 35~65k 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Pho+Ga+Nguyet+5B+Phu+Doan+Hanoi"
+      },
+      {
+        "id": "panel-food-hanoi-11",
+        "name": "MẸT (Met 2)",
+        "subtitle": "관광객용 베트남 요리",
+        "area": "hanoi",
+        "menu": "가정식·요리",
+        "starred": true,
+        "badges": [
+          "예비"
+        ],
+        "rating": "",
+        "photo": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9THXY0KrVQMKLUqcle1tOzES6Y8xpBqPIiqaMsdW2b-M5KQqziqGeeDmVU3WZ0H3AdwD-wSeafFFslDyHiI0SdDFUdaeImu88H58PGz7x3rfnH1OzW6OcSWR3vbrSYZd-Yyvynp=w400-h533-k-no",
+        "desc": "예비 · 리뷰 부풀리기 정황 · 비 오는 날·채식용 · 요리 90~125k 구글지도",
+        "mapUrl": "https://www.google.com/maps/place/M%E1%BA%B8T+Vietnamese+Restaurant+%26+Vegetarian+Met+2/@21.0335552,105.8463141,16.42z/data=!4m6!3m5!1s0x3135ab2c7beb29ad:0xa0c930717b21b67a!8m2!3d21.0327784!4d105.850361!16s%2Fg%2F11szbz_z8y"
+      },
+      {
+        "id": "panel-food-hanoi-12",
+        "name": "분리에우 Hàng Bạc",
+        "subtitle": "논게 국수",
+        "area": "hanoi",
+        "menu": "국수·당면",
+        "starred": false,
+        "badges": [
+          "예비"
+        ],
+        "rating": "",
+        "photo": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QtRjKdIuLMuErLF9_S0GnPDGjImaQiNtRZ85aoBTyHZPbET5m9IXX6IErDFYo4EjCPdplwDlm-9ZnZNsSv2wexWQJhl0XluRQ8mDOnZxJnAup_lDNs5m-0Dt5H6reV56K--4CiF7nMh_CD=w400-h533-k-no",
+        "desc": "예비 · 리뷰 대부분 2017~18년 · 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Bun+rieu+cua+11+Hang+Bac+Hanoi"
+      },
+      {
+        "id": "panel-food-hanoi-13",
+        "name": "반미 Bà Dần",
+        "subtitle": "동네 반미",
+        "area": "hanoi",
+        "menu": "반미",
+        "starred": false,
+        "badges": [
+          "예비"
+        ],
+        "rating": "",
+        "photo": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QWUnEA88phLogOcesiu1bNKMQi0u2Vdk5DU9E79iAHAOqApAxPr3WKKP5KmlVZVfBjPDyJl3J_ijIypwnsLSyH3Z9Q2obAXzc4oQ5pYXf5SmwfceawRNIcndacNMidV7-YdJn_E98G5Rn9=w400-h533-k-no",
+        "desc": "예비 · 1979년 · 현지인 위주 · 20~30k 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Banh+mi+Ba+Dan+34+Lo+Su+Hanoi"
+      },
+      {
+        "id": "panel-food-hanoi-14",
+        "name": "분옥 응우오이 (Bún ốc nguội)",
+        "subtitle": "고둥 국수",
+        "area": "hanoi",
+        "menu": "국수·당면",
+        "starred": false,
+        "badges": [
+          "예비"
+        ],
+        "rating": "",
+        "photo": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RQL7efxe8O3axq7vlu18YHz8zIIxKjvz5c16D1ZyDjxzn2J2wHWzJSlfDAebd-FYuo2ySriXyU2MBVT-zYa626L7JKMRNlVkdv60LUIgsmHCgg2HsabhFI01smA49d5vlKJ4n5=w400-h533-k-no",
+        "desc": "예비 · 현지 노년층 · 일찍 품절 · 35~40k 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Bun+oc+nguoi+1+Hang+Chieu+Hanoi"
+      }
+    ],
+    "cafes": [
+      {
+        "id": "panel-cafe-tamcoc-1",
+        "name": "Tam Coc Pet Coffee",
+        "subtitle": "펫카페 · 호숫가",
+        "area": "tamcoc",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "📅 일정 포함"
+        ],
+        "rating": "",
+        "photo": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RWUEHSNJZZg7DyBdb-WJjhOY_NSQwtZxUlbNgYL09WoymWcU88BSRt7BhcnU6EquDIU0rGoOgeFYKLj_2YXfoOpAsSVFKcYq10O91WYUkJruj_vQRdu6KLHItUj412Kd7l0v_1J3YM1xbJ=w400-h533-k-no",
+        "desc": "📅 DAY 2 13:30 · 4.8 (363) · 강아지·고양이·오리 먹이주기 · 19:00 마감 · 가격 미확인 구글지도",
+        "mapUrl": "https://www.google.com/maps/place/Tam+Coc+Pet+Coffee/@20.2175929,105.927524,14.83z/data=!4m15!1m8!3m7!1s0x313679f0d9f25fd3:0x2df5442da5a00929!2zSG9hIEx1LCDri4zruYgg67Kg7Yq464Ko!3b1!8m2!3d20.2676067!4d105.9582372!16zL20vMDdtMjNm!3m5!1s0x31367ba262bd795b:0x5de5cc658e19a790!8m2!3d20.2248671!4d105.9167496!16s%2Fg%2F11xhbjc1nv"
+      },
+      {
+        "id": "panel-cafe-tamcoc-2",
+        "name": "Crispy Bread & Vegan Food",
+        "subtitle": "항무아 입구",
+        "area": "tamcoc",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "특색"
+        ],
+        "rating": "",
+        "photo": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TIW3M0QmmrATKN7Jkt3WK7apJkAGOd0ltIjGckN6zqU9-rY8o5Nl81hOqmp8cCLoYikQHf6ytb7TwLCbmmh48RXjLCOdWP0scUwUOxTMsPBpLvsDtaRBICUIxu56TVlVh7jqU=w400-h533-k-no",
+        "desc": "📅 DAY 2 17:30 · 4.8 (166) · 정보 일부 불확실 · 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Crispy+Bread+Vegan+Food+Hang+Mua+Khe+Ha"
+      },
+      {
+        "id": "panel-cafe-tamcoc-3",
+        "name": "+ Xanh Coffee",
+        "subtitle": "정원 카페",
+        "area": "tamcoc",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "로컬"
+        ],
+        "rating": "",
+        "photo": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RPZ-wjJuNYEh0ARbHmW0_EFawVkzm-5pA5z3tW724ntJ5s_HOJgNLEBaVXmg1ArkYZEJnqRI8fyB-5q_PgsnBuhG09h8qIO9je-RK19fWbyyAuR_N7denJOmuNEd0l4wzxwXO3ZHZff3Q=w400-h533-k-no",
+        "desc": "DAY 3 오전 후보 · 5.0 (1,075) · 일요일 휴무, 금요일 시간 확인 · 현금 · 45k 구글지도",
+        "mapUrl": "https://www.google.com/maps/place/%2B+Xanh+Coffee/@20.2152461,105.9350059,17.68z/data=!4m15!1m8!3m7!1s0x313679f0d9f25fd3:0x2df5442da5a00929!2zSG9hIEx1LCDri4zruYgg67Kg7Yq464Ko!3b1!8m2!3d20.2676067!4d105.9582372!16zL20vMDdtMjNm!3m5!1s0x31367bb22df5bee3:0x73e9d7516ed4da62!8m2!3d20.2146431!4d105.9373035!16s%2Fg%2F11j2xf585h"
+      },
+      {
+        "id": "panel-cafe-tamcoc-4",
+        "name": "Brick Coffee Shop",
+        "subtitle": "벽돌 2층집",
+        "area": "tamcoc",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "로컬"
+        ],
+        "rating": "",
+        "photo": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TweSJ1luqe0LpyItEZxEEjP_TAGrZhppi72IHKCpGDucg1mEMq0H9t_oztHmLn5VuiRPs8JoQU5BKIniWpA95SrJ833GnQczMrznds6NR1VrcBkBl-gyBBVjgLZwBU95d8okmk=w400-h533-k-no",
+        "desc": "DAY 3 오전 대안 · 4.9 (1,676) · 에그커피가 덜 달아요 · 에그커피 약 70k 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Brick+Coffee+Shop+Tam+Coc+Ninh+Binh"
+      },
+      {
+        "id": "panel-cafe-tamcoc-5",
+        "name": "COCO.A Cafe",
+        "subtitle": "강·논 뷰",
+        "area": "tamcoc",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "뷰 카페"
+        ],
+        "rating": "",
+        "photo": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qva7FSHAITwI6O7PjCjB0U7abLgXA1pbXcvJRc00HRyXZTSNZzD1i_rk1YeshhpGRPnFb-u_IsKa6qQdoYTJwuugk_lcz7bntRyjYrgC1MqcoF1gMAPafLnBdGZcjujhDTVORcgyytfew=w400-h533-k-no",
+        "desc": "DAY 3 오전 대안 · 4.7 (1,058) · 위치 확인 필요 · 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=COCO.A+Cafe+Tam+Coc+Ninh+Binh"
+      },
+      {
+        "id": "panel-cafe-tamcoc-6",
+        "name": "Bie's Cafe",
+        "subtitle": "골목 가족형",
+        "area": "tamcoc",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "로컬"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "4.9 (674) · 조용한 야외석 · 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Bie%27s+Cafe+Food+Drink+Tam+Coc"
+      },
+      {
+        "id": "panel-cafe-hanoi-1",
+        "name": "Café Đinh",
+        "subtitle": "2층 호수뷰",
+        "area": "hanoi",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "뷰 카페"
+        ],
+        "rating": "",
+        "photo": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QoTnIq_C9150mdeQN1FTENKgtFP7w9_ZMABG2MXbt-ZEB50GYUw2Ws8teE_5SXoYo2q9Db7-l0aLvztryAkZXowH0dzYccc_Pd0Lqv_wXS3f9InYD5c6W_pt1v6X0El3ssyXRLqOnoLkXy=w400-h533-k-no",
+        "desc": "📅 DAY 3 17:00 · 4.6 (4,847) · 1987년 · 간판 없음 · 흡연 있음 · 25~30k 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Cafe+Dinh+13+Dinh+Tien+Hoang+Hanoi"
+      },
+      {
+        "id": "panel-cafe-hanoi-2",
+        "name": "Cafe Phố Cổ",
+        "subtitle": "숨은 카페 · 옥상 호수뷰",
+        "area": "hanoi",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "뷰 카페"
+        ],
+        "rating": "",
+        "photo": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q44RMACTjNSrFATadS01Dj5FpPbuIK3xaGWpFm-yvwSCTTC-Q5ft7lvEspYkgJ_aZ2RlNp2_wX_YmESlctoUz3J7fKmunzsjqqWwZXTNsuGYzKxSCaJR3VHpdQcl6Ve28ZOx9o3LL3e884=w400-h533-k-no",
+        "desc": "📅 DAY 4 08:45 · 4.3 (3,197) · 계단 가파름 · 40~60k 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Cafe+Pho+Co+11+Hang+Gai+Hanoi"
+      },
+      {
+        "id": "panel-cafe-hanoi-3",
+        "name": "Hoa Xa Cafe",
+        "subtitle": "롱비엔역 철도 카페",
+        "area": "hanoi",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "뷰 카페"
+        ],
+        "rating": "",
+        "photo": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TvZ-QCWcO_Jgvl0jYHuHSBuol-tWa5dxMckXj7yMI4QQY77nADFmtv0-pvX7zhy1UY23wcPlo6rifkguoU_wjf0mauEsIvs07ShaFu-rurU-9aa3fRz3mzLC73iaC43JGdk_R9YKLR30qI=w400-h533-k-no",
+        "desc": "📅 DAY 4 16:00 · 선로·철교 뷰 · 열차 시간은 직원에게 · 35~60k 구글지도",
+        "mapUrl": "https://www.google.com/maps/place/Hoa+Xa+Cafe/@21.0375758,105.8469089,16.42z/data=!4m6!3m5!1s0x3135ab6f612039c5:0xfe39ce721a5392dc!8m2!3d21.0399798!4d105.8501976!16s%2Fg%2F11kpkz3wgm"
+      },
+      {
+        "id": "panel-cafe-hanoi-4",
+        "name": "카페 지앙 (Café Giảng)",
+        "subtitle": "에그커피 원조",
+        "area": "hanoi",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "로컬"
+        ],
+        "rating": "",
+        "photo": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RURpm1M71s6QlDuDtJWhXSQ-Gin9znzmfeRHyi5tCr_5HJ-nfsdWLsKeMBX0z82ql79wxqVik-iRE3w_POJHfqck-glRIJ8j0WUJosJ4gy_0IK7fd6Dyhz1x8PDkmca2JBzYkBfTmlD-aT=w400-h533-k-no",
+        "desc": "DAY 3 17:00 대안 · 4.4 (1.7만) · 1946년 · 붐빔 · 35~50k 구글지도",
+        "mapUrl": "https://www.google.com/maps/place/%EC%B9%B4%ED%8E%98+%EC%A7%80%EC%95%99/@21.0335552,105.8463141,16.42z/data=!4m6!3m5!1s0x3135abc0ee85335d:0xfca3408ac50e7363!8m2!3d21.0334664!4d105.854518!16s%2Fg%2F11bxg4n3g3"
+      },
+      {
+        "id": "panel-cafe-hanoi-5",
+        "name": "Cà phê Lâm",
+        "subtitle": "1950년대 동네 카페",
+        "area": "hanoi",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "로컬"
+        ],
+        "rating": "",
+        "photo": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TgROxvVOXT7eMJ-cEcJxLToP4qfyMeDLj17ddgDwkCsku1nngJzjdg7EbiA_aNnGqlhcTtp5B9IwnFn7FebXO-wZpMQGtRFAL6hIzIN_8VcknUfgS3TKqGgbhXEYeij2tHHv5-F59f8JNy=w400-h533-k-no",
+        "desc": "DAY 4 오전 대안 · 4.3 (1,055) · 화가 그림 · 노년층 단골 · 약 25k 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ca+phe+Lam+60+Nguyen+Huu+Huan+Hanoi"
+      },
+      {
+        "id": "panel-cafe-hanoi-6",
+        "name": "블랙버드 커피",
+        "subtitle": "스페셜티",
+        "area": "hanoi",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "특색"
+        ],
+        "rating": "",
+        "photo": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Ta0kHVE5jgJW8ffQgO4kxQb6R8MJw0ra-4qsuYzUD-_X-kxyRzfGr51BppetErZmC8CgqRde8arDExzxRpdSh6WHSmUu-0kffqDyyrYRa47t8-eUgVqb1jLdbxX9q9bk2oyZy4lgVCLJFj=w400-h533-k-no",
+        "desc": "4.7 (1,206) · 하노이 최고 커피라는 평 · 좁음 · 50~80k 🔮 구글지도",
+        "mapUrl": "https://www.google.com/maps/place/%EB%B8%94%EB%9E%99%EB%B2%84%EB%93%9C+%EC%BB%A4%ED%94%BC/@21.0332602,105.8437989,16.66z/data=!4m6!3m5!1s0x3135ab4ceeff3cbb:0xca4f0cd2de5c07dc!8m2!3d21.0303182!4d105.8485126!16s%2Fg%2F11f62dzqyq"
+      },
+      {
+        "id": "panel-cafe-hanoi-7",
+        "name": "Serein Cafe",
+        "subtitle": "철교 정면 옥상",
+        "area": "hanoi",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "뷰 카페"
+        ],
+        "rating": "",
+        "photo": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Ru7m8mPgd6x98rQt2nglLWCni7A0tQ5L1Lk4KNc3oKd9-ZU84R5ChBRV9XSLNMxKmpAI6oEAByvXFxna_Fq82xacBoW9JCuPk49nF5Z-5N3EvFsBag1gE-OGSGbqNsLAxSlrndkn1j2nin=w400-h533-k-no",
+        "desc": "DAY 4 16:00 대안 · 4.0 (1,023) · 나선계단 · 40~115k 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Serein+Cafe+Lounge+Long+Bien+Hanoi"
+      },
+      {
+        "id": "panel-cafe-hanoi-8",
+        "name": "성당 앞 짜짠 노점",
+        "subtitle": "길거리 레몬티",
+        "area": "hanoi",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "길거리"
+        ],
+        "rating": "",
+        "photo": "",
+        "desc": "이동 중 아무 때나 · 플라스틱 의자 수다 문화 · 가격 먼저 확인 · 약 25k 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Tra+chanh+Nha+Tho+Hanoi"
+      },
+      {
+        "id": "panel-cafe-hanoi-9",
+        "name": "Loading T",
+        "subtitle": "1930년대 빌라",
+        "area": "hanoi",
+        "menu": "",
+        "starred": false,
+        "badges": [
+          "예비"
+        ],
+        "rating": "",
+        "photo": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QW1dE8P-x5peJ0MNPCN3158FjuFw94iUfCRB8RXq35MQMmv-_K3jqDrdJEqYxiykFK1hEyClMvSZtm5tOGWPMMDxRfmYNPhg-HGoKSLp2zeSgpX-3HOgbOv0p4v-QfcWzw2_hNmfuNmSc=w400-h533-k-no",
+        "desc": "예비 · 4.7 (1,788) · 영업시간 확인 필요 · 약 50k 구글지도",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Loading+T+Cafe+8+Chan+Cam+Hanoi"
+      },
+      {
+        "id": "panel-cafe-hanoi-10",
+        "name": "giao mùa",
+        "subtitle": "가우디풍 루프탑",
+        "area": "hanoi",
+        "menu": "",
+        "starred": true,
+        "badges": [
+          "예비"
+        ],
+        "rating": "",
+        "photo": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QVcHZlRY8ObpS51DiFNjPGyCRNbjKdoZdxDB0-bpNGNmQDgM8PrC9X2fvV3BdW-iGbWDvci4MV7feQV2zl7V25JrnEHZw1XIIIScApX4acEwfttYFZRyTxNMgleZuot1M82lWlrvAnlYQ9=w400-h533-k-no",
+        "desc": "예비 · 평점 미확인 · 영업 07~14시일 수 있음 · 50~80k 구글지도",
+        "mapUrl": "https://www.google.com/maps/place/giao+m%C3%B9a/@21.0335552,105.8463141,16.42z/data=!4m6!3m5!1s0x3135ab006b29195d:0xf0770d2ca11cea5e!8m2!3d21.0313635!4d105.8541202!16s%2Fg%2F11xv9rk2z3"
+      }
+    ]
+  },
+  "stays": [
+    {
+      "id": "stay-1",
+      "name": "🏨 선샤인 홈스테이 (Tam Coc Sunshine Homestay)",
+      "status": "✅ 확정",
+      "note": "조식 포함 · 무료취소 ~11/30 23:59 · 수영장·루프톱 · 호스트 Nga · WhatsApp +84 98 266 74 63",
+      "specs": {
+        "지역": "닌빈 · 땀꼭",
+        "예약번호 (아고다)": "1793633916",
+        "호스트 (WhatsApp)": "Nga · +84 98 266 74 63",
+        "체크인": "12/2 (수) 14:00",
+        "체크아웃": "12/4 (금) 12:00",
+        "객실": "가든뷰 더블룸",
+        "혜택": "조식 포함",
+        "평점": "Booking 9.8 · Agoda 9.7 · Google 5.0",
+        "🚲 자전거": "무료 ✅",
+        "✈️ 공항 픽업": "1,100,000 VND ✅ 톨비 포함"
+      },
+      "url": "https://wa.me/84982667463"
+    },
+    {
+      "id": "stay-2",
+      "name": "🏨 Astoria Hanoi Hotel & Travel",
+      "status": "✅ 확정 · 일정 반영",
+      "note": "자동결제 12/1 · 무료취소 ~12/2 23:59 · 16A 비슷한 이름 숙소 주의",
+      "specs": {
+        "지역": "하노이 · 호안끼엠",
+        "예약번호 (아고다)": "1794125771",
+        "체크인": "12/4 (금) 14:00",
+        "체크아웃": "12/5 (토) 12:00",
+        "객실": "Suite Balcony with City View (35㎡)",
+        "혜택": "케이블 TV · 익스프레스 체크인 · 조식 없음",
+        "평점": "Booking 9.3 · Agoda 9.0",
+        "🚲 자전거": "-"
+      },
+      "url": "tel:+84989886824"
+    }
+  ],
+  "tips": [
+    {
+      "title": "✈️ 항공권 (비엣젯 · 왕복)",
+      "table": [
+        [
+          "구분",
+          "편명",
+          "출발",
+          "도착"
+        ],
+        [
+          "가는 편 12/2 (수)",
+          "VJ961",
+          "11:05 인천 T1",
+          "14:10 노이바이 T2"
+        ],
+        [
+          "오는 편 12/6 (일)",
+          "VJ960",
+          "01:45 노이바이 T2",
+          "07:55 인천 T1"
+        ]
+      ],
+      "items": [
+        "현지 시각 기준 · 한국이 2시간 빠름",
+        "기내식·무료 위탁 수하물 미포함 — 필요하면 사전 구매 (공항은 더 비쌈)",
+        "오는 편은 12/5(토) 밤 22:45 전후 공항 도착 필요 → 22:00 구시가지 출발"
+      ]
+    },
+    {
+      "title": "🚗 노이바이 T2 → 땀꼭 (약 120km)",
+      "table": [
+        [
+          "수단",
+          "가격 (VND)",
+          "비고"
+        ],
+        [
+          "Grab 4인승",
+          "1,124,240",
+          "11/7 앱 견적 · 승차 P1/P7"
+        ],
+        [
+          "Xanh SM (Green SM)",
+          "1,218,000",
+          "+통행료(톨게이트 4곳)"
+        ],
+        [
+          "숙소 픽업 ✅ 확정",
+          "1,100,000",
+          "톨비·기타요금 포함 · T2 도착장 미팅"
+        ],
+        [
+          "미터 택시 흥정",
+          "150~200만",
+          "T2 4번 차선"
+        ],
+        [
+          "리무진 밴 합승",
+          "1인 25~30만",
+          "T2 정차 확인 필요"
+        ]
+      ],
+      "items": []
+    },
+    {
+      "title": "💱 환율 · 결제",
+      "table": [],
+      "items": [
+        "환율: 1 VND ≈ 0.055원 (1,000동 ≈ 55원)",
+        "식당·마사지·통행료 대부분 현금 · 카드 수수료 3% 붙는 곳 있음",
+        "도착 시 공항 VPBank ATM 에서 닌빈 이틀치 현금까지 준비 (땀꼭엔 VPBank 없음 · 아래 🏧 ATM 참고)",
+        "시차 −2시간 · 전압 220V (한국 플러그 대부분 사용 가능)"
+      ]
+    },
+    {
+      "title": "🏧 ATM 현금 출금 — VPBank가 무료",
+      "table": [
+        [
+          "은행 ATM",
+          "현지 ATM 수수료",
+          "1회 한도"
+        ],
+        [
+          "VPBank ✅",
+          "무료 (외국 카드)",
+          "최대 1,000만₫ (기기 따라 500만₫)"
+        ],
+        [
+          "ACB",
+          "무료 후기 있음",
+          "300만₫"
+        ],
+        [
+          "TPBank ❌",
+          "약 3.3% (2025년 중반부터 유료)",
+          "200~500만₫"
+        ],
+        [
+          "BIDV · Vietcombank 등 ❌",
+          "건당 약 3~7만₫",
+          "200~500만₫"
+        ],
+        [
+          "카드",
+          "카드사 수수료 면제",
+          "비고"
+        ],
+        [
+          "토스뱅크",
+          "월 5회 또는 US$700 까지 (먼저 닿는 쪽)",
+          "외화통장을 해외 인출 계좌로 지정 · 매월 1일~말일(한국 시각) · 초과 시 1%+US$3 · 현지 ATM 수수료는 면제 안 되고 US$700 한도에 포함 (토스뱅크 공식, 2026.9 심의)"
+        ],
+        [
+          "트래블로그",
+          "외화 하나머니 출금 시 면제",
+          "한도 넉넉 → 주력 · 현지 ATM 수수료는 별도 (하나카드 공식)"
+        ],
+        [
+          "트래블월렛",
+          "월 약 US$500까지",
+          "초과 시 2% (블로그 기준)"
+        ],
+        [
+          "위치",
+          "VPBank ATM",
+          "메모"
+        ],
+        [
+          "노이바이 T2",
+          "입국장 1층 서쪽 윙 · 세관 지나 출구 나와 오른쪽 끝 환전소 근처",
+          "2023년 후기 기준 · 픽업 기사 미팅 전에 들르기 🗺️ 지도"
+        ],
+        [
+          "땀꼭",
+          "❌ 없음 (TPBank만 있음, 유료)",
+          "→ 닌빈 이틀치 현금은 공항에서 뽑아 두기"
+        ],
+        [
+          "닌빈 시내",
+          "91 Lê Hồng Phong, Đông Thành · 24시간",
+          "땀꼭에서 그랩 약 15분 🗺️ 지도"
+        ],
+        [
+          "호아루",
+          "925 Đại Cồ Việt · 24시간",
+          "짱안·호아루 올드타운 가는 날 들르기 🗺️ 지도"
+        ],
+        [
+          "하노이 Astoria",
+          "8 Lê Thái Tổ, Hàng Trống (호안끼엠 호수 서쪽) · 24시간",
+          "숙소(16 Ngõ Huyện)에서 도보 약 5~7분 🗺️ 지도"
+        ]
+      ],
+      "items": []
+    },
+    {
+      "title": "📱 호출 앱",
+      "table": [],
+      "items": [
+        "Grab : 공항→땀꼭 1,124,240(11/7 견적) · 이번엔 숙소 픽업 1,100,000 확정 이라 그랩 불필요 · 해외카드 등록 가능",
+        "Xanh SM (앱스토어 이름 Green SM): 이 구간은 Grab보다 비쌈 · 해외카드 안 될 수 있음",
+        "Be : 오토바이는 저렴, 장거리 배차 불확실 · Bolt : 베트남 미서비스",
+        "출국 전 베트남 eSIM 활성화"
+      ]
+    },
+    {
+      "title": "🌤️ 12월 날씨 · 일몰",
+      "table": [],
+      "items": [
+        "15~22℃ 선선 · 흐리거나 이슬비 가능 → 바람막이",
+        "일몰 약 17:15 (항무아·롱비엔 다리)",
+        "12월 땀꼭은 추수 후라 논이 비어 있음 → 보트는 짱안"
+      ]
+    },
+    {
+      "title": "💆 마사지 · 팁",
+      "table": [],
+      "items": [
+        "땀꼭 : Trần Hằng Spa (4.9 · 아로마 60분 300k) · Tam Coc Lotus Spa (4.9) · Sunflower Spa (Sweet Home 근처)",
+        "하노이 저가 : Toan Phat 시각장애인 안마 (95 Hàng Buồm · blind therapist 지정 , 꺾기 거절) · Brendan Spa (90분 300k)",
+        "발마사지만: NAP Spa · Sen Vang Spa (200k~)",
+        "팁: 1인 30~100k 현금 · 하노이는 \"tip included?\" 먼저 확인"
+      ]
+    },
+    {
+      "title": "🚂 기찻길 마을 팁",
+      "table": [],
+      "items": [
+        "공식 시간표 없음 · 2026년부터 운행 감소 · 저녁 19:00~21:30에 많음",
+        "선로변 카페에 들어가 음료 주문 후 관람 · 선로 진입 금지",
+        "도착하면 카페 직원에게 열차 시간 먼저 확인"
+      ]
+    },
+    {
+      "title": "☎️ 숙소 연락처",
+      "table": [],
+      "items": [
+        "땀꼭 선샤인 홈스테이 — 호스트 Nga · 전화/WhatsApp +84 98 266 74 63 (12/2 공항 픽업 담당) · WhatsApp 열기",
+        "Astoria Hanoi Hotel & Travel — +84 989 886 824",
+        "WhatsApp 연동 완료 — 픽업 기사·미팅 안내는 Nga 번호로 받아요"
+      ]
+    },
+    {
+      "title": "🏨 숙소 정리 체크리스트",
+      "table": [],
+      "items": [
+        "✅ 8곳 무료취소 완료 (2026-11-14 아고다 · 수수료 0원) — 닌빈 6곳(탐 콕 스위트 홈 · 리스 · Elegance · Victoria · Sunflower · Center Luxury) + 하노이 2곳(Delica · Graffiti)",
+        "✅ 확정 2곳 — 땀꼭 선샤인 2박(1793633916 · 조식 · 무료취소 ~11/30 23:59) · 하노이 Astoria 1박(1794125771 · 자동결제 12/1 · 무료취소 ~12/2 23:59)",
+        "✅ 공항 픽업 확정 — 땀꼭 선샤인 1,100,000 VND (톨비·기타요금 포함) · 12/2(수) VJ961 14:10 T2 도착장 미팅 · WhatsApp 기사 안내 연동 · 호스트 Nga +84 98 266 74 63",
+        "⬜ 땀꼭 선샤인 유지 vs 추가 후보 결정 (무료취소 ~11/30 23:59)",
+        "⬜ Astoria 예약 주소 16번지 확인",
+        "⬜ 하노이 레이트 체크아웃 문의 (12/5 밤 비행기 · 12:00 체크아웃)"
+      ]
+    },
+    {
+      "title": "🧳 출발 전 체크리스트",
+      "table": [],
+      "items": [
+        "위탁 수하물 필요 시 사전 구매",
+        "✅ 공항 → 땀꼭 이동 예약 완료 (선샤인 픽업 1,100,000 VND) — 출발 전 호스트 Nga에게 WhatsApp으로 기사·미팅 재확인",
+        "베트남 eSIM · 현금 준비 · Grab 앱에 카드 등록",
+        "바람막이 · 편한 운동화 (항무아 계단 500개)"
+      ]
+    }
+  ]
+}
