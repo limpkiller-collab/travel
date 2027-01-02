@@ -155,7 +155,7 @@ function renderSchedule() {
           const isDone = state.done.includes(it.id);
           return `<div class="check-item${isDone ? ' is-done' : ''}${openItems.has(it.id) ? ' open' : ''}" data-item-id="${it.id}">
             <div class="ci-row">
-              <label class="ci-hit"><input type="checkbox" class="ci-box" data-done-id="${it.id}" aria-label="완료: ${it.title}" ${isDone ? 'checked' : ''}></label>
+              <label class="ci-hit"><input type="checkbox" class="ci-box" data-done-id="${it.id}" aria-label="완료: ${it.title.replaceAll('"', '&quot;')}" ${isDone ? 'checked' : ''}></label>
               <div class="ci-main" data-toggle-detail="${it.id}">
                 <div class="ci-top">
                   ${it.time ? `<span class="ci-time">${it.time}</span>` : ''}
