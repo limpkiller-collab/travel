@@ -49,7 +49,10 @@ export function createDayMapManager() {
     }
 
     maps.set(containerId, map);
-    setTimeout(() => map.invalidateSize(), 120);
+    setTimeout(() => {
+      // A re-render may already have replaced this map
+      if (maps.get(containerId) === map) map.invalidateSize();
+    }, 120);
   }
 
   function invalidateAll() {

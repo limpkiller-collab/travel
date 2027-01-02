@@ -94,6 +94,9 @@ export function renderSpendPanel({
     ...(tripData.days || []).map((d) => ({ v: String(d.day), label: `DAY ${d.day}` })),
   ];
   const catTabs = ['all', '식비', '카페·간식', '교통', '숙박', '항공', '입장료', '마사지', '쇼핑', '기타'];
+  cats.forEach((c) => {
+    if (!catTabs.includes(c)) catTabs.push(c);
+  });
 
   container.innerHTML = `
     <div class="toolbar">
