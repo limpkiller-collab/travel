@@ -217,15 +217,15 @@
     "revisitIntent": null,
     "oneLineReview": "",
     "dataCompleteness": "partial",
-    "dataNote": "숙소는 동행 회사 부담(0원) · 현지 경비가 이탈리아 2023 값과 같아 확인 필요",
+    "dataNote": "숙소는 동행 회사 부담(0원) · 현지 경비 미기록",
     "costBasisNote": "2025년 이전 교통비(항공+현지 장거리 교통) 기준",
     "expense": {
-      "total": 3893109,
+      "total": 2270600,
       "flight": 2270600,
       "hotel": 0,
-      "etc": 1587869,
+      "etc": null,
       "partial": true,
-      "note": "숙소는 동행 회사 부담(0원) · 현지 경비가 이탈리아 2023 값과 같아 확인 필요"
+      "note": "숙소는 동행 회사 부담(0원) · 현지 경비 미기록"
     },
     "url": "https://docs.google.com/spreadsheets/d/117YMBvl0dv0htleTRipXuQ3Ave4yD-k4UTGe98wbveY/edit?gid=1383980815#gid=1383980815",
     "linkLabel": "기록 ↗"
