@@ -121,14 +121,13 @@ export function renderSpendPanel({
 
     <div class="spend-kpis">
       <div class="kpi-box">
-        <span>총 사용액 (원화 환산)</span>
+        <span>총 사용액</span>
         <b>${fmtW(totalSpent)}</b>
         <small>사전결제 ${fmtW(prepaidSpent)} 포함</small>
       </div>
       <div class="kpi-box">
         <span>현장 사용액</span>
         <b>${fmtW(onsiteSpent)}</b>
-        <small>사전결제 제외</small>
       </div>
       <div class="kpi-box">
         <span>예산 대비 사용률</span>

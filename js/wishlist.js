@@ -9,7 +9,7 @@ const fmtMan = (n) => {
 };
 
 const PRIORITY_ORDER = { 높음: 0, 보통: 1, 낮음: 2 };
-export const WISH_EMPTY = '아직 등록한 곳이 없습니다. 가고 싶은 곳을 추가하면 지도와 함께 여기에 표시됩니다.';
+export const WISH_EMPTY = '아직 등록한 곳이 없습니다.';
 const STATUS_CYCLE = ['위시', '예정', '다녀옴'];
 
 export function estimateWishCost(item, globalRegionMedianMap) {
@@ -18,7 +18,6 @@ export function estimateWishCost(item, globalRegionMedianMap) {
     return {
       ok: false,
       label: '추정 불가',
-      detail: reg ? `${item.region} 표본 부족 (n=${reg.n})` : '표본 부족',
     };
   }
   const est = reg.medianDaily * item.expectedDays;
@@ -26,7 +25,6 @@ export function estimateWishCost(item, globalRegionMedianMap) {
     ok: true,
     amount: est,
     label: `약 ${fmtMan(est)}`,
-    detail: `${item.region} 1일 중앙값 ${Math.round(reg.medianDaily / 1000).toLocaleString()}천원 × ${item.expectedDays}일 (n=${reg.n})`,
   };
 }
 
@@ -95,10 +93,9 @@ export function renderWishlist({
               <div class="wish-specs">
                 <div><b>${w.bestSeason || '—'}</b>적정 계절</div>
                 <div><b>${w.expectedDays ? w.expectedDays + '일' : '—'}</b>예상 기간</div>
-                <div title="${est.detail}"><b>${est.label}</b>예상 경비</div>
+                <div><b>${est.label}</b>예상 경비</div>
               </div>
               ${dateStr ? `<div class="wish-date">예정 일정: ${dateStr}</div>` : ''}
-              <div class="wish-est-note">${est.detail}</div>
             </div>`;
           })
           .join('')}
@@ -126,7 +123,6 @@ export function renderWishlist({
           )
           .join('')}
       </div>
-      <div class="wish-hint">예상 경비는 해당 지역 1일 경비 중앙값(부분 기록 제외)으로 자동 계산됩니다 · 상태 버튼 클릭 시 지도·요약 반영을 미리 볼 수 있습니다</div>
     </div>
     ${bodyHtml}
   `;

@@ -6,7 +6,7 @@ import {
   nightsOf,
   tripStatus,
 } from './stats.js';
-import { estimateWishCost, renderWishlist, WISH_EMPTY } from './wishlist.js?v=2';
+import { estimateWishCost, renderWishlist, WISH_EMPTY } from './wishlist.js?v=3';
 import { createMapController } from './map.js?v=2';
 import { createAuth, FIREBASE_CONFIG } from './auth.js?v=1';
 
@@ -184,8 +184,8 @@ function renderTripList(sel) {
         ${
           money
             ? `<div class="facts">
-                <div class="total"><b>${fmt(money.total)}${partial ? ' *' : ''}</b>${isPlan ? '예상 경비' : '총 경비'}</div>
-                <div><b>${fmt(money.flight)}</b>항공 ¹</div>
+                <div class="total"><b>${fmt(money.total)}</b>${isPlan ? '예상 경비' : '총 경비'}</div>
+                <div><b>${fmt(money.flight)}</b>항공</div>
                 <div><b>${fmt(money.hotel)}</b>숙소</div>
                 <div><b>${fmt(money.etc)}</b>기타 경비</div>
               </div>`
@@ -206,7 +206,7 @@ function renderStats(st) {
       { v: 'money', label: '돈' },
       { v: 'time', label: '시간' },
       { v: 'place', label: '장소' },
-      { v: 'taste', label: st.taste.hasRatings ? '취향' : '취향 (준비)' },
+      { v: 'taste', label: '취향' },
     ],
     statsTab,
     (v) => {
@@ -214,17 +214,6 @@ function renderStats(st) {
       renderStats(st);
     }
   );
-
-  const partialBanner = document.getElementById('partialNotice');
-  if (st.quality.excludedPartial.length) {
-    const names = st.quality.excludedPartial
-      .map((p) => `${p.title}’${p.year.slice(2)}(${p.note})`)
-      .join(' · ');
-    partialBanner.style.display = 'block';
-    partialBanner.innerHTML = `<b>데이터 품질 기준</b>: 부분 기록 <b>${st.quality.excludedPartial.length}건</b>을 경비 순위·평균·중앙값에서 기본 제외했습니다 (유효 표본 n=${st.quality.validCostCount}) — ${names}`;
-  } else {
-    partialBanner.style.display = 'none';
-  }
 
   const panel = document.getElementById('statsPanel');
   if (statsTab === 'money') renderMoneyTab(panel, st);
@@ -270,10 +259,10 @@ function renderMoneyTab(panel, st) {
     <div class="stats-grid">
       <div>
         <div class="chart-head">
-          <div class="chart-title">연도별 경비 (횟수·일수 병기)</div>
+          <div class="chart-title">연도별 경비</div>
           <div class="mini-chips" id="yMetricChips"></div>
         </div>
-        <div class="chart-sub">${METRIC_LABEL[yMetric]} 합계 · 전체 ${fmtMan(ySum)}</div>
+        <div class="chart-sub">${METRIC_LABEL[yMetric]} 합계 ${fmtMan(ySum)}</div>
         <div class="ybars">
           ${m.yearlyMoney
             .map(
@@ -295,7 +284,7 @@ function renderMoneyTab(panel, st) {
           <div class="mini-chips" id="dModeChips"></div>
         </div>
         <div class="chart-sub">
-          중앙값 <b>${fmtK(activeMed)}</b> · 평균 ${fmtK(activeMean)} (n=${activeList.length}, 부분 기록 제외)
+          중앙값 <b>${fmtK(activeMed)}</b> · 평균 ${fmtK(activeMean)}
         </div>
         <div class="dbars">
           ${
@@ -319,14 +308,13 @@ function renderMoneyTab(panel, st) {
         <div class="chart-head">
           <div class="chart-title">연도별 경비 구성 비중</div>
         </div>
-        <div class="chart-sub">항공 · 숙소 · 기타 비중 추이 (2026년부터 항공 분리 기준)</div>
         <div class="stack-list">
           ${m.yearlyMoney
             .filter((o) => o.shares)
             .map(
               (o) => `
-            <div class="stack-row${o.year === '2026' ? ' split-mark' : ''}">
-              <span class="stack-yr">${o.year}${o.year === '2026' ? ' *' : ''}</span>
+            <div class="stack-row">
+              <span class="stack-yr">${o.year}</span>
               <div class="stack-bar" title="항공 ${o.shares.flight.toFixed(0)}% · 숙소 ${o.shares.hotel.toFixed(0)}% · 기타 ${o.shares.etc.toFixed(0)}%">
                 <div class="sb-flight" style="width:${o.shares.flight}%"></div>
                 <div class="sb-hotel" style="width:${o.shares.hotel}%"></div>
@@ -341,7 +329,6 @@ function renderMoneyTab(panel, st) {
           <span><i class="sb-flight"></i>항공</span>
           <span><i class="sb-hotel"></i>숙소</span>
           <span><i class="sb-etc"></i>기타</span>
-          <span class="muted">* 2025년 이전은 교통비 통합, 2026년부터 항공 분리</span>
         </div>
       </div>
 
@@ -349,16 +336,15 @@ function renderMoneyTab(panel, st) {
         <div class="chart-head">
           <div class="chart-title">지역별 1일 경비 중앙값</div>
         </div>
-        <div class="chart-sub">다음 여행 예산 추정 기준 (표본 2건 이하는 표본 부족 표시)</div>
         <div class="kv-table">
           ${m.regionMedians
             .map(
               (r) => `
             <div class="kv-row">
-              <span><span class="rdot" style="background:${RCOLOR[r.region]}"></span> ${r.region} <small class="muted">(n=${r.n})</small></span>
+              <span><span class="rdot" style="background:${RCOLOR[r.region]}"></span> ${r.region}</span>
               <span class="kv-val">${
                 r.insufficient
-                  ? `<span class="muted">표본 부족 (n=${r.n})</span>`
+                  ? `<span class="muted">표본 부족</span>`
                   : `<b>${fmtK(r.medianDaily)}/일</b> <small class="muted">현지 ${r.medianLocalDaily ? fmtK(r.medianLocalDaily) : '—'}</small>`
               }</span>
             </div>`
@@ -375,12 +361,12 @@ function renderMoneyTab(panel, st) {
         <small>${m.mostExpensive ? fmtMan(m.mostExpensive.expense.total) : ''}</small>
       </div>
       <div class="rec-card">
-        <span class="rec-k">1일 경비 최고 (부분 제외)</span>
+        <span class="rec-k">1일 경비 최고</span>
         <b>${m.highestDaily ? `${m.highestDaily.t.title} ’${m.highestDaily.t.start.slice(2, 4)}` : '—'}</b>
         <small>${m.highestDaily ? fmtK(m.highestDaily.v) + '/일' : ''}</small>
       </div>
       <div class="rec-card">
-        <span class="rec-k">1일 경비 최저 (부분 제외)</span>
+        <span class="rec-k">1일 경비 최저</span>
         <b>${m.lowestDaily ? `${m.lowestDaily.t.title} ’${m.lowestDaily.t.start.slice(2, 4)}` : '—'}</b>
         <small>${m.lowestDaily ? fmtK(m.lowestDaily.v) + '/일' : ''}</small>
       </div>
@@ -443,8 +429,7 @@ function renderTimeTab(panel, st) {
       </div>
 
       <div>
-        <div class="chart-head"><div class="chart-title">출발월별 분포 (1~12월)</div></div>
-        <div class="chart-sub">출발월 기준 히스토그램 (n=${st.summary.doneCount})</div>
+        <div class="chart-head"><div class="chart-title">출발월별 분포</div></div>
         <div class="ybars month-bars">
           ${tm.monthlyDist
             .map(
@@ -462,7 +447,7 @@ function renderTimeTab(panel, st) {
 
     <div class="record-strip" style="margin-top:32px">
       <div class="rec-card">
-        <span class="rec-k">여행 간격 (n=${tm.gaps.length})</span>
+        <span class="rec-k">여행 간격</span>
         <b>중앙값 ${tm.medianGap != null ? Math.round(tm.medianGap) + '일' : '—'}</b>
         <small>평균 ${tm.avgGap != null ? Math.round(tm.avgGap) + '일' : '—'}</small>
       </div>
@@ -489,8 +474,7 @@ function renderPlaceTab(panel, st) {
   panel.innerHTML = `
     <div class="stats-grid">
       <div>
-        <div class="chart-head"><div class="chart-title">지역 분포 & 빈칸</div></div>
-        <div class="chart-sub">방문이 없는 지역은 위시리스트와 연결해 표시합니다</div>
+        <div class="chart-head"><div class="chart-title">지역별 방문 횟수</div></div>
         <div class="dbars">
           ${pl.regionDist
             .map(
@@ -504,8 +488,7 @@ function renderPlaceTab(panel, st) {
             .join('')}
         </div>
 
-        <div class="chart-head" style="margin-top:28px"><div class="chart-title">연도별 신규 vs 재방문 도시 비율</div></div>
-        <div class="chart-sub">처음 간 도시 vs 다시 간 도시 (시간순 누적 기준)</div>
+        <div class="chart-head" style="margin-top:28px"><div class="chart-title">연도별 신규·재방문 도시</div></div>
         <div class="stack-list">
           ${pl.newVsRevisitByYear
             .map(
@@ -529,7 +512,6 @@ function renderPlaceTab(panel, st) {
 
       <div>
         <div class="chart-head"><div class="chart-title">국가별 방문 횟수</div></div>
-        <div class="chart-sub">복수 국가 여행은 각 국가에 모두 집계</div>
         <div class="dbars">
           ${pl.countryRanking
             .map(
@@ -543,15 +525,15 @@ function renderPlaceTab(panel, st) {
             .join('')}
         </div>
 
-        <div class="chart-head" style="margin-top:28px"><div class="chart-title">도시별 방문 횟수 (상위)</div></div>
-        <div class="chart-sub">총 ${pl.cityRanking.length}개 도시 · 재방문 도시 강조</div>
+        <div class="chart-head" style="margin-top:28px"><div class="chart-title">도시별 방문 횟수 상위 10곳</div></div>
+        <div class="chart-sub">총 ${pl.cityRanking.length}개 도시</div>
         <div class="dbars">
           ${pl.cityRanking
             .slice(0, 10)
             .map(
               (c) => `
             <div class="dbar">
-              <span class="n">${c.city}${c.count >= 2 ? ' ★' : ''}</span>
+              <span class="n">${c.city}</span>
               <div class="track"><div class="fill" style="width:${(c.count / maxCity) * 100}%;background:${RHEX[c.region] || '#666'}"></div></div>
               <span class="v">${c.count}회</span>
             </div>`
@@ -569,7 +551,6 @@ function renderTasteTab(panel, st) {
     ? `<div class="stats-grid">
         <div>
           <div class="chart-head"><div class="chart-title">만족도 상위 여행</div></div>
-          <div class="chart-sub">n=${ta.ratedTrips.length}</div>
           <div class="kv-table">
             ${[...ta.ratedTrips]
               .sort((a, b) => b.satisfaction - a.satisfaction)
@@ -584,8 +565,7 @@ function renderTasteTab(panel, st) {
           </div>
         </div>
         <div>
-          <div class="chart-head"><div class="chart-title">경비 대비 만족도 & 재방문 의향</div></div>
-          <div class="chart-sub">1일 경비 vs 만족도 (부분 기록 제외)</div>
+          <div class="chart-head"><div class="chart-title">경비 대비 만족도와 재방문 의향</div></div>
           <div class="kv-table">
             ${ta.ratedTrips
               .filter((t) => !isPartial(t) && t.expense && t.expense.total > 0)
@@ -599,21 +579,18 @@ function renderTasteTab(panel, st) {
           </div>
         </div>
       </div>`
-    : `<div class="taste-placeholder">
-        <b>만족도·재방문 의향 입력 대기 중</b>
-        <p><code>data/trips.json</code>의 <code>satisfaction</code>(1~5)과 <code>revisitIntent</code>(다시 감 / 모르겠음 / 안 감)를 입력하면 만족도 분포, 경비 대비 만족도, 다시 갈 도시 통계가 자동으로 활성화됩니다.</p>
-      </div>`;
+    : `<div class="wish-empty">아직 입력한 만족도가 없습니다.</div>`;
 
   const styleBlock = ta.placeStyleTrips.length
     ? `<div style="margin-top:28px">
-        <div class="chart-head"><div class="chart-title">여행 스타일 지표 (장소 기록 보유 여행 한정)</div></div>
-        <div class="chart-sub">장소 개수가 기록된 ${ta.placeStyleTrips.length}건 기준 · 평균 일 ${ta.avgSpotsPerDay.toFixed(1)}곳 방문 · 맛집 비중 ${ta.avgFoodShare.toFixed(0)}% (과거 미기록 여행은 추정하지 않음)</div>
+        <div class="chart-head"><div class="chart-title">여행 스타일</div></div>
+        <div class="chart-sub">하루 평균 ${ta.avgSpotsPerDay.toFixed(1)}곳 · 맛집 비중 ${ta.avgFoodShare.toFixed(0)}%</div>
         <div class="kv-table">
           ${ta.placeStyleTrips
             .map(
               (o) => `<div class="kv-row">
                 <span>${o.t.emoji || ''} ${o.t.title} (${daysOf(o.t)}일)</span>
-                <span class="kv-val">일 평균 <b>${o.spotsPerDay.toFixed(1)}곳</b> · 맛집 비중 <b>${o.foodShare.toFixed(0)}%</b> <small class="muted">(총 ${o.totalSpots}곳)</small></span>
+                <span class="kv-val">하루 평균 <b>${o.spotsPerDay.toFixed(1)}곳</b> · 맛집 비중 <b>${o.foodShare.toFixed(0)}%</b> <small class="muted">(총 ${o.totalSpots}곳)</small></span>
               </div>`
             )
             .join('')}
@@ -721,15 +698,6 @@ function render() {
     summary: allStats.summary,
     today,
   });
-
-  const notes = [
-    '* 부분 기록(타이중 2026, 달랏 2024, 제주 2021)은 경비 순위·평균·중앙값 통계에서 기본 제외됩니다.',
-    '¹ 2021~2025 여행은 스프레드시트의 교통비(항공+현지 장거리 교통) 기준이며, 2026년부터 항공비가 분리됩니다.',
-    '경비는 지출 당시 환율로 원화 환산된 기준이며, 연도 간 비교 시 환율·물가 차이는 보정하지 않습니다. 2026년 이후 여행은 Firebase 기록과 실시간 동기화됩니다.',
-    '2021~2024 여행은 원본 시트에서 두 번 더해졌거나 빠진 항목을 바로잡아 총액과 항목 합을 맞췄습니다. 달랏 2024는 원본 경비를 확인하지 못해 그대로 두었습니다.',
-    '인원수(partySize) 예외 건이 최종 확정되기 전까지 1인당 경비 통계는 표시하지 않습니다.',
-  ];
-  document.getElementById('footnote').innerHTML = notes.join('<br>');
 }
 
 function applyFb(t, items) {

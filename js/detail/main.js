@@ -1,7 +1,7 @@
 import { createAuth } from '../auth.js?v=1';
 import { createFirebaseSync } from './firebase-sync.js?v=6';
 import { createDayMapManager } from './leaflet-map.js?v=4';
-import { budgetTotals, expKrw, fetchExchangeRate, fmtW, renderSpendPanel } from './expense.js?v=6';
+import { budgetTotals, expKrw, fetchExchangeRate, fmtW, renderSpendPanel } from './expense.js?v=7';
 import { esc, safeUrl, tmapLink } from './util.js?v=1';
 import { KINDS, placeFormHtml, priceText, readPlaceForm, removeEntry, toPlace } from './places.js?v=1';
 import { exportJson, mergeList, readImport } from './backup.js?v=1';
@@ -90,12 +90,12 @@ function renderHero() {
       <small>완료 ${doneCount}건</small>
     </div>
     <div class="s-chip">
-      <span>장소<i> 큐레이션</i></span>
+      <span>장소</span>
       <b>맛집 ${(tripData.places?.restaurants?.length || 0) + state.food.length} · 카페 ${(tripData.places?.cafes?.length || 0) + state.cafe.length}</b>
       <small>숙소 ${(tripData.stays?.length || 0) + state.hotel.length}곳</small>
     </div>
     <div class="s-chip">
-      <span>현장 경비<i> (사전결제 제외)</i></span>
+      <span>현장 경비</span>
       <b>${fmtW(onsiteSpent)}</b>
       <small>현장 예산 ${fmtW(onsiteBudget)}</small>
     </div>
@@ -437,7 +437,7 @@ function renderInfoPanel() {
   const tips = tripData.tips || [];
   panel.innerHTML = `
     <div class="backup-box">
-      <div><b>직접 입력한 데이터 백업</b><p>추가한 일정·장소·숙소와 사용경비를 JSON 파일로 내려받습니다. 불러오기는 없는 항목만 더합니다.</p></div>
+      <div><b>직접 입력한 데이터 백업</b></div>
       <div class="chip-row">
         <button type="button" class="btn-ghost" id="btnExport">⬇ 내보내기</button>
         <label class="btn-ghost">⬆ 불러오기<input type="file" id="importFile" accept="application/json,.json" hidden></label>
@@ -713,7 +713,7 @@ async function boot() {
   document.getElementById('footerRate').textContent =
     cur && cur.code !== 'KRW'
       ? `1 ${cur.code} ≈ ${rateInfo.rate.toFixed(4)}원 (${rateInfo.src}${rateInfo.date ? ' ' + rateInfo.date : ''})`
-      : '기준 통화: KRW (원)';
+      : '';
 
   fbSync = createFirebaseSync({
     tripData,
