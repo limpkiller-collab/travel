@@ -1,5 +1,5 @@
 import { createFirebaseSync } from './firebase-sync.js?v=4';
-import { createDayMapManager } from './leaflet-map.js';
+import { createDayMapManager } from './leaflet-map.js?v=4';
 import { expKrw, fetchExchangeRate, fmtW, renderSpendPanel } from './expense.js?v=4';
 
 const params = new URLSearchParams(location.search);
@@ -572,6 +572,8 @@ async function boot() {
     initialState: state,
     getRate: () => rateInfo.rate,
     onState: (next) => {
+      // The cloud echoes our own saves back; skip identical data to avoid redrawing the map
+      if (JSON.stringify(next) === JSON.stringify(state)) return;
       state = next;
       renderAll();
     },
