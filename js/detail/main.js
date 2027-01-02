@@ -1,6 +1,6 @@
 import { createFirebaseSync } from './firebase-sync.js?v=4';
 import { createDayMapManager } from './leaflet-map.js?v=4';
-import { expKrw, fetchExchangeRate, fmtW, renderSpendPanel } from './expense.js?v=4';
+import { budgetTotals, expKrw, fetchExchangeRate, fmtW, renderSpendPanel } from './expense.js?v=5';
 
 const params = new URLSearchParams(location.search);
 const tripId = params.get('id') || 'vietnam2026';
@@ -66,7 +66,7 @@ function renderHero() {
   const onsiteSpent = state.localExpense
     .filter((e) => e.day !== 'pre')
     .reduce((s, e) => s + expKrw(e, rate), 0);
-  const onsiteBudget = (tripData.days || []).reduce((s, d) => s + (d.budgetLocal || 0) * rate, 0);
+  const { onsite: onsiteBudget } = budgetTotals(tripData, rate);
 
   document.getElementById('summaryChips').innerHTML = `
     <div class="s-chip">
@@ -361,7 +361,21 @@ function renderPlacePanel(kind) {
 
 function renderHotelPanel() {
   const panel = document.getElementById('panel-hotel');
-  const stays = tripData.stays || [];
+  const esc = (v) =>
+    String(v ?? '').replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
+  // Stays added by hand on the earlier pages live in the cloud, not in the JSON
+  const added = state.hotel.map((h) => ({
+    name: esc(h.name || '추가 숙소'),
+    status: '직접 추가',
+    note: esc(h.type),
+    specs: Object.fromEntries(
+      [['지역', h.region], ['체크인', h.cin], ['체크아웃', h.cout], ['숙박', h.nights], ['요금', h.price]]
+        .filter(([, v]) => v)
+        .map(([k, v]) => [k, esc(v)])
+    ),
+    url: /^https?:\/\//.test(h.map || '') ? esc(h.map) : '',
+  }));
+  const stays = [...(tripData.stays || []), ...added];
   if (!stays.length) {
     panel.innerHTML = '<div class="empty-msg">등록된 숙소가 없습니다.</div>';
     return;

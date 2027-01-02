@@ -21,7 +21,57 @@
   "budget": {
     "flightKrw": 0,
     "hotelLocal": 0,
-    "prepaid": []
+    "prepaid": [],
+    "items": [
+      {
+        "cat": "교통",
+        "label": "공항 리무진버스 왕복 (2인)",
+        "amount": 5800,
+        "currency": "JPY"
+      },
+      {
+        "cat": "교통",
+        "label": "미야지마 JR+페리 왕복 (2인)",
+        "amount": 2480,
+        "currency": "JPY"
+      },
+      {
+        "cat": "교통",
+        "label": "시내 전차·버스 (2인)",
+        "amount": 2400,
+        "currency": "JPY"
+      },
+      {
+        "cat": "식비",
+        "label": "외식 (2인 약 6끼)",
+        "amount": 18000,
+        "currency": "JPY"
+      },
+      {
+        "cat": "식비",
+        "label": "간식·편의점·음료",
+        "amount": 4000,
+        "currency": "JPY"
+      },
+      {
+        "cat": "입장료",
+        "label": "입장료·관람 (자료관·신사·정원 등, 2인)",
+        "amount": 3000,
+        "currency": "JPY"
+      },
+      {
+        "cat": "숙박",
+        "label": "WeBase Hiroshima (2박)",
+        "amount": 21577,
+        "currency": "JPY"
+      },
+      {
+        "cat": "항공",
+        "label": "제주항공 왕복 (성인 2인, 7C1611/7C1616)",
+        "amount": 452230,
+        "currency": "KRW"
+      }
+    ]
   },
   "days": [
     {

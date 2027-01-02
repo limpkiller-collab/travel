@@ -36,6 +36,20 @@ export async function fetchExchangeRate(currency, storageKey) {
   return { rate: currency.fallbackRate || 1, src: '기본값', date: '' };
 }
 
+// Budget split: `budget.items` (category estimates) when present, otherwise per-day budgets
+export function budgetTotals(tripData, rate) {
+  const b = tripData.budget || {};
+  const items = b.items || [];
+  const sum = (list) =>
+    list.reduce((s, it) => s + it.amount * (it.currency === 'KRW' ? 1 : rate), 0);
+  if (items.length) {
+    const fixed = (it) => it.cat === '항공' || it.cat === '숙박' || it.prepaid;
+    return { total: sum(items), onsite: sum(items.filter((it) => !fixed(it))) };
+  }
+  const onsite = (tripData.days || []).reduce((s, d) => s + (d.budgetLocal || 0) * rate, 0);
+  return { total: (b.flightKrw || 0) + (b.hotelLocal || 0) * rate + onsite, onsite };
+}
+
 export function renderSpendPanel({
   container,
   tripData,
@@ -52,10 +66,8 @@ export function renderSpendPanel({
   const cur = tripData.meta.currency || { code: 'KRW', symbol: '₩', fallbackRate: 1 };
   const rate = rateInfo.rate || cur.fallbackRate || 1;
 
-  const flightBud = tripData.budget?.flightKrw || 0;
-  const hotelBud = (tripData.budget?.hotelLocal || 0) * rate;
-  const dayBudSum = (tripData.days || []).reduce((s, d) => s + (d.budgetLocal || 0) * rate, 0);
-  const totalBudget = flightBud + hotelBud + dayBudSum;
+  const { total: totalBudget } = budgetTotals(tripData, rate);
+  const hasDayBudget = (tripData.days || []).some((d) => d.budgetLocal);
 
   const totalSpent = expenses.reduce((s, e) => s + expKrw(e, rate), 0);
   const prepaidSpent = expenses
@@ -80,6 +92,8 @@ export function renderSpendPanel({
       .reduce((s, e) => s + expKrw(e, rate), 0);
     return { day: d.day, label: `DAY ${d.day} (${d.dateLabel || d.date})`, bud, act };
   });
+
+  const maxDayAct = Math.max(...dayRows.map((r) => r.act), 1);
 
   const filtered = expenses.filter(
     (e) =>
@@ -141,17 +155,18 @@ export function renderSpendPanel({
       </div>
 
       <div class="sp-card">
-        <h3>DAY별 예산 vs 실사용</h3>
+        <h3>${hasDayBudget ? 'DAY별 예산 vs 실사용' : 'DAY별 실사용'}</h3>
         ${dayRows
           .map((r) => {
-            const maxv = Math.max(r.bud, r.act, 1);
+            const maxv = hasDayBudget ? Math.max(r.bud, r.act, 1) : maxDayAct;
+            const over = hasDayBudget && r.act > r.bud;
             return `<div class="bar-row">
               <div class="bar-row-top">
                 <span>${r.label}</span>
-                <span>예산 ${fmtW(r.bud)} · 실사용 <b style="color:${r.act > r.bud ? 'var(--neg)' : 'var(--text)'}">${fmtW(r.act)}</b></span>
+                <span>${hasDayBudget ? `예산 ${fmtW(r.bud)} · ` : ''}실사용 <b style="color:${over ? 'var(--neg)' : 'var(--text)'}">${fmtW(r.act)}</b></span>
               </div>
-              <div class="bar-track" style="margin-bottom:3px"><div class="bar-fill" style="width:${Math.round((r.bud / maxv) * 100)}%;opacity:.28"></div></div>
-              <div class="bar-track"><div class="bar-fill${r.act > r.bud ? ' over' : ' accent'}" style="width:${Math.round((r.act / maxv) * 100)}%"></div></div>
+              ${hasDayBudget ? `<div class="bar-track" style="margin-bottom:3px"><div class="bar-fill" style="width:${Math.round((r.bud / maxv) * 100)}%;opacity:.28"></div></div>` : ''}
+              <div class="bar-track"><div class="bar-fill${over ? ' over' : ' accent'}" style="width:${Math.round((r.act / maxv) * 100)}%"></div></div>
             </div>`;
           })
           .join('')}
