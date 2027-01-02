@@ -9,6 +9,7 @@ const fmtMan = (n) => {
 };
 
 const PRIORITY_ORDER = { 높음: 0, 보통: 1, 낮음: 2 };
+export const WISH_EMPTY = '아직 등록한 곳이 없습니다. 가고 싶은 곳을 추가하면 지도와 함께 여기에 표시됩니다.';
 const STATUS_CYCLE = ['위시', '예정', '다녀옴'];
 
 export function estimateWishCost(item, globalRegionMedianMap) {
@@ -39,6 +40,10 @@ export function renderWishlist({
   onCycleStatus,
 }) {
   if (!container) return;
+  if (!wishlist.length) {
+    container.innerHTML = `<div class="wish-empty">${WISH_EMPTY}</div>`;
+    return;
+  }
 
   const newItems = wishlist.filter((w) => w.type === '신규 희망');
   const revisitItems = wishlist.filter((w) => w.type === '재방문 희망');
@@ -56,7 +61,7 @@ export function renderWishlist({
     if (!sorted.length) {
       return `<div class="wish-group">
         <div class="wish-group-title">${title}</div>
-        <div class="wish-empty">등록된 항목이 없습니다. <code>data/wishlist.json</code>에 추가해 주세요.</div>
+        <div class="wish-empty">등록된 항목이 없습니다.</div>
       </div>`;
     }
     return `<div class="wish-group">
