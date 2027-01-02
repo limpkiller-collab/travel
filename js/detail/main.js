@@ -1,6 +1,6 @@
-import { createFirebaseSync } from './firebase-sync.js';
+import { createFirebaseSync } from './firebase-sync.js?v=4';
 import { createDayMapManager } from './leaflet-map.js';
-import { expKrw, fetchExchangeRate, fmtW, renderSpendPanel } from './expense.js';
+import { expKrw, fetchExchangeRate, fmtW, renderSpendPanel } from './expense.js?v=4';
 
 const params = new URLSearchParams(location.search);
 const tripId = params.get('id') || 'vietnam2026';
@@ -23,6 +23,7 @@ let state = {
 
 let activeTab = 'schedule';
 let activeDay = 1;
+const openItems = new Set(); // expanded memos stay open across re-renders
 let foodArea = 'all';
 let foodMenu = 'all';
 let cafeArea = 'all';
@@ -148,7 +149,7 @@ function renderSchedule() {
       ${allItems
         .map((it) => {
           const isDone = state.done.includes(it.id);
-          return `<div class="check-item${isDone ? ' is-done' : ''}" data-item-id="${it.id}">
+          return `<div class="check-item${isDone ? ' is-done' : ''}${openItems.has(it.id) ? ' open' : ''}" data-item-id="${it.id}">
             <div class="ci-row">
               <input type="checkbox" class="ci-box" data-done-id="${it.id}" ${isDone ? 'checked' : ''}>
               <div class="ci-main" data-toggle-detail="${it.id}">
@@ -188,27 +189,23 @@ function renderSchedule() {
     cb.onchange = () => {
       const id = cb.dataset.doneId;
       if (cb.checked) {
-        if (!state.done.includes(id)) state.done.push(id);
+        edit('done', (list) => (list.includes(id) ? list : [...list, id]));
       } else {
-        state.done = state.done.filter((x) => x !== id);
+        edit('done', (list) => list.filter((x) => x !== id));
       }
-      renderHero();
-      renderSchedule();
-      pushChanges();
     };
   });
   panel.querySelectorAll('[data-toggle-detail]').forEach((el) => {
     el.onclick = () => {
-      el.closest('.check-item').classList.toggle('open');
+      const open = el.closest('.check-item').classList.toggle('open');
+      if (open) openItems.add(el.dataset.toggleDetail);
+      else openItems.delete(el.dataset.toggleDetail);
     };
   });
   panel.querySelectorAll('[data-del-sched]').forEach((btn) => {
     btn.onclick = () => {
       if (!confirm('삭제 시 되돌릴 수 없습니다. 삭제할까요?')) return;
-      state.schedule = state.schedule.filter((s) => s._id !== btn.dataset.delSched);
-      renderHero();
-      renderSchedule();
-      pushChanges();
+      edit('schedule', (list) => list.filter((s) => s._id !== btn.dataset.delSched));
     };
   });
   panel.querySelector('#btnAddSchedule').onclick = () => {
@@ -441,10 +438,7 @@ function renderSpend() {
     onAddClick: () => openModal('expenseModal'),
     onDelete: (id) => {
       if (!confirm('삭제 시 되돌릴 수 없습니다. 삭제할까요?')) return;
-      state.localExpense = state.localExpense.filter((e) => e._id !== id);
-      renderHero();
-      renderSpend();
-      pushChanges();
+      edit('localExpense', (list) => list.filter((e) => e._id !== id));
     },
   });
 }
@@ -460,11 +454,14 @@ function renderAll() {
   renderInfoPanel();
 }
 
-function pushChanges() {
-  if (fbSync) {
-    fbSync.schedulePush(state, rateInfo.rate, () => showToast('클라우드에 저장되었습니다'));
-  }
+// Every change goes through here; the sync layer re-applies it on top of the latest cloud data
+function edit(key, apply) {
+  fbSync.edit(key, apply);
+  if (!fbSync.canSave()) showToast('클라우드에 연결되지 않아 저장되지 않습니다');
 }
+
+// Adding is safe to re-apply: an item that is already there is not added twice
+const addItem = (item) => (list) => (list.some((x) => x._id === item._id) ? list : [...list, item]);
 
 function openModal(id) {
   const el = document.getElementById(id);
@@ -515,7 +512,7 @@ function wireControls() {
   document.getElementById('expenseForm').onsubmit = (e) => {
     e.preventDefault();
     const cur = document.getElementById('ef-cur').value;
-    state.localExpense.push({
+    const item = {
       _id: 'exp_' + Date.now(),
       day: document.getElementById('ef-day').value,
       cat: document.getElementById('ef-cat').value,
@@ -524,30 +521,26 @@ function wireControls() {
       cur,
       rate: cur === 'KRW' ? 1 : rateInfo.rate,
       rateDate: rateInfo.date || new Date().toISOString().slice(0, 10),
-    });
+    };
     e.target.reset();
     closeModal('expenseModal');
-    renderHero();
-    renderSpend();
-    pushChanges();
+    edit('localExpense', addItem(item));
   };
 
   document.getElementById('scheduleForm').onsubmit = (e) => {
     e.preventDefault();
     const day = Number(document.getElementById('sf-day').value);
-    state.schedule.push({
+    const item = {
       _id: 'sch_' + Date.now(),
       day,
       time: document.getElementById('sf-time').value.trim(),
       title: document.getElementById('sf-title').value.trim(),
       desc: document.getElementById('sf-desc').value.trim(),
-    });
+    };
     e.target.reset();
     closeModal('scheduleModal');
     activeDay = day;
-    renderHero();
-    renderSchedule();
-    pushChanges();
+    edit('schedule', addItem(item));
   };
 }
 
@@ -574,17 +567,19 @@ async function boot() {
       ? `1 ${cur.code} ≈ ${rateInfo.rate.toFixed(4)}원 (${rateInfo.src}${rateInfo.date ? ' ' + rateInfo.date : ''})`
       : '기준 통화: KRW (원)';
 
-  wireControls();
-  renderAll();
-
   fbSync = createFirebaseSync({
     tripData,
-    onRemoteState: (remote) => {
-      state = remote;
+    initialState: state,
+    getRate: () => rateInfo.rate,
+    onState: (next) => {
+      state = next;
       renderAll();
     },
     onStatus: setSyncStatus,
+    onSaved: () => showToast('클라우드에 저장되었습니다'),
   });
+  wireControls();
+  renderAll();
   fbSync.start();
 }
 
