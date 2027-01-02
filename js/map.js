@@ -2,11 +2,11 @@
 import { tripStatus } from './stats.js';
 
 export const MAP_COLORS = {
-  visitedOverseas: { fill: '#a7f3d0', stroke: '#34d399', pin: '#059669', label: '다녀온 해외' },
-  visitedDomestic: { fill: '#bae6fd', stroke: '#38bdf8', pin: '#0ea5e9', label: '다녀온 국내' },
-  planned: { fill: '#bfdbfe', stroke: '#60a5fa', pin: '#2563eb', label: '예정' },
-  wish: { fill: '#fde68a', stroke: '#fbbf24', pin: '#d97706', label: '가고 싶음' },
-  empty: { fill: '#EFECE7', stroke: '#E2DED8' },
+  visitedOverseas: { fill: 'var(--map-overseas)', stroke: '#34d399', pin: '#059669', label: '다녀온 해외' },
+  visitedDomestic: { fill: 'var(--map-domestic)', stroke: '#38bdf8', pin: '#0ea5e9', label: '다녀온 국내' },
+  planned: { fill: 'var(--map-planned)', stroke: '#60a5fa', pin: '#2563eb', label: '예정' },
+  wish: { fill: 'var(--map-wish)', stroke: '#fbbf24', pin: '#d97706', label: '가고 싶음' },
+  empty: { fill: 'var(--map-empty)', stroke: 'var(--map-line)' },
 };
 
 const padIso = (id) => String(id).padStart(3, '0');

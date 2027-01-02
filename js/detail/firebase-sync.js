@@ -232,5 +232,5 @@ export function createFirebaseSync({ tripData, initialState, getRate, onState, o
     if (document.visibilityState === 'hidden') save();
   });
 
-  return { start, edit, canSave: () => Boolean(ref) };
+  return { start, edit, canSave: () => Boolean(ref), isLoaded: () => loaded };
 }

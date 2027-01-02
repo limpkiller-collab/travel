@@ -1,3 +1,4 @@
+import { esc } from './util.js?v=1';
 // Multi-currency exchange rate & expense tracker panel
 
 export const fmtW = (n) => '₩' + Math.round(n || 0).toLocaleString('ko-KR');
@@ -201,8 +202,8 @@ export function renderSpendPanel({
                 .map(
                   (e) => `<tr>
                     <td>${e.day === 'pre' ? '사전결제' : 'DAY ' + e.day}</td>
-                    <td>${e.cat || '기타'}</td>
-                    <td>${e.title || ''} <small style="color:var(--text-sub)">${e.cur && e.cur !== 'KRW' ? `(${Number(e.amt).toLocaleString()} ${e.cur})` : ''}</small></td>
+                    <td>${esc(e.cat || '기타')}</td>
+                    <td>${esc(e.title)} <small style="color:var(--text-sub)">${e.cur && e.cur !== 'KRW' ? `(${Number(e.amt).toLocaleString()} ${e.cur})` : ''}</small></td>
                     <td class="num"><b>${fmtW(expKrw(e, rate))}</b></td>
                     <td style="text-align:right"><button type="button" class="exp-del" data-del-exp="${e._id}">삭제</button></td>
                   </tr>`

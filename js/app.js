@@ -7,7 +7,7 @@ import {
   tripStatus,
 } from './stats.js';
 import { estimateWishCost, renderWishlist } from './wishlist.js';
-import { createMapController } from './map.js';
+import { createMapController } from './map.js?v=2';
 
 const FB_BASE = 'https://travel-dashboard-sync-default-rtdb.asia-southeast1.firebasedatabase.app/';
 const RCOLOR = {
@@ -725,6 +725,7 @@ function render() {
     '* 부분 기록(타이중 2026, 달랏 2024, 제주 2021)은 경비 순위·평균·중앙값 통계에서 기본 제외됩니다.',
     '¹ 2021~2025 여행은 스프레드시트의 교통비(항공+현지 장거리 교통) 기준이며, 2026년부터 항공비가 분리됩니다.',
     '경비는 지출 당시 환율로 원화 환산된 기준이며, 연도 간 비교 시 환율·물가 차이는 보정하지 않습니다. 2026년 이후 여행은 Firebase 기록과 실시간 동기화됩니다.',
+    '2021~2024 여행은 원본 시트에서 두 번 더해졌거나 빠진 항목을 바로잡아 총액과 항목 합을 맞췄습니다. 달랏 2024는 원본 경비를 확인하지 못해 그대로 두었습니다.',
     '인원수(partySize) 예외 건이 최종 확정되기 전까지 1인당 경비 통계는 표시하지 않습니다.',
   ];
   document.getElementById('footnote').innerHTML = notes.join('<br>');
