@@ -2,15 +2,57 @@
 
 **▶ https://limpkiller-collab.github.io/travel/**
 
-다녀온 여행과 다가올 여행의 대시보드를 한곳에 모은 인덱스 페이지.
-연도별·지역별(동남아/동북아/유럽/한국/미주) 필터, 방문 지도, 연간 통계, 여행별 실제 사용경비(총/항공/숙소/기타, Firebase 실시간 연동)를 제공합니다.
+다녀온 여행과 다가올 여행을 한곳에 모은 대시보드입니다. 빌드 과정이 없는 정적 사이트이며, `main`에 병합하면 GitHub Pages로 공개됩니다.
 
-| 여행 | 기간 | 대시보드 |
+- **허브** (`index.html`): 방문 지도, 경비·시간·장소 통계, 연도·지역별 여행 목록, 위시리스트
+- **여행 상세** (`trip.html?id=<여행 id>`): 일정, 맛집, 카페, 관광, 숙소, 경비, 정보
+
+| 여행 | 기간 | 상세 페이지 |
 | --- | --- | --- |
-| 🏮 타이중 | 2026.04.17–20 | https://limpkiller-collab.github.io/taichung-travel-2026/ |
-| 🗼 프랑스 | 2026.06.02–13 | https://limpkiller-collab.github.io/france-travel-2026/ |
-| ⛩️ 히로시마 | 2026.07.24–26 | https://limpkiller-collab.github.io/hiroshima-travel-2026/ |
-| 🐕 제주 | 2026.10.07–10 | https://limpkiller-collab.github.io/jeju-travel-2026/ |
-| 🛶 닌빈 · 하노이 | 2026.12.02–05 | https://limpkiller-collab.github.io/vietnam-travel-2026/ |
+| 🏮 타이중 | 2026.04.17–20 | [taichung2026](https://limpkiller-collab.github.io/travel/trip.html?id=taichung2026) |
+| 🗼 프랑스 | 2026.06.02–13 | [france2026](https://limpkiller-collab.github.io/travel/trip.html?id=france2026) |
+| ⛩️ 히로시마 | 2026.07.24–26 | [hiroshima2026](https://limpkiller-collab.github.io/travel/trip.html?id=hiroshima2026) |
+| 🐕 제주 | 2026.10.07–10 | [jeju2026](https://limpkiller-collab.github.io/travel/trip.html?id=jeju2026) |
+| 🛶 닌빈 · 하노이 | 2026.12.02–05 | [vietnam2026](https://limpkiller-collab.github.io/travel/trip.html?id=vietnam2026) |
 
-새 여행 추가: `index.html`의 `TRIPS` 배열에 항목을 추가하고 push 하면 됩니다.
+2025년까지의 여행은 허브 목록에서 원본 스프레드시트로 연결됩니다.
+
+## 데이터
+
+| 위치 | 내용 |
+| --- | --- |
+| `data/trips.json` | 허브에 보이는 여행 목록과 경비 합계 |
+| `data/trips/<여행 id>.json` | 여행 상세의 일정, 장소, 숙소, 예산, 팁 |
+| `data/wishlist.json` | 위시리스트 |
+| Firebase `dashboards/<여행 id>` | 화면에서 직접 입력한 경비, 일정, 장소, 숙소, 완료 표시. 이 저장소에는 없으며 상세의 정보 탭에서 JSON으로 내려받을 수 있습니다. |
+
+## 새 여행 추가
+
+1. `data/trips/`에 `<여행 id>.json`을 만듭니다. 기존 파일을 복사해 고치는 편이 빠릅니다. `meta.firebasePath`는 `dashboards/<여행 id>`로 적습니다.
+2. `data/trips.json` 끝에 같은 `id`로 항목을 추가하고 `url`을 `./trip.html?id=<여행 id>`로 적습니다. 경비를 실시간으로 합산하려면 `fb`에 `{ "path": "dashboards/<여행 id>/expenses", "schema": 2 }`를 넣습니다.
+
+장소 사진은 `python3 scripts/pack_photos.py <원본 폴더> <여행 id>`로 가볍게 변환하고 위치 정보를 지울 수 있습니다.
+
+## 위시리스트 추가
+
+`data/wishlist.json` 배열에 아래 모양으로 넣습니다. `countryIso`는 지도 색칠에 쓰는 ISO 3166-1 숫자 코드입니다.
+
+```json
+{
+  "id": "wish-<도시>",
+  "city": "도시", "country": "나라", "countryIso": "000",
+  "region": "동남아 | 동북아 | 유럽 | 한국 | 미주",
+  "domestic": false,
+  "coords": [위도, 경도],
+  "type": "신규 희망 | 재방문 희망",
+  "reason": "가고 싶은 이유",
+  "bestSeason": "적정 계절", "expectedDays": 5,
+  "priority": "높음 | 보통 | 낮음",
+  "cityTag": "공항 코드",
+  "status": "위시 | 예정 | 다녀옴"
+}
+```
+
+## 코드를 고칠 때
+
+JS·CSS 파일을 바꾸면 불러오는 쪽의 `?v=N` 숫자도 올려야 브라우저가 새 파일을 받습니다.

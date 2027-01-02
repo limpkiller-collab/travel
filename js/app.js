@@ -6,7 +6,7 @@ import {
   nightsOf,
   tripStatus,
 } from './stats.js';
-import { estimateWishCost, renderWishlist } from './wishlist.js';
+import { estimateWishCost, renderWishlist, WISH_EMPTY } from './wishlist.js?v=2';
 import { createMapController } from './map.js?v=2';
 
 const FB_BASE = 'https://travel-dashboard-sync-default-rtdb.asia-southeast1.firebasedatabase.app/';
@@ -632,7 +632,7 @@ function renderWishlistPreview(globalRegionMedianMap) {
     .sort((a, b) => (order[a.priority] ?? 9) - (order[b.priority] ?? 9))
     .slice(0, 3);
   if (!top.length) {
-    box.innerHTML = '<div class="wish-empty">등록된 위시리스트가 없습니다.</div>';
+    box.innerHTML = `<div class="wish-empty">${WISH_EMPTY}</div>`;
     return;
   }
   box.innerHTML = `<div class="wish-grid">${top

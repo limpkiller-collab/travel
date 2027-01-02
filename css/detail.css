@@ -110,7 +110,9 @@ html.theme-dark .day-map .leaflet-tile-pane{filter:invert(100%) hue-rotate(180de
 .check-item{border-bottom:1px solid var(--border);padding:12px 4px}
 .check-item.is-done .ci-title{text-decoration:line-through;color:var(--text-sub)}
 .ci-row{display:flex;align-items:flex-start;gap:10px}
-.ci-box{margin-top:3px;width:16px;height:16px;accent-color:var(--accent);cursor:pointer;flex-shrink:0}
+/* 44px touch area around a 22px box; negative margins keep the row height */
+.ci-hit{flex-shrink:0;padding:11px;margin:-11px -7px -11px -11px;cursor:pointer;line-height:0}
+.ci-box{width:22px;height:22px;accent-color:var(--accent);cursor:pointer}
 .ci-main{flex:1;min-width:0;cursor:pointer}
 .ci-top{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
 .ci-time{font-family:'Inter',sans-serif;font-size:11.5px;font-weight:700;color:var(--text-sub);min-width:82px}
@@ -121,7 +123,7 @@ html.theme-dark .day-map .leaflet-tile-pane{filter:invert(100%) hue-rotate(180de
 .check-item.open .ci-detail{display:block}
 .ci-links{margin-top:8px;display:flex;gap:8px;flex-wrap:wrap}
 .ci-links a{font-size:12px;font-weight:700;color:var(--text);text-decoration:none;border-bottom:1px solid var(--text)}
-.ci-del{background:none;border:none;color:var(--text-sub);font-size:11.5px;cursor:pointer;padding:2px 6px}
+.ci-del{background:none;border:none;color:var(--text-sub);font-size:12px;cursor:pointer;padding:12px 10px;margin:-10px -4px -10px 0;flex-shrink:0}
 .ci-del:hover{color:var(--neg)}
 
 /* Photo Tile Grid (Food / Cafe) */
