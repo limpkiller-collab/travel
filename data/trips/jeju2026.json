@@ -16,7 +16,8 @@
       "code": "KRW",
       "symbol": "₩",
       "fallbackRate": 1
-    }
+    },
+    "tmap": true
   },
   "budget": {
     "flightKrw": 0,
@@ -169,7 +170,10 @@
               "label": "지도",
               "url": "https://map.naver.com/p/search/새별오름"
             }
-          ]
+          ],
+          "goal": "새별오름",
+          "lat": 33.3622,
+          "lng": 126.3571
         },
         {
           "id": "d1-4",
@@ -184,7 +188,10 @@
               "label": "지도",
               "url": "https://map.naver.com/p/search/제주 다과상점 유수암"
             }
-          ]
+          ],
+          "goal": "다과상점",
+          "lat": 33.4267,
+          "lng": 126.3944
         },
         {
           "id": "d1-5",
@@ -209,7 +216,10 @@
               "label": "지도",
               "url": "https://map.naver.com/p/search/소색채본"
             }
-          ]
+          ],
+          "goal": "소색채본",
+          "lat": 33.2337,
+          "lng": 126.3096
         },
         {
           "id": "d1-7",
@@ -225,7 +235,10 @@
               "label": "지도",
               "url": "https://map.naver.com/p/search/산양큰엉곶"
             }
-          ]
+          ],
+          "goal": "산양큰엉곶",
+          "lat": 33.3182,
+          "lng": 126.2531
         },
         {
           "id": "d1-8",
@@ -241,7 +254,10 @@
               "label": "지도",
               "url": "https://map.naver.com/p/search/신창풍차해안도로"
             }
-          ]
+          ],
+          "goal": "신창풍차해안도로",
+          "lat": 33.3444,
+          "lng": 126.1766
         },
         {
           "id": "d1-9",
@@ -251,7 +267,10 @@
           "tags": [
             "장보기"
           ],
-          "links": []
+          "links": [],
+          "goal": "한림농협 하나로마트",
+          "lat": 33.4145,
+          "lng": 126.2622
         },
         {
           "id": "d1-10",
@@ -261,7 +280,10 @@
           "tags": [
             "숙소"
           ],
-          "links": []
+          "links": [],
+          "goal": "돌담채",
+          "lat": 33.394,
+          "lng": 126.2434
         }
       ]
     },
@@ -321,7 +343,10 @@
               "label": "지도",
               "url": "https://map.naver.com/p/search/금능해수욕장"
             }
-          ]
+          ],
+          "goal": "금능해수욕장",
+          "lat": 33.3903,
+          "lng": 126.2355
         },
         {
           "id": "d2-2",
@@ -337,7 +362,10 @@
               "label": "지도",
               "url": "https://map.naver.com/p/search/한림공원"
             }
-          ]
+          ],
+          "goal": "한림공원",
+          "lat": 33.3894,
+          "lng": 126.2394
         },
         {
           "id": "d2-3",
@@ -348,7 +376,10 @@
             "맛집",
             "🐕"
           ],
-          "links": []
+          "links": [],
+          "goal": "키친오즈",
+          "lat": 33.394,
+          "lng": 126.246
         },
         {
           "id": "d2-4",
@@ -363,7 +394,10 @@
               "label": "지도",
               "url": "https://map.naver.com/p/search/호텔샌드"
             }
-          ]
+          ],
+          "goal": "호텔샌드",
+          "lat": 33.3937,
+          "lng": 126.2417
         },
         {
           "id": "d2-5",
@@ -373,7 +407,10 @@
           "tags": [
             "관광"
           ],
-          "links": []
+          "links": [],
+          "goal": "협재해수욕장",
+          "lat": 33.3941,
+          "lng": 126.2401
         },
         {
           "id": "d2-6",
@@ -393,7 +430,10 @@
           "tags": [
             "숙소"
           ],
-          "links": []
+          "links": [],
+          "goal": "한림농협 하나로마트",
+          "lat": 33.4145,
+          "lng": 126.2622
         }
       ]
     },
@@ -459,7 +499,10 @@
           "tags": [
             "이동"
           ],
-          "links": []
+          "links": [],
+          "goal": "돌담채",
+          "lat": 33.394,
+          "lng": 126.2434
         },
         {
           "id": "d3-2",
@@ -474,7 +517,10 @@
               "label": "지도",
               "url": "https://map.naver.com/p/search/교래흑돼지 본점"
             }
-          ]
+          ],
+          "goal": "교래흑돼지",
+          "lat": 33.4342,
+          "lng": 126.6683
         },
         {
           "id": "d3-3",
@@ -489,7 +535,10 @@
               "label": "지도",
               "url": "https://map.naver.com/p/search/와흘메밀마을"
             }
-          ]
+          ],
+          "goal": "와흘메밀마을",
+          "lat": 33.4776,
+          "lng": 126.6252
         },
         {
           "id": "d3-4",
@@ -504,7 +553,10 @@
               "label": "지도",
               "url": "https://map.naver.com/p/search/오선 선흘"
             }
-          ]
+          ],
+          "goal": "오선",
+          "lat": 33.472,
+          "lng": 126.712
         },
         {
           "id": "d3-5",
@@ -521,7 +573,10 @@
               "label": "지도",
               "url": "https://map.naver.com/p/search/서우봉둘레길"
             }
-          ]
+          ],
+          "goal": "서우봉",
+          "lat": 33.5432,
+          "lng": 126.669
         },
         {
           "id": "d3-6",
@@ -531,7 +586,10 @@
           "tags": [
             "장보기"
           ],
-          "links": []
+          "links": [],
+          "goal": "김녕농협 하나로마트",
+          "lat": 33.5575,
+          "lng": 126.7465
         },
         {
           "id": "d3-7",
@@ -541,7 +599,10 @@
           "tags": [
             "숙소"
           ],
-          "links": []
+          "links": [],
+          "goal": "쉬엉갑서예",
+          "lat": 33.5561,
+          "lng": 126.7957
         }
       ]
     },
@@ -624,7 +685,10 @@
               "label": "지도",
               "url": "https://map.naver.com/p/search/오저여"
             }
-          ]
+          ],
+          "goal": "오저여",
+          "lat": 33.5539,
+          "lng": 126.8215
         },
         {
           "id": "d4-2",
@@ -639,7 +703,10 @@
               "label": "지도",
               "url": "https://map.naver.com/p/search/세화민속오일시장"
             }
-          ]
+          ],
+          "goal": "세화민속오일시장",
+          "lat": 33.5251,
+          "lng": 126.8608
         },
         {
           "id": "d4-3",
@@ -655,7 +722,10 @@
               "label": "지도",
               "url": "https://map.naver.com/p/search/카페 안도르"
             }
-          ]
+          ],
+          "goal": "안도르",
+          "lat": 33.4589,
+          "lng": 126.7885
         },
         {
           "id": "d4-4",
@@ -670,7 +740,10 @@
               "label": "지도",
               "url": "https://map.naver.com/p/search/평대스낵"
             }
-          ]
+          ],
+          "goal": "평대스낵",
+          "lat": 33.538,
+          "lng": 126.843
         },
         {
           "id": "d4-5",
@@ -685,7 +758,10 @@
               "label": "지도",
               "url": "https://map.naver.com/p/search/맛나식당 성산"
             }
-          ]
+          ],
+          "goal": "맛나식당",
+          "lat": 33.4506,
+          "lng": 126.918
         },
         {
           "id": "d4-6",
@@ -700,7 +776,10 @@
               "label": "지도",
               "url": "https://map.naver.com/p/search/이생진 시비거리"
             }
-          ]
+          ],
+          "goal": "시비거리",
+          "lat": 33.474,
+          "lng": 126.933
         },
         {
           "id": "d4-7",
@@ -715,7 +794,10 @@
               "label": "지도",
               "url": "https://map.naver.com/p/search/목화휴게소"
             }
-          ]
+          ],
+          "goal": "목화휴게소",
+          "lat": 33.477,
+          "lng": 126.92
         },
         {
           "id": "d4-8",
@@ -783,7 +865,9 @@
         "rating": "",
         "photo": "",
         "desc": "협재 애견동반 파스타 맛집 · 🐾 동반 가능 지도",
-        "mapUrl": "https://map.naver.com/p/search/키친오즈"
+        "mapUrl": "https://map.naver.com/p/search/키친오즈",
+        "lat": 33.394,
+        "lng": 126.246
       },
       {
         "id": "panel-food-jocheon-1",
@@ -798,7 +882,9 @@
         "rating": "",
         "photo": "",
         "desc": "교래리 흑돼지 구이 — DAY 3 점심 · 🐾 동반 확인 필요 지도",
-        "mapUrl": "https://map.naver.com/p/search/교래흑돼지 본점"
+        "mapUrl": "https://map.naver.com/p/search/교래흑돼지 본점",
+        "lat": 33.4342,
+        "lng": 126.6683
       },
       {
         "id": "panel-food-gujwa-1",
@@ -813,7 +899,9 @@
         "rating": "",
         "photo": "",
         "desc": "끝자리 5·0일 장날 — 10/10 장날! 세화해변 옆 · 🐾 혼잡 시 안고 이동 지도",
-        "mapUrl": "https://map.naver.com/p/search/세화민속오일시장"
+        "mapUrl": "https://map.naver.com/p/search/세화민속오일시장",
+        "lat": 33.5251,
+        "lng": 126.8608
       },
       {
         "id": "panel-food-gujwa-2",
@@ -828,7 +916,9 @@
         "rating": "",
         "photo": "",
         "desc": "평대리 로컬 분식 간식 — DAY 4 오전 · 🐾 포장 추천 지도",
-        "mapUrl": "https://map.naver.com/p/search/평대스낵"
+        "mapUrl": "https://map.naver.com/p/search/평대스낵",
+        "lat": 33.538,
+        "lng": 126.843
       },
       {
         "id": "panel-food-seongsan-1",
@@ -843,7 +933,9 @@
         "rating": "",
         "photo": "",
         "desc": "성산 대표 조림 맛집 · 웨이팅 유명 — 오픈 전 도착 권장 · 🐾 동반 불가 가능성 — 교대 식사 지도",
-        "mapUrl": "https://map.naver.com/p/search/맛나식당 성산"
+        "mapUrl": "https://map.naver.com/p/search/맛나식당 성산",
+        "lat": 33.4506,
+        "lng": 126.918
       },
       {
         "id": "panel-food-seongsan-2",
@@ -858,7 +950,9 @@
         "rating": "",
         "photo": "",
         "desc": "해맞이해안로 명물 휴게소 — DAY 4 오후 · 🐾 야외 취식 가능 지도",
-        "mapUrl": "https://map.naver.com/p/search/목화휴게소"
+        "mapUrl": "https://map.naver.com/p/search/목화휴게소",
+        "lat": 33.477,
+        "lng": 126.92
       }
     ],
     "cafes": [
@@ -875,7 +969,9 @@
         "rating": "",
         "photo": "",
         "desc": "유수암 감성 한과 상점 — DAY 1 첫 코스 (오픈시간 확인) · 🐾 확인 필요 지도",
-        "mapUrl": "https://map.naver.com/p/search/다과상점"
+        "mapUrl": "https://map.naver.com/p/search/다과상점",
+        "lat": 33.4267,
+        "lng": 126.3944
       },
       {
         "id": "panel-cafe-west-2",
@@ -890,7 +986,9 @@
         "rating": "",
         "photo": "",
         "desc": "사계리 조용한 감성 스팟 — DAY 1 오후 · 🐾 확인 필요 지도",
-        "mapUrl": "https://map.naver.com/p/search/소색채본"
+        "mapUrl": "https://map.naver.com/p/search/소색채본",
+        "lat": 33.2337,
+        "lng": 126.3096
       },
       {
         "id": "panel-cafe-west-3",
@@ -905,7 +1003,9 @@
         "rating": "",
         "photo": "",
         "desc": "협재해변 바로 앞 — DAY 2 오후 · 🐾 야외석 확인 지도",
-        "mapUrl": "https://map.naver.com/p/search/호텔샌드"
+        "mapUrl": "https://map.naver.com/p/search/호텔샌드",
+        "lat": 33.3937,
+        "lng": 126.2417
       },
       {
         "id": "panel-cafe-west-4",
@@ -920,7 +1020,9 @@
         "rating": "",
         "photo": "",
         "desc": "애월 애견동반 카페 — 예비 (DAY 1 아침 대안) · 🐾 동반 가능 지도",
-        "mapUrl": "https://map.naver.com/p/search/카페호나"
+        "mapUrl": "https://map.naver.com/p/search/카페호나",
+        "lat": 33.46,
+        "lng": 126.36
       },
       {
         "id": "panel-cafe-east-1",
@@ -935,7 +1037,9 @@
         "rating": "",
         "photo": "",
         "desc": "선흘리 조용한 카페 — DAY 3 오후 · 🐾 확인 필요 지도",
-        "mapUrl": "https://map.naver.com/p/search/오선 선흘"
+        "mapUrl": "https://map.naver.com/p/search/오선 선흘",
+        "lat": 33.472,
+        "lng": 126.712
       },
       {
         "id": "panel-cafe-east-2",
@@ -950,7 +1054,9 @@
         "rating": "",
         "photo": "",
         "desc": "비자림로 오름뷰 숲속 카페 — DAY 4 오전 · 🐾 동반 가능 지도",
-        "mapUrl": "https://map.naver.com/p/search/카페 안도르"
+        "mapUrl": "https://map.naver.com/p/search/카페 안도르",
+        "lat": 33.4589,
+        "lng": 126.7885
       },
       {
         "id": "panel-cafe-east-3",
@@ -965,7 +1071,9 @@
         "rating": "",
         "photo": "",
         "desc": "보라카이 감성 오션뷰 — 예비 (동선상 제외, 여유 시 DAY 3) · 🐾 확인 필요 지도",
-        "mapUrl": "https://map.naver.com/p/search/카페모알보알 제주"
+        "mapUrl": "https://map.naver.com/p/search/카페모알보알 제주",
+        "lat": 33.557,
+        "lng": 126.755
       }
     ],
     "sights": [
@@ -982,7 +1090,9 @@
         "rating": "",
         "photo": "",
         "desc": "10월 억새 절정 · 주차장 넓음 · 영업: 상시 개방 (일출~일몰 권장) · 🐾 목줄 필수 · 현장 안내판 확인 · 📍 제주 제주시 애월읍 봉성리",
-        "mapUrl": "https://map.naver.com/p/search/%EC%83%88%EB%B3%84%EC%98%A4%EB%A6%84"
+        "mapUrl": "https://map.naver.com/p/search/%EC%83%88%EB%B3%84%EC%98%A4%EB%A6%84",
+        "lat": 33.3622,
+        "lng": 126.3571
       },
       {
         "id": "spot-2",
@@ -997,7 +1107,9 @@
         "rating": "",
         "photo": "",
         "desc": "기찻길 포토존 · 숲길 3.5km · 영업: 09:30 ~ 18:00 (입장마감 17:00) ✔ · 입장: 성인 8,000원 ✔ · 🐾 전 견종 가능 · 목줄+배변봉투 필수 · 📍 제주 제주시 한경면 연명로 179",
-        "mapUrl": "https://map.naver.com/p/search/%EC%82%B0%EC%96%91%ED%81%B0%EC%97%89%EA%B3%B6"
+        "mapUrl": "https://map.naver.com/p/search/%EC%82%B0%EC%96%91%ED%81%B0%EC%97%89%EA%B3%B6",
+        "lat": 33.3182,
+        "lng": 126.2531
       },
       {
         "id": "spot-3",
@@ -1012,7 +1124,9 @@
         "rating": "",
         "photo": "",
         "desc": "10/7 일몰 18:14 · 영업: 상시 개방 · 🐾 리드줄 착용 · 📍 제주 제주시 한경면 신창리 1481-23",
-        "mapUrl": "https://map.naver.com/p/search/%EC%8B%A0%EC%B0%BD%ED%92%8D%EC%B0%A8%ED%95%B4%EC%95%88%EB%8F%84%EB%A1%9C"
+        "mapUrl": "https://map.naver.com/p/search/%EC%8B%A0%EC%B0%BD%ED%92%8D%EC%B0%A8%ED%95%B4%EC%95%88%EB%8F%84%EB%A1%9C",
+        "lat": 33.3444,
+        "lng": 126.1766
       },
       {
         "id": "spot-4",
@@ -1027,7 +1141,9 @@
         "rating": "",
         "photo": "",
         "desc": "협재보다 한적 · 얕은 수심 · 영업: 상시 개방 · 🐾 목줄 산책 가능 · 📍 제주 제주시 한림읍 금능리",
-        "mapUrl": "https://map.naver.com/p/search/%EA%B8%88%EB%8A%A5%ED%95%B4%EC%88%98%EC%9A%95%EC%9E%A5"
+        "mapUrl": "https://map.naver.com/p/search/%EA%B8%88%EB%8A%A5%ED%95%B4%EC%88%98%EC%9A%95%EC%9E%A5",
+        "lat": 33.3903,
+        "lng": 126.2355
       },
       {
         "id": "spot-5",
@@ -1042,7 +1158,9 @@
         "rating": "",
         "photo": "",
         "desc": "10월 코스모스·핑크뮬리·국화 · 영업: 09:00 ~ 18:00 ✔ · 입장: 성인 15,000원 ✔ · 🐾 7kg 미만 · 보호자 1인당 1마리 · 리드줄 · 📍 제주 제주시 한림읍 한림로 300",
-        "mapUrl": "https://map.naver.com/p/search/%ED%95%9C%EB%A6%BC%EA%B3%B5%EC%9B%90"
+        "mapUrl": "https://map.naver.com/p/search/%ED%95%9C%EB%A6%BC%EA%B3%B5%EC%9B%90",
+        "lat": 33.3894,
+        "lng": 126.2394
       },
       {
         "id": "spot-6",
@@ -1057,7 +1175,9 @@
         "rating": "",
         "photo": "",
         "desc": "비양도 뷰 · 일몰 명소 · 영업: 상시 개방 · 🐾 목줄 산책 가능 (백사장 혼잡 시 주의) · 📍 제주 제주시 한림읍 협재리",
-        "mapUrl": "https://map.naver.com/p/search/%ED%98%91%EC%9E%AC%ED%95%B4%EC%88%98%EC%9A%95%EC%9E%A5"
+        "mapUrl": "https://map.naver.com/p/search/%ED%98%91%EC%9E%AC%ED%95%B4%EC%88%98%EC%9A%95%EC%9E%A5",
+        "lat": 33.3941,
+        "lng": 126.2401
       },
       {
         "id": "spot-7",
@@ -1072,7 +1192,9 @@
         "rating": "",
         "photo": "",
         "desc": "10월 가을 메밀꽃 시즌 · 영업: 확인 필요 (개화 상태 문의) · 🐾 확인 필요 · 📍 제주 제주시 조천읍 남조로 2455",
-        "mapUrl": "https://map.naver.com/p/search/%EC%99%80%ED%9D%98%EB%A9%94%EB%B0%80%EB%A7%88%EC%9D%84"
+        "mapUrl": "https://map.naver.com/p/search/%EC%99%80%ED%9D%98%EB%A9%94%EB%B0%80%EB%A7%88%EC%9D%84",
+        "lat": 33.4776,
+        "lng": 126.6252
       },
       {
         "id": "spot-8",
@@ -1087,7 +1209,9 @@
         "rating": "",
         "photo": "",
         "desc": "함덕해변 연결 · 10/9 일몰 18:11 · 영업: 상시 개방 · 🐾 전 견종 동반 가능 ✔ · 📍 제주 제주시 조천읍 함덕리 260-8",
-        "mapUrl": "https://map.naver.com/p/search/%EC%84%9C%EC%9A%B0%EB%B4%89%EB%91%98%EB%A0%88%EA%B8%B8"
+        "mapUrl": "https://map.naver.com/p/search/%EC%84%9C%EC%9A%B0%EB%B4%89%EB%91%98%EB%A0%88%EA%B8%B8",
+        "lat": 33.5432,
+        "lng": 126.669
       },
       {
         "id": "spot-9",
@@ -1102,7 +1226,9 @@
         "rating": "",
         "photo": "",
         "desc": "쉬엉갑서예에서 차 5분 · 영업: 상시 (10/10 일출 06:33) · 🐾 목줄 산책 가능 · 📍 제주 제주시 구좌읍 행원리 해안",
-        "mapUrl": "https://map.naver.com/p/search/%EC%98%A4%EC%A0%80%EC%97%AC"
+        "mapUrl": "https://map.naver.com/p/search/%EC%98%A4%EC%A0%80%EC%97%AC",
+        "lat": 33.5539,
+        "lng": 126.8215
       },
       {
         "id": "spot-10",
@@ -1117,7 +1243,9 @@
         "rating": "",
         "photo": "",
         "desc": "세화해변 바로 옆 · 오전 방문 추천 · 영업: 장날: 끝자리 5·0일 오전~오후 ✔ (10/10 장날) · 🐾 혼잡 시 안고 이동 권장 · 📍 제주 제주시 구좌읍 세화리 1500-44",
-        "mapUrl": "https://map.naver.com/p/search/%EC%84%B8%ED%99%94%EB%AF%BC%EC%86%8D%EC%98%A4%EC%9D%BC%EC%8B%9C%EC%9E%A5"
+        "mapUrl": "https://map.naver.com/p/search/%EC%84%B8%ED%99%94%EB%AF%BC%EC%86%8D%EC%98%A4%EC%9D%BC%EC%8B%9C%EC%9E%A5",
+        "lat": 33.5251,
+        "lng": 126.8608
       },
       {
         "id": "spot-11",
@@ -1132,7 +1260,9 @@
         "rating": "",
         "photo": "",
         "desc": "우도 조망 · 시인 이생진 시비 · 영업: 상시 개방 · 🐾 목줄 산책 가능 · 📍 제주 서귀포시 성산읍 성산리 305-1",
-        "mapUrl": "https://map.naver.com/p/search/%EC%9D%B4%EC%83%9D%EC%A7%84%20%EC%8B%9C%EB%B9%84%EA%B1%B0%EB%A6%AC"
+        "mapUrl": "https://map.naver.com/p/search/%EC%9D%B4%EC%83%9D%EC%A7%84%20%EC%8B%9C%EB%B9%84%EA%B1%B0%EB%A6%AC",
+        "lat": 33.474,
+        "lng": 126.933
       }
     ]
   },
@@ -1148,7 +1278,9 @@
         "체크인": "10/7 (수) 15:00~",
         "체크아웃": "10/9 (금) 11:00"
       },
-      "url": ""
+      "url": "",
+      "lat": 33.394,
+      "lng": 126.2434
     },
     {
       "id": "stay-2",
@@ -1161,7 +1293,9 @@
         "체크인": "10/9 (금) 15:00~",
         "체크아웃": "10/10 (토) 11:00"
       },
-      "url": ""
+      "url": "",
+      "lat": 33.5561,
+      "lng": 126.7957
     }
   ],
   "tips": [

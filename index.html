@@ -9,6 +9,7 @@
 <link rel="apple-touch-icon" href="travel-icon-512.png">
 <meta name="apple-mobile-web-app-title" content="여행기록">
 <meta name="theme-color" content="#FAFAF9">
+<script src="./js/theme.js?v=1"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -21,6 +22,18 @@
   --paper:#fff; --soft:#6b6560;
   --up:#2563eb;
   --r-ne:#d97706; --r-se:#059669; --r-eu:#6366f1; --r-kr:#0ea5e9; --r-am:#db2777;
+  --on-ink:#fff; --nav-bg:rgba(250,250,249,.92); --bnav-bg:rgba(255,255,255,.96); --hover:rgba(26,26,26,.04);
+  --fill:#f2efe9; --track:#F0EDE8; --amber:#b45309; --pink:#be185d; --green:#059669; --tip-sub:#bbb;
+  --sb-flight:#1a1a1a; --sb-etc:#d6d1c9;
+  --map-empty:#EFECE7; --map-line:#E2DED8; --map-overseas:#a7f3d0; --map-domestic:#bae6fd; --map-planned:#bfdbfe; --map-wish:#fde68a;
+}
+html.theme-dark{
+  color-scheme:dark;
+  --bg:#121212; --ink:#F4F2EF; --mute:#9C968F; --line:#34312E; --paper:#1B1B1B; --soft:#BDB7B0; --up:#7AA7FF;
+  --on-ink:#121212; --nav-bg:rgba(18,18,18,.92); --bnav-bg:rgba(27,27,27,.96); --hover:rgba(255,255,255,.07);
+  --fill:#2A2826; --track:#2E2B29; --amber:#F5B14C; --pink:#F48BB8; --green:#34D399; --tip-sub:#6b6560;
+  --sb-flight:#E8E4DF; --sb-etc:#6E6862;
+  --map-empty:#2A2826; --map-line:#3B3835; --map-overseas:#0F5C45; --map-domestic:#0E4D6B; --map-planned:#1F3F7A; --map-wish:#6B4A0C;
 }
 html{overflow-x:clip}
 body{
@@ -33,7 +46,7 @@ body{
 /* ── top navigation ── */
 .top-nav{
   position:sticky;top:0;z-index:40;
-  background:rgba(250,250,249,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+  background:var(--nav-bg);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
   border-bottom:1px solid var(--line);
 }
 .top-nav-inner{
@@ -53,8 +66,9 @@ body{
   padding:8px 16px;cursor:pointer;transition:.16s;display:inline-flex;align-items:center;gap:6px;
   white-space:nowrap;
 }
-.nav-btn:hover{color:var(--ink);background:rgba(26,26,26,.04)}
-.nav-btn.on{background:var(--ink);color:#fff}
+.nav-btn:hover{color:var(--ink);background:var(--hover)}
+.theme-btn{width:34px;height:34px;flex-shrink:0;border:1px solid var(--line);border-radius:99px;background:transparent;color:var(--ink);font-size:15px;cursor:pointer}
+.nav-btn.on{background:var(--ink);color:var(--on-ink)}
 .nav-cnt{
   font-family:'Inter',sans-serif;font-size:11px;font-weight:700;opacity:.72;
 }
@@ -62,7 +76,7 @@ body{
 /* ── mobile bottom navigation ── */
 .bottom-nav{
   display:none;position:fixed;left:0;right:0;bottom:0;z-index:45;
-  background:rgba(255,255,255,.96);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+  background:var(--bnav-bg);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
   border-top:1px solid var(--line);
   padding:6px 8px calc(6px + env(safe-area-inset-bottom));
 }
@@ -72,7 +86,7 @@ body{
   min-height:46px;font-size:11px;font-weight:700;cursor:pointer;border-radius:10px;
 }
 .bnav-btn span.ico{font-size:17px;line-height:1}
-.bnav-btn.on{color:var(--ink);background:#f3f1ec}
+.bnav-btn.on{color:var(--ink);background:var(--fill)}
 
 /* ── views ── */
 .view{display:none;padding-top:40px}
@@ -99,7 +113,7 @@ body{
   padding:7px 14px;cursor:pointer;transition:.18s;white-space:nowrap;min-height:36px;
 }
 .chip:hover{border-color:var(--mute);color:var(--ink)}
-.chip.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.chip.on{background:var(--ink);border-color:var(--ink);color:var(--on-ink)}
 .chip:disabled{opacity:.35;cursor:default}
 .chip:disabled:hover{border-color:var(--line);color:var(--soft)}
 
@@ -127,11 +141,11 @@ body{
 .pin-cnt{font-family:'Inter',sans-serif;font-size:7.5px;font-weight:800;fill:#fff;pointer-events:none}
 @keyframes pulse{0%{transform:scale(1);opacity:.6}70%{transform:scale(2.4);opacity:0}100%{opacity:0}}
 .map-tip{
-  position:absolute;pointer-events:none;background:var(--ink);color:#fff;
+  position:absolute;pointer-events:none;background:var(--ink);color:var(--on-ink);
   font-size:11.5px;font-weight:600;padding:6px 10px;border-radius:7px;
   transform:translate(-50%,-135%);white-space:nowrap;opacity:0;transition:opacity .15s;z-index:5;
 }
-.map-tip small{display:block;font-weight:400;color:#bbb;font-size:10px}
+.map-tip small{display:block;font-weight:400;color:var(--tip-sub);font-size:10px}
 .map-foot{
   margin-top:10px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;
   font-size:11px;color:var(--mute);
@@ -165,11 +179,11 @@ body{
   display:inline-block;font-size:10px;font-weight:800;letter-spacing:.05em;
   padding:3px 9px;border-radius:99px;border:none;font-family:inherit;
 }
-.badge.done{background:#efece8;color:#8a8580}
+.badge.done{background:var(--fill);color:var(--mute)}
 .badge.up{background:rgba(37,99,235,.09);color:var(--up)}
-.badge.live{background:rgba(5,150,105,.09);color:#059669}
-.badge.partial{background:rgba(217,119,6,.1);color:#b45309}
-.badge.wish{background:rgba(217,119,6,.12);color:#b45309}
+.badge.live{background:rgba(5,150,105,.09);color:var(--green)}
+.badge.partial{background:rgba(217,119,6,.1);color:var(--amber)}
+.badge.wish{background:rgba(217,119,6,.12);color:var(--amber)}
 .title{margin-top:10px;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
 .title h2{font-size:clamp(21px,3.6vw,28px);font-weight:800;letter-spacing:-.03em;line-height:1.15}
 .title .en{font-family:'Inter',sans-serif;font-size:12px;font-weight:600;color:var(--mute)}
@@ -199,7 +213,7 @@ body{
 .stats-bar{margin-top:16px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
 .partial-notice{
   margin-top:14px;padding:10px 14px;border-radius:10px;
-  background:#f5f2ec;border:1px solid var(--line);font-size:11.5px;color:var(--soft);line-height:1.6;
+  background:var(--fill);border:1px solid var(--line);font-size:11.5px;color:var(--soft);line-height:1.6;
 }
 .partial-notice b{color:var(--ink)}
 .stats-panel{margin-top:20px}
@@ -213,7 +227,7 @@ body{
   padding:5px 12px;cursor:pointer;transition:.15s;min-height:30px;
 }
 .mchip:hover{border-color:var(--mute);color:var(--ink)}
-.mchip.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.mchip.on{background:var(--ink);border-color:var(--ink);color:var(--on-ink)}
 .chart-sub{font-size:11.5px;color:var(--mute);margin-bottom:14px}
 .chart-sub b{color:var(--ink)}
 .ybars{display:flex;align-items:flex-end;gap:8px}
@@ -227,19 +241,19 @@ body{
 .dbars{display:flex;flex-direction:column;gap:9px}
 .dbar{display:grid;grid-template-columns:104px 1fr 82px;align-items:center;gap:10px;font-size:11.5px}
 .dbar .n{color:var(--soft);font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.dbar .track{height:7px;border-radius:4px;background:#F0EDE8;overflow:hidden}
+.dbar .track{height:7px;border-radius:4px;background:var(--track);overflow:hidden}
 .dbar .fill{height:100%;border-radius:4px;transition:width .4s}
 .dbar .v{font-family:'Inter',sans-serif;font-weight:700;color:var(--ink);text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
-.wish-link{color:#b45309;font-weight:600}
+.wish-link{color:var(--amber);font-weight:600}
 
 .stack-list{display:flex;flex-direction:column;gap:9px}
 .stack-row{display:grid;grid-template-columns:46px 1fr 96px;align-items:center;gap:8px;font-size:11px}
 .stack-row.split-mark{padding-top:6px;border-top:1px dashed var(--line)}
 .stack-yr{font-family:'Inter',sans-serif;font-weight:700;color:var(--soft)}
-.stack-bar{height:9px;border-radius:5px;overflow:hidden;display:flex;background:#F0EDE8}
-.sb-flight{background:#1a1a1a}
+.stack-bar{height:9px;border-radius:5px;overflow:hidden;display:flex;background:var(--track)}
+.sb-flight{background:var(--sb-flight)}
 .sb-hotel{background:#059669}
-.sb-etc{background:#d6d1c9}
+.sb-etc{background:var(--sb-etc)}
 .sb-fresh{background:#059669}
 .sb-revisit{background:#d97706}
 .stack-pct{font-family:'Inter',sans-serif;font-size:10px;color:var(--mute);text-align:right;font-variant-numeric:tabular-nums}
@@ -267,7 +281,7 @@ body{
   font-size:12.5px;color:var(--soft);line-height:1.7;
 }
 .taste-placeholder b{display:block;color:var(--ink);margin-bottom:4px}
-.taste-placeholder code{background:#f2efe9;padding:1px 5px;border-radius:4px;font-size:11.5px}
+.taste-placeholder code{background:var(--fill);padding:1px 5px;border-radius:4px;font-size:11.5px}
 
 /* ── wishlist ── */
 .wish-preview-sec{margin-top:48px}
@@ -287,15 +301,15 @@ body{
 .wish-badges{display:inline-flex;align-items:center;gap:5px}
 .tag-iata{
   font-family:'Inter',sans-serif;font-size:10px;font-weight:700;letter-spacing:.06em;
-  background:#f2efe9;color:var(--soft);padding:2px 6px;border-radius:5px;
+  background:var(--fill);color:var(--soft);padding:2px 6px;border-radius:5px;
 }
 .wish-status-btn{cursor:pointer}
 .wish-city{margin-top:10px;display:flex;justify-content:space-between;align-items:baseline;gap:8px}
 .wish-city h3{font-size:18px;font-weight:800;letter-spacing:-.02em}
 .wish-prio{font-size:10px;font-weight:700;padding:2px 7px;border-radius:99px}
-.prio-hi{background:rgba(219,39,119,.09);color:#be185d}
-.prio-mid{background:#efece8;color:var(--soft)}
-.prio-lo{background:#f5f3ef;color:var(--mute)}
+.prio-hi{background:rgba(219,39,119,.09);color:var(--pink)}
+.prio-mid{background:var(--fill);color:var(--soft)}
+.prio-lo{background:var(--fill);color:var(--mute)}
 .wish-reason{margin-top:8px;font-size:12.5px;line-height:1.6;color:var(--soft)}
 .wish-specs{
   margin-top:14px;padding-top:12px;border-top:1px solid var(--line);
@@ -353,6 +367,7 @@ footer a:hover{color:var(--ink)}
       <button type="button" class="nav-btn" data-view="trips">개별 여행 <span class="nav-cnt" id="navCntTrips"></span></button>
       <button type="button" class="nav-btn" data-view="wishlist">위시리스트 <span class="nav-cnt" id="navCntWish"></span></button>
     </div>
+    <button type="button" class="theme-btn" id="themeBtn" title="다크/라이트 전환" aria-label="다크 모드" aria-pressed="false">◐</button>
   </div>
 </nav>
 
@@ -432,6 +447,6 @@ footer a:hover{color:var(--ink)}
   <button type="button" class="bnav-btn" data-view="wishlist"><span class="ico">📌</span>위시리스트</button>
 </nav>
 
-<script type="module" src="./js/app.js?v=2"></script>
+<script type="module" src="./js/app.js?v=3"></script>
 </body>
 </html>

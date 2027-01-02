@@ -20,15 +20,15 @@
     "revisitIntent": null,
     "oneLineReview": "",
     "dataCompleteness": "partial",
-    "dataNote": "기타 경비 미기록",
+    "dataNote": "기타는 애견 이동가방만 기록 · 현지 지출 미기록",
     "costBasisNote": "2025년 이전 교통비(항공+현지 장거리 교통) 기준",
     "expense": {
       "total": 1137580,
       "flight": 650900,
       "hotel": 430000,
-      "etc": null,
+      "etc": 56680,
       "partial": true,
-      "note": "기타 경비 미기록"
+      "note": "기타는 애견 이동가방만 기록 · 현지 지출 미기록"
     },
     "url": "https://docs.google.com/spreadsheets/d/117YMBvl0dv0htleTRipXuQ3Ave4yD-k4UTGe98wbveY/edit?gid=969336753#gid=969336753",
     "linkLabel": "기록 ↗"
@@ -58,10 +58,10 @@
     "dataNote": "",
     "costBasisNote": "2025년 이전 교통비(항공+현지 장거리 교통) 기준",
     "expense": {
-      "total": 1580900,
+      "total": 1585900,
       "flight": 552400,
       "hotel": 323439,
-      "etc": 1033500
+      "etc": 710061
     },
     "url": "https://docs.google.com/spreadsheets/d/117YMBvl0dv0htleTRipXuQ3Ave4yD-k4UTGe98wbveY/edit?gid=753396020#gid=753396020",
     "linkLabel": "기록 ↗"
@@ -124,7 +124,7 @@
     "dataNote": "",
     "costBasisNote": "2025년 이전 교통비(항공+현지 장거리 교통) 기준",
     "expense": {
-      "total": 1613371,
+      "total": 1638454,
       "flight": 793200,
       "hotel": 284142,
       "etc": 561112
@@ -156,7 +156,7 @@
     "dataNote": "",
     "costBasisNote": "2025년 이전 교통비(항공+현지 장거리 교통) 기준",
     "expense": {
-      "total": 1582678,
+      "total": 1591078,
       "flight": 489020,
       "hotel": 350723,
       "etc": 751335
@@ -191,7 +191,7 @@
       "total": 2517578,
       "flight": 1028643,
       "hotel": 889032,
-      "etc": 1622509
+      "etc": 599903
     },
     "url": "https://docs.google.com/spreadsheets/d/117YMBvl0dv0htleTRipXuQ3Ave4yD-k4UTGe98wbveY/edit?gid=91280577#gid=91280577",
     "linkLabel": "기록 ↗"
@@ -217,7 +217,7 @@
     "revisitIntent": null,
     "oneLineReview": "",
     "dataCompleteness": "partial",
-    "dataNote": "숙소비 0원 표시(미기록 추정)",
+    "dataNote": "숙소는 동행 회사 부담(0원) · 현지 경비가 이탈리아 2023 값과 같아 확인 필요",
     "costBasisNote": "2025년 이전 교통비(항공+현지 장거리 교통) 기준",
     "expense": {
       "total": 3893109,
@@ -225,7 +225,7 @@
       "hotel": 0,
       "etc": 1587869,
       "partial": true,
-      "note": "숙소비 0원 표시(미기록 추정)"
+      "note": "숙소는 동행 회사 부담(0원) · 현지 경비가 이탈리아 2023 값과 같아 확인 필요"
     },
     "url": "https://docs.google.com/spreadsheets/d/117YMBvl0dv0htleTRipXuQ3Ave4yD-k4UTGe98wbveY/edit?gid=1383980815#gid=1383980815",
     "linkLabel": "기록 ↗"
@@ -291,7 +291,7 @@
       "total": 1166412,
       "flight": 470256,
       "hotel": 233104,
-      "etc": 435852
+      "etc": 463052
     },
     "url": "https://docs.google.com/spreadsheets/d/117YMBvl0dv0htleTRipXuQ3Ave4yD-k4UTGe98wbveY/edit?gid=827536284#gid=827536284",
     "linkLabel": "기록 ↗"
@@ -323,7 +323,7 @@
       "total": 1885247,
       "flight": 768000,
       "hotel": 360738,
-      "etc": 738509
+      "etc": 756509
     },
     "url": "https://docs.google.com/spreadsheets/d/117YMBvl0dv0htleTRipXuQ3Ave4yD-k4UTGe98wbveY/edit?gid=828988347#gid=828988347",
     "linkLabel": "기록 ↗"
