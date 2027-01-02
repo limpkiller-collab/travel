@@ -26,6 +26,23 @@
 | `data/wishlist.json` | 위시리스트 |
 | Firebase `dashboards/<여행 id>` | 화면에서 직접 입력한 경비, 일정, 장소, 숙소, 완료 표시. 이 저장소에는 없으며 상세의 정보 탭에서 JSON으로 내려받을 수 있습니다. |
 
+## 로그인과 접근 규칙
+
+화면은 구글 로그인(`js/auth.js`)으로 누구인지만 확인하고, 읽기·쓰기 허용은 Firebase 콘솔의 Realtime Database **규칙**이 정합니다. 허용할 이메일은 콘솔에만 적고 이 저장소에는 적지 않습니다.
+
+```json
+{
+  "rules": {
+    "dashboards": {
+      ".read": "auth != null && auth.token.email_verified === true && auth.token.email === '허용할 이메일'",
+      ".write": "auth != null && auth.token.email_verified === true && auth.token.email === '허용할 이메일'"
+    }
+  }
+}
+```
+
+규칙을 잠그기 전에도 화면은 그대로 동작합니다. 로그인이 막히는 주소가 있으면 Firebase 콘솔의 Authentication > 설정 > 승인된 도메인에 더합니다. 이 저장소의 `data/`에 적힌 경비 합계와 예산은 로그인과 관계없이 공개됩니다.
+
 ## 새 여행 추가
 
 1. `data/trips/`에 `<여행 id>.json`을 만듭니다. 기존 파일을 복사해 고치는 편이 빠릅니다. `meta.firebasePath`는 `dashboards/<여행 id>`로 적습니다.

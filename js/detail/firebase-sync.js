@@ -1,11 +1,7 @@
 // Firebase Realtime Database v2 sync (100% compatible with dashboards/<tripId>)
+import { firebaseApp } from '../auth.js?v=1';
 
-const FIREBASE_CONFIG = {
-  apiKey: 'AIzaSyCJbue9jFzeUTWImTm1zbFQ6V3TDZp1i-0',
-  authDomain: 'travel-dashboard-sync.firebaseapp.com',
-  databaseURL: 'https://travel-dashboard-sync-default-rtdb.asia-southeast1.firebasedatabase.app',
-  projectId: 'travel-dashboard-sync',
-};
+const isDenied = (e) => /permission[_-]denied/i.test(`${e?.code} ${e?.message}`);
 
 const CAT_MAP_TO_V2 = {
   항공: 'flight',
@@ -101,6 +97,7 @@ export function normalizeRemote(val) {
 export function createFirebaseSync({ tripData, initialState, getRate, onState, onStatus, onSaved }) {
   let ref = null;
   let loaded = false;
+  let locked = false; // the rules refused this visitor
   let saving = false;
   let syncTimer = null;
   let base = initialState; // last known cloud state
@@ -108,12 +105,10 @@ export function createFirebaseSync({ tripData, initialState, getRate, onState, o
   const fbPath = tripData.meta.firebasePath;
   const isV1 = tripData.meta.firebaseSchema === 1;
 
-  if (typeof window.firebase !== 'undefined' && fbPath) {
+  const app = fbPath ? firebaseApp() : null;
+  if (app) {
     try {
-      if (!window.firebase.apps.length) {
-        window.firebase.initializeApp(FIREBASE_CONFIG);
-      }
-      ref = window.firebase.database().ref(fbPath);
+      ref = app.database().ref(fbPath);
     } catch (e) {
       console.error('Firebase init failed:', e);
     }
@@ -166,11 +161,21 @@ export function createFirebaseSync({ tripData, initialState, getRate, onState, o
     return out;
   }
 
+  // Edits made before the refusal stay in `pending` and are saved after a login
+  function lock() {
+    locked = true;
+    loaded = false;
+    onStatus('locked', '로그인 필요');
+  }
+
+  // Also called again after a login: a refused listener does not come back by itself
   function start() {
     if (!ref) {
       onStatus('offline', '로컬 모드');
       return;
     }
+    ref.off('value');
+    locked = false;
     onStatus('syncing', '동기화 중…');
     ref.on(
       'value',
@@ -184,7 +189,8 @@ export function createFirebaseSync({ tripData, initialState, getRate, onState, o
       },
       (err) => {
         console.error('Firebase read error:', err);
-        onStatus('error', '연결 오류');
+        if (isDenied(err)) lock();
+        else onStatus('error', '연결 오류');
       }
     );
   }
@@ -215,7 +221,8 @@ export function createFirebaseSync({ tripData, initialState, getRate, onState, o
     } catch (err) {
       saving = false;
       console.error('Firebase push error:', err);
-      onStatus('error', '저장 오류');
+      if (isDenied(err)) lock();
+      else onStatus('error', '저장 오류');
     }
   }
 
@@ -232,5 +239,5 @@ export function createFirebaseSync({ tripData, initialState, getRate, onState, o
     if (document.visibilityState === 'hidden') save();
   });
 
-  return { start, edit, canSave: () => Boolean(ref), isLoaded: () => loaded };
+  return { start, edit, canSave: () => Boolean(ref), isLoaded: () => loaded, isLocked: () => locked };
 }

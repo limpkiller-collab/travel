@@ -1,16 +1,20 @@
-import { createFirebaseSync } from './firebase-sync.js?v=5';
+import { createAuth } from '../auth.js?v=1';
+import { createFirebaseSync } from './firebase-sync.js?v=6';
 import { createDayMapManager } from './leaflet-map.js?v=4';
 import { budgetTotals, expKrw, fetchExchangeRate, fmtW, renderSpendPanel } from './expense.js?v=6';
 import { esc, safeUrl, tmapLink } from './util.js?v=1';
 import { KINDS, placeFormHtml, priceText, readPlaceForm, removeEntry, toPlace } from './places.js?v=1';
 import { exportJson, mergeList, readImport } from './backup.js?v=1';
 import { mountAiFill } from './ai-fill.js?v=1';
+import { mountOldTaichung } from './old-taichung.js?v=1';
 
 const params = new URLSearchParams(location.search);
 const tripId = params.get('id') || 'vietnam2026';
 
 let tripData = null;
 let fbSync = null;
+let user = null;
+let rendered = false; // the cloud list has been drawn at least once
 let rateInfo = { rate: 1, src: '기본값', date: '' };
 const mapMgr = createDayMapManager();
 
@@ -47,9 +51,16 @@ function setSyncStatus(kind, text) {
   const dot = document.getElementById('syncDot');
   const lab = document.getElementById('syncLabel');
   if (!dot || !lab) return;
-  const col = { ok: 'var(--pos)', syncing: 'var(--warn)', error: 'var(--neg)', offline: 'var(--text-sub)' };
+  const col = { ok: 'var(--pos)', syncing: 'var(--warn)', error: 'var(--neg)', offline: 'var(--text-sub)', locked: 'var(--warn)' };
   dot.style.background = col[kind] || col.ok;
   lab.textContent = text;
+  const locked = kind === 'locked';
+  document.getElementById('lockNotice').hidden = !locked;
+  if (locked) {
+    document.getElementById('lockText').textContent = user
+      ? '지금 로그인한 계정으로는 기록을 볼 수 없습니다. 다른 계정으로 로그인해 주세요.'
+      : '경비와 직접 추가한 기록은 로그인하면 보입니다.';
+  }
 }
 
 function renderHero() {
@@ -548,6 +559,15 @@ function renderSpend() {
       edit('localExpense', (list) => list.filter((e) => e._id !== id));
     },
   });
+  // Only next to the real cloud list, so the two can be compared
+  if (fbSync.isLoaded()) {
+    mountOldTaichung({
+      container: document.getElementById('panel-spend'),
+      tripData,
+      expenses: state.localExpense,
+      onAdd: (items) => edit('localExpense', (list) => items.reduce((l, it) => addItem(it)(l), list)),
+    });
+  }
 }
 
 function renderAll() {
@@ -563,6 +583,11 @@ function renderAll() {
 
 // Every change goes through here; the sync layer re-applies it on top of the latest cloud data
 function edit(key, apply) {
+  if (fbSync.isLocked()) {
+    showToast(LOGIN_FIRST);
+    renderAll(); // put a ticked checkbox back
+    return;
+  }
   fbSync.edit(key, apply);
   if (!fbSync.canSave()) showToast('클라우드에 연결되지 않아 저장되지 않습니다');
 }
@@ -570,7 +595,14 @@ function edit(key, apply) {
 // Adding is safe to re-apply: an item that is already there is not added twice
 const addItem = (item) => (list) => (list.some((x) => x._id === item._id) ? list : [...list, item]);
 
+const LOGIN_FIRST = '로그인한 뒤에 저장할 수 있습니다';
+const SAVING_FORMS = ['expenseModal', 'scheduleModal', 'placeModal'];
+
 function openModal(id) {
+  if (SAVING_FORMS.includes(id) && fbSync.isLocked()) {
+    showToast(LOGIN_FIRST);
+    return;
+  }
   const el = document.getElementById(id);
   if (el) el.hidden = false;
 }
@@ -689,7 +721,8 @@ async function boot() {
     getRate: () => rateInfo.rate,
     onState: (next) => {
       // The cloud echoes our own saves back; skip identical data to avoid redrawing the map
-      if (JSON.stringify(next) === JSON.stringify(state)) return;
+      if (rendered && JSON.stringify(next) === JSON.stringify(state)) return;
+      rendered = fbSync.isLoaded();
       state = next;
       renderAll();
     },
@@ -699,7 +732,15 @@ async function boot() {
   wireControls();
   wireAiFill();
   renderAll();
-  fbSync.start();
+  const auth = createAuth({
+    button: document.getElementById('authBtn'),
+    onMessage: showToast,
+    onUser: (u) => {
+      user = u;
+      fbSync.start();
+    },
+  });
+  document.getElementById('lockBtn').onclick = auth.signIn;
 }
 
 boot();

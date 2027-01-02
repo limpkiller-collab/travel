@@ -8,8 +8,9 @@ import {
 } from './stats.js';
 import { estimateWishCost, renderWishlist, WISH_EMPTY } from './wishlist.js?v=2';
 import { createMapController } from './map.js?v=2';
+import { createAuth, FIREBASE_CONFIG } from './auth.js?v=1';
 
-const FB_BASE = 'https://travel-dashboard-sync-default-rtdb.asia-southeast1.firebasedatabase.app/';
+const FB_BASE = FIREBASE_CONFIG.databaseURL + '/';
 const RCOLOR = {
   동남아: 'var(--r-se)',
   동북아: 'var(--r-ne)',
@@ -763,17 +764,31 @@ function applyFb(t, items) {
   return true;
 }
 
-function syncFirebase() {
+function authNote(text) {
+  const el = document.getElementById('authNote');
+  el.textContent = text;
+  el.hidden = !text;
+}
+
+async function syncFirebase(user) {
   const targets = TRIPS.filter((t) => t.fb);
+  const token = user ? await user.getIdToken().catch(() => null) : null;
+  let denied = false;
   Promise.allSettled(
     targets.map((t) =>
-      fetch(FB_BASE + t.fb.path + '.json')
-        .then((r) => (r.ok ? r.json() : null))
+      fetch(FB_BASE + t.fb.path + '.json' + (token ? '?auth=' + token : ''))
+        .then((r) => {
+          if (r.status === 401 || r.status === 403) denied = true;
+          return r.ok ? r.json() : null;
+        })
         .then((d) => {
           if (applyFb(t, d)) live[t.id] = true;
         })
     )
   ).then(() => {
+    if (!denied) authNote('');
+    else if (user) authNote('지금 로그인한 계정으로는 경비 기록을 볼 수 없습니다. 다른 계정으로 로그인해 주세요.');
+    else authNote('로그인하면 여행 중에 기록한 최신 경비까지 합산해 보여 줍니다.');
     if (Object.keys(live).length) render();
   });
 }
@@ -817,7 +832,7 @@ async function boot() {
 
   mapCtrl.init();
   render();
-  syncFirebase();
+  createAuth({ button: document.getElementById('authBtn'), onUser: syncFirebase, onMessage: authNote });
 }
 
 boot();

@@ -12,9 +12,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-<link rel="stylesheet" href="./css/detail.css?v=3">
+<link rel="stylesheet" href="./css/detail.css?v=4">
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
 </head>
 <body>
@@ -24,6 +25,7 @@
     <a class="back-link" href="./index.html#trips">← 개별 여행 목록</a>
     <div class="top-actions">
       <span class="sync-pill" id="syncPill"><i id="syncDot"></i><span id="syncLabel">연결 중</span></span>
+      <button type="button" class="btn-ghost" id="authBtn" hidden>로그인</button>
       <button type="button" class="icon-btn" id="themeBtn" title="다크/라이트 전환" aria-label="다크 모드" aria-pressed="false">◐</button>
     </div>
   </div>
@@ -51,6 +53,10 @@
 </nav>
 
 <main class="wrap main-body">
+  <div class="lock-notice" id="lockNotice" role="status" hidden>
+    <span id="lockText"></span>
+    <button type="button" class="btn-primary" id="lockBtn">구글로 로그인</button>
+  </div>
   <section class="panel active" id="panel-schedule"></section>
   <section class="panel" id="panel-food"></section>
   <section class="panel" id="panel-cafe"></section>
@@ -192,6 +198,6 @@
 
 <div class="toast" id="toast"></div>
 
-<script type="module" src="./js/detail/main.js?v=7"></script>
+<script type="module" src="./js/detail/main.js?v=8"></script>
 </body>
 </html>
