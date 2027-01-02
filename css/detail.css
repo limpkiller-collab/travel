@@ -199,7 +199,6 @@ html.theme-dark .day-map .leaflet-tile-pane{filter:invert(100%) hue-rotate(180de
 
 /* Backup, place facts, AI fill */
 .backup-box{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;border:1px solid var(--border);padding:14px 16px;margin-bottom:16px;font-size:13px}
-.backup-box p{margin-top:4px;font-size:12px;color:var(--text-sub);line-height:1.6}
 .add-bar{justify-content:flex-end}
 a.btn-primary,a.btn-ghost{display:inline-block;text-decoration:none}
 .sheet-actions{margin-top:16px;display:flex;gap:8px;flex-wrap:wrap}

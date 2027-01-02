@@ -97,7 +97,6 @@ body{
 .view-head{margin-bottom:24px}
 .view-head h1{font-size:clamp(30px,6vw,48px);font-weight:800;letter-spacing:-.04em;line-height:1.1}
 .view-head h1 em{font-style:normal;color:var(--mute)}
-.lede{margin-top:12px;font-size:14.5px;line-height:1.75;color:var(--soft);max-width:54ch}
 
 .meta-row{
   margin-top:24px;padding-top:18px;border-top:1px solid var(--line);
@@ -214,11 +213,6 @@ body{
 /* ── stats ── */
 .stats-sec{margin-top:48px}
 .stats-bar{margin-top:16px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
-.partial-notice{
-  margin-top:14px;padding:10px 14px;border-radius:10px;
-  background:var(--fill);border:1px solid var(--line);font-size:11.5px;color:var(--soft);line-height:1.6;
-}
-.partial-notice b{color:var(--ink)}
 .stats-panel{margin-top:20px}
 .stats-grid{display:grid;grid-template-columns:1fr 1fr;gap:36px}
 .chart-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:4px}
@@ -232,6 +226,7 @@ body{
 .mchip:hover{border-color:var(--mute);color:var(--ink)}
 .mchip.on{background:var(--ink);border-color:var(--ink);color:var(--on-ink)}
 .chart-sub{font-size:11.5px;color:var(--mute);margin-bottom:14px}
+.chart-head:not(:has(+ .chart-sub)){margin-bottom:14px}
 .chart-sub b{color:var(--ink)}
 .ybars{display:flex;align-items:flex-end;gap:8px}
 .ybars.month-bars{gap:4px}
@@ -251,7 +246,6 @@ body{
 
 .stack-list{display:flex;flex-direction:column;gap:9px}
 .stack-row{display:grid;grid-template-columns:46px 1fr 96px;align-items:center;gap:8px;font-size:11px}
-.stack-row.split-mark{padding-top:6px;border-top:1px dashed var(--line)}
 .stack-yr{font-family:'Inter',sans-serif;font-weight:700;color:var(--soft)}
 .stack-bar{height:9px;border-radius:5px;overflow:hidden;display:flex;background:var(--track)}
 .sb-flight{background:var(--sb-flight)}
@@ -279,17 +273,10 @@ body{
 .rec-card b{display:block;font-size:14px;color:var(--ink);font-weight:800}
 .rec-card small{display:block;margin-top:3px;font-size:11.5px;color:var(--soft)}
 
-.taste-placeholder{
-  background:var(--paper);border:1px dashed var(--line);border-radius:12px;padding:18px 20px;
-  font-size:12.5px;color:var(--soft);line-height:1.7;
-}
-.taste-placeholder b{display:block;color:var(--ink);margin-bottom:4px}
-.taste-placeholder code{background:var(--fill);padding:1px 5px;border-radius:4px;font-size:11.5px}
 
 /* ── wishlist ── */
 .wish-preview-sec{margin-top:48px}
 .wish-head{margin-top:12px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
-.wish-hint{font-size:11px;color:var(--mute)}
 .wish-group{margin-top:20px}
 .wish-group-title{font-size:13px;font-weight:800;color:var(--ink);margin-bottom:12px;display:flex;align-items:center;gap:6px}
 .wish-cnt{font-family:'Inter',sans-serif;font-size:11px;color:var(--mute);font-weight:700}
@@ -320,10 +307,8 @@ body{
 }
 .wish-specs b{display:block;font-size:12px;color:var(--ink);font-weight:700;margin-bottom:2px}
 .wish-date{margin-top:8px;font-size:11px;color:var(--up);font-weight:600}
-.wish-est-note{margin-top:8px;font-size:10px;color:var(--mute)}
 .wish-empty{padding:20px;border:1px dashed var(--line);border-radius:12px;font-size:12px;color:var(--mute)}
 
-.footnote{margin-top:34px;font-size:11.5px;color:var(--mute);line-height:1.7}
 footer{
   margin-top:auto;padding:40px 0 48px;font-size:12px;color:var(--mute);
   display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
@@ -381,7 +366,6 @@ footer a:hover{color:var(--ink)}
   <section class="view active" id="view-home">
     <div class="view-head">
       <h1>나의 여행기록<em>.</em></h1>
-      <p class="lede">다녀온 여행의 통계와 세계지도, 그리고 다음 여행 위시리스트를 한눈에 봅니다.</p>
       <div class="meta-row" id="summary"></div>
       <p class="auth-note" id="authNote" role="status" hidden></p>
     </div>
@@ -400,7 +384,6 @@ footer a:hover{color:var(--ink)}
       <div class="stats-bar">
         <div class="mini-chips" id="statsTabs"></div>
       </div>
-      <div class="partial-notice" id="partialNotice" style="display:none"></div>
       <div class="stats-panel" id="statsPanel"></div>
     </section>
 
@@ -411,15 +394,12 @@ footer a:hover{color:var(--ink)}
       </div>
       <div id="wishlistPreviewBox" style="margin-top:16px"></div>
     </section>
-
-    <p class="footnote" id="footnote"></p>
   </section>
 
   <!-- 2) 개별 여행 뷰: 필터 + 19건 여행 대시보드 목록 -->
   <section class="view" id="view-trips">
     <div class="view-head">
       <h1>개별 여행<em>.</em></h1>
-      <p class="lede">연도·지역별로 여행 기록을 찾고 각 여행의 상세 대시보드로 이동합니다.</p>
       <div class="filters">
         <div class="frow"><span class="flabel">연도</span><div class="chips" id="yearChips"></div></div>
         <div class="frow"><span class="flabel">지역</span><div class="chips" id="regionChips"></div></div>
@@ -432,7 +412,6 @@ footer a:hover{color:var(--ink)}
   <section class="view" id="view-wishlist">
     <div class="view-head">
       <h1>위시리스트<em>.</em></h1>
-      <p class="lede">새로 가고 싶은 곳과 다시 가고 싶은 곳을 분리해 관리하고, 지역별 1일 경비 중앙값으로 예산을 자동 추정합니다.</p>
     </div>
     <section class="wish-sec" style="margin-top:8px">
       <div id="wishlistBox"></div>
@@ -454,6 +433,6 @@ footer a:hover{color:var(--ink)}
 
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
-<script type="module" src="./js/app.js?v=5"></script>
+<script type="module" src="./js/app.js?v=6"></script>
 </body>
 </html>
