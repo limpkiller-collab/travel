@@ -21,7 +21,81 @@
   "budget": {
     "flightKrw": 0,
     "hotelLocal": 0,
-    "prepaid": []
+    "prepaid": [],
+    "items": [
+      {
+        "cat": "교통",
+        "label": "이지카드",
+        "amount": 100,
+        "currency": "TWD"
+      },
+      {
+        "cat": "교통",
+        "label": "공항↔숙소 택시 x2",
+        "amount": 800,
+        "currency": "TWD"
+      },
+      {
+        "cat": "교통",
+        "label": "르웨탄 패스(왕복+유람선+케이블카)",
+        "amount": 800,
+        "currency": "TWD"
+      },
+      {
+        "cat": "교통",
+        "label": "시내 이동 (버스/택시)",
+        "amount": 800,
+        "currency": "TWD"
+      },
+      {
+        "cat": "식비",
+        "label": "DAY1: 궁원안과+야시장",
+        "amount": 500,
+        "currency": "TWD"
+      },
+      {
+        "cat": "식비",
+        "label": "DAY2: 아침+르웨탄+야시장",
+        "amount": 880,
+        "currency": "TWD"
+      },
+      {
+        "cat": "식비",
+        "label": "DAY3: 제2시장+카페+맛집+저녁",
+        "amount": 850,
+        "currency": "TWD"
+      },
+      {
+        "cat": "식비",
+        "label": "DAY4: 아침+점심",
+        "amount": 230,
+        "currency": "TWD"
+      },
+      {
+        "cat": "입장료",
+        "label": "르웨탄 자전거 대여",
+        "amount": 200,
+        "currency": "TWD"
+      },
+      {
+        "cat": "카페·간식",
+        "label": "카페 (3~4회)",
+        "amount": 800,
+        "currency": "TWD"
+      },
+      {
+        "cat": "쇼핑",
+        "label": "기념품/펑리수",
+        "amount": 500,
+        "currency": "TWD"
+      },
+      {
+        "cat": "숙박",
+        "label": "숙소 (3박)",
+        "amount": 2400,
+        "currency": "TWD"
+      }
+    ]
   },
   "days": [
     {
@@ -1370,7 +1444,28 @@
     ],
     "sights": []
   },
-  "stays": [],
+  "stays": [
+    {
+      "id": "stay-1",
+      "name": "🏨 Loosha Hostel (旅巷自在輕旅)",
+      "status": "후보 1",
+      "note": "타이중역 도보 2분 · 중구 · 궁원안과 도보권",
+      "specs": {
+        "지역": "중구·역 주변"
+      },
+      "url": "https://www.google.com/maps/search/Loosha+Hostel+Taichung"
+    },
+    {
+      "id": "stay-2",
+      "name": "🏨 Ease Single Inn",
+      "status": "후보 2",
+      "note": "타이중역 도보 5~10분 · 중구 · 궁원안과 도보권",
+      "specs": {
+        "지역": "중구·역 주변"
+      },
+      "url": "https://www.google.com/maps/search/Ease+Single+Inn+Taichung"
+    }
+  ],
   "tips": [
     {
       "title": "✈️ 항공편",
